@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-22T07:00:58.968688+00:00",
+  "updated": "2026-12-22T07:19:41.100736+00:00",
   "races": [
     {
       "id": "sR07J2wQQIg",
       "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
       "year": 2017,
       "published": "2026-12-21T03:00:01Z",
+      "duration": 8260,
       "embeddable": true
     },
     {
@@ -13,6 +14,7 @@
       "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
       "year": 2019,
       "published": "2026-12-17T03:00:37Z",
+      "duration": 12741,
       "embeddable": true
     },
     {
@@ -20,6 +22,7 @@
       "title": "FULL RACE: RACE 24 | 2024 Adelaide 500 | Supercars Throwback",
       "year": 2024,
       "published": "2026-11-24T07:00:01Z",
+      "duration": 7840,
       "embeddable": true
     },
     {
@@ -27,6 +30,7 @@
       "title": "FULL RACE: RACE 33 | 2022 Adelaide 500 | Supercars Throwback",
       "year": 2022,
       "published": "2026-11-22T07:00:32Z",
+      "duration": 7282,
       "embeddable": true
     },
     {
@@ -34,6 +38,7 @@
       "title": "FULL RACE: RACE 1 | 2018 Adelaide 500 | Supercars Throwback",
       "year": 2018,
       "published": "2026-11-21T07:00:38Z",
+      "duration": 7824,
       "embeddable": true
     },
     {
@@ -41,6 +46,7 @@
       "title": "FULL RACE: RACE 1 | 2017 Adelaide 500 | Supercars Throwback",
       "year": 2017,
       "published": "2026-11-19T05:00:37Z",
+      "duration": 6981,
       "embeddable": true
     },
     {
@@ -48,6 +54,7 @@
       "title": "FULL RACE: RACE 2 | 2016 Adelaide 500 | Supercars Throwback",
       "year": 2016,
       "published": "2026-11-17T07:00:08Z",
+      "duration": 4298,
       "embeddable": true
     },
     {
@@ -55,6 +62,7 @@
       "title": "FULL RACE: Race 12 | 2024 Sandown 500 | Supercars Throwback",
       "year": 2024,
       "published": "2026-11-05T05:00:13Z",
+      "duration": 13545,
       "embeddable": true
     },
     {
@@ -62,6 +70,7 @@
       "title": "FULL RACE: Race 5 | 2021 Sandown SuperSprint | Supercars Throwback",
       "year": 2021,
       "published": "2026-11-04T07:00:01Z",
+      "duration": 3452,
       "embeddable": true
     },
     {
@@ -69,6 +78,7 @@
       "title": "FULL RACE: Race 4 | 2021 Sandown SuperSprint | Supercars Throwback",
       "year": 2021,
       "published": "2026-11-03T05:00:21Z",
+      "duration": 3511,
       "embeddable": true
     },
     {
@@ -76,6 +86,7 @@
       "title": "FULL RACE: Race 20 | 2017 Sandown 500 | Supercars Throwback",
       "year": 2017,
       "published": "2026-10-31T20:00:05Z",
+      "duration": 13433,
       "embeddable": true
     },
     {
@@ -83,6 +94,7 @@
       "title": "FULL RACE: Race 3 | 2021 Sandown SuperSprint | Supercars Throwback",
       "year": 2021,
       "published": "2026-10-30T05:00:12Z",
+      "duration": 3281,
       "embeddable": true
     },
     {
@@ -90,6 +102,7 @@
       "title": "FULL RACE: Race 20 | 2016 Sandown 500 | Supercars Throwback",
       "year": 2016,
       "published": "2026-10-29T07:00:26Z",
+      "duration": 13343,
       "embeddable": true
     },
     {
@@ -97,6 +110,7 @@
       "title": "FULL RACE: Race 26 - 2023 Gold Coast 500 | Throwback | 2023 Supercars Championship",
       "year": 2023,
       "published": "2026-10-19T07:00:13Z",
+      "duration": 7899,
       "embeddable": true
     },
     {
@@ -104,6 +118,7 @@
       "title": "FULL RACE: Race 25 - 2023 Gold Coast 500 | Throwback | 2023 Supercars Championship",
       "year": 2023,
       "published": "2026-10-18T07:00:36Z",
+      "duration": 7461,
       "embeddable": true
     },
     {
@@ -111,6 +126,7 @@
       "title": "FULL RACE: Race 27 - 2019 Gold Coast 600 | Throwback | 2019 Supercars Championship",
       "year": 2019,
       "published": "2026-10-17T07:00:33Z",
+      "duration": 7800,
       "embeddable": true
     },
     {
@@ -118,6 +134,7 @@
       "title": "FULL RACE: Race 26 - 2019 Gold Coast 600 | Throwback | 2019 Supercars Championship",
       "year": 2019,
       "published": "2026-10-15T07:00:24Z",
+      "duration": 8001,
       "embeddable": true
     },
     {
@@ -125,6 +142,7 @@
       "title": "FULL RACE: Race 18 - 2009 Bathurst 1000 | Throwback | 2009 Supercars Championship",
       "year": 2009,
       "published": "2026-10-05T07:00:03Z",
+      "duration": 24661,
       "embeddable": true
     },
     {
@@ -132,6 +150,7 @@
       "title": "FULL RACE: Race 18 - 2010 Bathurst 1000 | Throwback | 2010 Supercars Championship",
       "year": 2010,
       "published": "2026-10-04T07:00:04Z",
+      "duration": 23467,
       "embeddable": true
     },
     {
@@ -139,6 +158,7 @@
       "title": "FULL RACE: Race 21 - 2016 Bathurst 1000 | Throwback | 2016 Repco Supercars Championship",
       "year": 2016,
       "published": "2026-09-30T23:00:21Z",
+      "duration": 23470,
       "embeddable": true
     },
     {
@@ -146,6 +166,7 @@
       "title": "FULL RACE: Race 20 - 2017 Bathurst 1000 | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-09-28T23:00:30Z",
+      "duration": 26684,
       "embeddable": true
     },
     {
@@ -153,6 +174,7 @@
       "title": "FULL RACE: Race 25 - 2018 Bathurst 1000 | Throwback | 2018 Supercars Championship",
       "year": 2018,
       "published": "2026-09-25T21:00:28Z",
+      "duration": 22496,
       "embeddable": true
     },
     {
@@ -160,6 +182,7 @@
       "title": "FULL RACE: Race 25 - 2019 Bathurst 1000 | Throwback | 2019 Supercars Championship",
       "year": 2019,
       "published": "2026-09-23T23:00:26Z",
+      "duration": 24929,
       "embeddable": true
     },
     {
@@ -167,6 +190,7 @@
       "title": "FULL RACE: Race 31 - 2020 Bathurst 1000 | Throwback | 2020 Supercars Championship",
       "year": 2020,
       "published": "2026-09-22T06:27:09Z",
+      "duration": 24493,
       "embeddable": true
     },
     {
@@ -174,6 +198,7 @@
       "title": "FULL RACE: Race 30 - 2021 Bathurst 1000 | Throwback | 2021 Repco Supercars Championship",
       "year": 2021,
       "published": "2026-09-19T23:00:28Z",
+      "duration": 23630,
       "embeddable": true
     },
     {
@@ -181,6 +206,7 @@
       "title": "FULL RACE: Race 24 - 2023 Bathurst 1000 | Throwback | 2023 Repco Supercars Championship",
       "year": 2023,
       "published": "2026-09-18T23:00:21Z",
+      "duration": 23371,
       "embeddable": true
     },
     {
@@ -188,6 +214,7 @@
       "title": "FULL RACE: Race 20 - 2024 Bathurst 1000 | Throwback | 2024 Repco Supercars Championship",
       "year": 2024,
       "published": "2026-09-17T23:00:35Z",
+      "duration": 22575,
       "embeddable": true
     },
     {
@@ -195,6 +222,7 @@
       "title": "FULL RACE: Race 30 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
       "year": 2020,
       "published": "2026-09-05T02:00:11Z",
+      "duration": 2955,
       "embeddable": true
     },
     {
@@ -202,6 +230,7 @@
       "title": "FULL RACE: Race 29 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
       "year": 2020,
       "published": "2026-09-04T03:38:53Z",
+      "duration": 3113,
       "embeddable": true
     },
     {
@@ -209,6 +238,7 @@
       "title": "FULL RACE: Race 28 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
       "year": 2020,
       "published": "2026-09-03T09:10:52Z",
+      "duration": 2986,
       "embeddable": true
     },
     {
@@ -216,6 +246,7 @@
       "title": "FULL RACE: Race 16 - Ipswich SuperSprint | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-08-19T06:45:16Z",
+      "duration": 5004,
       "embeddable": true
     },
     {
@@ -223,6 +254,7 @@
       "title": "FULL RACE: Race 15 - Ipswich SuperSprint | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-08-17T07:00:23Z",
+      "duration": 2862,
       "embeddable": true
     },
     {
@@ -230,6 +262,7 @@
       "title": "FULL RACE: Race 17 - Ipswich SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-08-15T02:00:15Z",
+      "duration": 4862,
       "embeddable": true
     },
     {
@@ -237,6 +270,7 @@
       "title": "FULL RACE: Race 16 - Ipswich SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-08-14T01:53:25Z",
+      "duration": 2818,
       "embeddable": true
     },
     {
@@ -244,6 +278,7 @@
       "title": "FULL RACE: Race 20 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-08-09T02:00:31Z",
+      "duration": 2878,
       "embeddable": true
     },
     {
@@ -251,6 +286,7 @@
       "title": "FULL RACE: Race 19 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-08-08T02:00:30Z",
+      "duration": 3069,
       "embeddable": true
     },
     {
@@ -258,6 +294,7 @@
       "title": "FULL RACE: Race 18 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-08-06T00:58:49Z",
+      "duration": 2851,
       "embeddable": true
     },
     {
@@ -265,6 +302,7 @@
       "title": "FULL RACE: Race 9 - Perth SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-07-29T06:00:08Z",
+      "duration": 5549,
       "embeddable": true
     },
     {
@@ -272,6 +310,7 @@
       "title": "FULL RACE: Race 8 - Perth SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-07-28T07:00:26Z",
+      "duration": 3516,
       "embeddable": true
     },
     {
@@ -279,6 +318,7 @@
       "title": "FULL RACE: Race 9 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
       "year": 2023,
       "published": "2026-07-24T07:00:34Z",
+      "duration": 2919,
       "embeddable": true
     },
     {
@@ -286,6 +326,7 @@
       "title": "FULL RACE: Race 8 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
       "year": 2023,
       "published": "2026-07-23T07:00:10Z",
+      "duration": 2565,
       "embeddable": true
     },
     {
@@ -293,6 +334,7 @@
       "title": "FULL RACE: Race 7 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
       "year": 2023,
       "published": "2026-07-22T07:00:31Z",
+      "duration": 2529,
       "embeddable": true
     },
     {
@@ -300,6 +342,7 @@
       "title": "FULL RACE: Race 12 - Perth SuperNight | Throwback | 2019 Supercars Championship",
       "year": 2019,
       "published": "2026-07-20T07:31:52Z",
+      "duration": 4944,
       "embeddable": true
     },
     {
@@ -307,6 +350,7 @@
       "title": "FULL RACE: Race 10 - 2024 Perth SuperSprint | Throwback | Repco Supercars Championship",
       "year": 2024,
       "published": "2026-07-17T07:00:19Z",
+      "duration": 3270,
       "embeddable": true
     },
     {
@@ -314,6 +358,7 @@
       "title": "FULL RACE: Race 9 - 2024 Perth SuperSprint | Throwback | Repco Supercars Championship",
       "year": 2024,
       "published": "2026-07-15T07:00:20Z",
+      "duration": 3260,
       "embeddable": true
     },
     {
@@ -321,6 +366,7 @@
       "title": "FULL RACE: Race 11 - 2022 Perth SuperNight | Throwback | Repco Supercars Championship",
       "year": 2022,
       "published": "2026-07-13T07:00:08Z",
+      "duration": 6312,
       "embeddable": true
     },
     {
@@ -328,6 +374,7 @@
       "title": "FULL RACE: Race 13 - 2024 Townsville 500 | Supercars Throwback | 2024 Repco Supercars Championship",
       "year": 2024,
       "published": "2026-07-04T10:00:05Z",
+      "duration": 7049,
       "embeddable": true
     },
     {
@@ -335,6 +382,7 @@
       "title": "FULL RACE: Race 13 - Townsville 400 | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-07-02T08:00:03Z",
+      "duration": 5475,
       "embeddable": true
     },
     {
@@ -342,6 +390,7 @@
       "title": "FULL RACE: Race 18 - Townsville 400 | Throwback | 2019 Supercars Championship",
       "year": 2019,
       "published": "2026-07-01T07:00:36Z",
+      "duration": 5996,
       "embeddable": true
     },
     {
@@ -349,6 +398,7 @@
       "title": "FULL RACE: Race 12 - Darwin Triple Crown | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-06-17T09:05:59Z",
+      "duration": 5419,
       "embeddable": true
     },
     {
@@ -356,6 +406,7 @@
       "title": "FULL RACE: Race 11 - Darwin Triple Crown | Throwback | 2017 Supercars Championship",
       "year": 2017,
       "published": "2026-06-17T06:20:46Z",
+      "duration": 3698,
       "embeddable": true
     },
     {
@@ -363,6 +414,7 @@
       "title": "FULL RACE: Race 13 - Darwin Triple Crown | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-06-14T02:00:05Z",
+      "duration": 6001,
       "embeddable": true
     },
     {
@@ -370,6 +422,7 @@
       "title": "FULL RACE: Race 12 - Darwin Triple Crown | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-06-12T07:00:04Z",
+      "duration": 3478,
       "embeddable": true
     },
     {
@@ -377,6 +430,7 @@
       "title": "FULL RACE: Race 9 - Hidden Valley Raceway | Throwback | 2004 V8 Supercar Championship Series",
       "year": 2004,
       "published": "2026-06-10T06:00:28Z",
+      "duration": 2191,
       "embeddable": true
     },
     {
@@ -384,6 +438,7 @@
       "title": "FULL RACE: Race 2 - Clipsal 500 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-06-06T06:00:22Z",
+      "duration": 7911,
       "embeddable": true
     },
     {
@@ -391,6 +446,7 @@
       "title": "FULL RACE: Race 1 - Clipsal 500 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-06-05T07:00:23Z",
+      "duration": 6743,
       "embeddable": true
     },
     {
@@ -398,6 +454,7 @@
       "title": "FULL RACE: Race 25 - Bathurst 1000 | Throwback | 2008 V8 Supercar Championship Series",
       "year": 2008,
       "published": "2026-06-03T07:00:33Z",
+      "duration": 23366,
       "embeddable": true
     },
     {
@@ -405,6 +462,7 @@
       "title": "FULL RACE: Race 5 - Tasmania SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-05-16T07:00:37Z",
+      "duration": 5286,
       "embeddable": true
     },
     {
@@ -412,6 +470,7 @@
       "title": "FULL RACE: Race 4 - Tasmania SuperSprint | Throwback | 2016 International V8 Supercars Championship",
       "year": 2016,
       "published": "2026-05-15T07:00:30Z",
+      "duration": 3189,
       "embeddable": true
     },
     {
@@ -419,6 +478,7 @@
       "title": "FULL RACE: Race 8 - Tasmania SuperSprint | Throwback | 2018 Virgin Australia Supercars Championship",
       "year": 2018,
       "published": "2026-05-14T07:00:15Z",
+      "duration": 4928,
       "embeddable": true
     },
     {
@@ -426,6 +486,7 @@
       "title": "FULL RACE: No Commentary - Race 22 - Tasmania | Throwback | 2010 V8 Supercar Championship Series",
       "year": 2010,
       "published": "2026-05-08T06:00:41Z",
+      "duration": 5193,
       "embeddable": true
     },
     {
@@ -433,6 +494,7 @@
       "title": "FULL RACE: No Commentary - Race 21 - Tasmania | Throwback | 2010 V8 Supercar Championship Series",
       "year": 2010,
       "published": "2026-05-06T06:00:13Z",
+      "duration": 2705,
       "embeddable": true
     },
     {
@@ -440,6 +502,7 @@
       "title": "FULL RACE: Race 20 - 2022 Townsville 500 | Throwback | Repco Supercars Championship",
       "year": 2022,
       "published": "2026-05-03T08:00:22Z",
+      "duration": 7098,
       "embeddable": true
     },
     {
@@ -447,6 +510,7 @@
       "title": "FULL RACE: Race 13 - 2022 Winton SuperSprint | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-05-02T06:00:19Z",
+      "duration": 3305,
       "embeddable": true
     },
     {
@@ -454,6 +518,7 @@
       "title": "FULL RACE: Race 34 - 2022 Adelaide 500 | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-04-29T07:00:42Z",
+      "duration": 7636,
       "embeddable": true
     },
     {
@@ -461,6 +526,7 @@
       "title": "FULL RACE: Race 1 - 2010 Yas 400 | Throwback | 2010 V8 Supercar Championship Series",
       "year": 2010,
       "published": "2026-04-26T08:00:21Z",
+      "duration": 5438,
       "embeddable": true
     },
     {
@@ -468,6 +534,7 @@
       "title": "FULL RACE: Race 2 - 2020 Adelaide500 | Throwback | 2020 Virgin Australia Supercars Championship",
       "year": 2020,
       "published": "2026-04-25T08:00:58Z",
+      "duration": 7573,
       "embeddable": true
     },
     {
@@ -475,6 +542,7 @@
       "title": "FULL RACE: Race 26 - 2010 Sydney 500 | Throwback | 2010 V8 Supercar Championship Series",
       "year": 2010,
       "published": "2026-04-24T08:00:52Z",
+      "duration": 8200,
       "embeddable": true
     },
     {
@@ -482,6 +550,7 @@
       "title": "FULL RACE: Round 9 - 2003 Sandown 500 | Throwback | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2026-04-09T10:00:00Z",
+      "duration": 6536,
       "embeddable": true
     },
     {
@@ -489,6 +558,7 @@
       "title": "FULL RACE: Race 15 - 2000 Canberra 400 | Throwback | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2026-04-08T08:01:03Z",
+      "duration": 2127,
       "embeddable": true
     },
     {
@@ -496,6 +566,7 @@
       "title": "FULL RACE: Round 8 - 2006 Sandown 500 | Throwback | 2006 V8 Supercar Championship Series",
       "year": 2006,
       "published": "2026-04-07T11:00:03Z",
+      "duration": 9172,
       "embeddable": true
     },
     {
@@ -503,6 +574,7 @@
       "title": "FULL RACE: Race 29 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-04-06T02:00:16Z",
+      "duration": 3946,
       "embeddable": true
     },
     {
@@ -510,6 +582,7 @@
       "title": "FULL RACE: Race 28 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-04-05T02:00:04Z",
+      "duration": 3874,
       "embeddable": true
     },
     {
@@ -517,6 +590,7 @@
       "title": "FULL RACE: Race 27 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-04-04T01:00:21Z",
+      "duration": 3018,
       "embeddable": true
     },
     {
@@ -524,6 +598,7 @@
       "title": "FULL RACE: Round 13 - 2000 Bathurst 1000 | Throwback | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2026-04-03T01:00:46Z",
+      "duration": 19430,
       "embeddable": true
     },
     {
@@ -531,6 +606,7 @@
       "title": "FULL RACE: Race 30 - 2022 Repco Bathurst 1000 | Throwback | 2022 Repco Supercars Championship",
       "year": 2022,
       "published": "2026-04-01T11:11:50Z",
+      "duration": 24647,
       "embeddable": true
     },
     {
@@ -538,6 +614,7 @@
       "title": "FULL RACE: Race 10 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
       "year": 2025,
       "published": "2026-03-30T02:03:12Z",
+      "duration": 5633,
       "embeddable": true
     },
     {
@@ -545,6 +622,7 @@
       "title": "FULL RACE: Race 9 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
       "year": 2025,
       "published": "2026-03-30T02:02:45Z",
+      "duration": 3508,
       "embeddable": true
     },
     {
@@ -552,6 +630,7 @@
       "title": "FULL RACE: Race 8 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
       "year": 2025,
       "published": "2026-03-30T02:02:26Z",
+      "duration": 3757,
       "embeddable": true
     },
     {
@@ -559,6 +638,7 @@
       "title": "FULL RACE: Race 8 - 2024 Taupō Super400 | Supercars Throwback | 2024 Repco Supercars Championship",
       "year": 2024,
       "published": "2026-03-30T02:02:08Z",
+      "duration": 5645,
       "embeddable": true
     },
     {
@@ -566,6 +646,7 @@
       "title": "FULL RACE: Race 7 - 2024 Taupō Super400 | Supercars Throwback | 2024 Repco Supercars Championship",
       "year": 2024,
       "published": "2026-03-30T02:01:39Z",
+      "duration": 6446,
       "embeddable": true
     },
     {
@@ -573,6 +654,7 @@
       "title": "Race 25 - Sydney 500 [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
       "year": 2010,
       "published": "2023-02-19T02:00:16Z",
+      "duration": 6575,
       "embeddable": true
     },
     {
@@ -580,6 +662,7 @@
       "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-18T12:45:01Z",
+      "duration": 7969,
       "embeddable": true
     },
     {
@@ -587,6 +670,7 @@
       "title": "Race 35 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-16T12:45:03Z",
+      "duration": 4377,
       "embeddable": true
     },
     {
@@ -594,6 +678,7 @@
       "title": "Race 34 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-14T12:45:03Z",
+      "duration": 4154,
       "embeddable": true
     },
     {
@@ -601,6 +686,7 @@
       "title": "Race 33 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-12T12:45:01Z",
+      "duration": 5455,
       "embeddable": true
     },
     {
@@ -608,6 +694,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2023-02-11T07:30:14Z",
+      "duration": 7170,
       "embeddable": true
     },
     {
@@ -615,6 +702,7 @@
       "title": "Race 32 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-10T12:45:03Z",
+      "duration": 2243,
       "embeddable": true
     },
     {
@@ -622,6 +710,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2023-02-09T07:30:03Z",
+      "duration": 6646,
       "embeddable": true
     },
     {
@@ -629,6 +718,7 @@
       "title": "Race 31 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-08T12:45:02Z",
+      "duration": 2214,
       "embeddable": true
     },
     {
@@ -636,6 +726,7 @@
       "title": "Race 30 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-02-06T12:45:01Z",
+      "duration": 5752,
       "embeddable": true
     },
     {
@@ -643,6 +734,7 @@
       "title": "Race 17 - Phillip Island 500 [Full Race - SuperArchive] | 2009 V8 Supercars Championship",
       "year": 2009,
       "published": "2023-01-30T06:30:11Z",
+      "duration": 10847,
       "embeddable": true
     },
     {
@@ -650,6 +742,7 @@
       "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-29T12:45:02Z",
+      "duration": 2582,
       "embeddable": true
     },
     {
@@ -657,6 +750,7 @@
       "title": "Race 24 - Sandown Challenge [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
       "year": 2010,
       "published": "2023-01-29T07:30:10Z",
+      "duration": 4775,
       "embeddable": true
     },
     {
@@ -664,6 +758,7 @@
       "title": "Race 28 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-28T12:45:01Z",
+      "duration": 2330,
       "embeddable": true
     },
     {
@@ -671,6 +766,7 @@
       "title": "Race 29 - Bathurst 1000 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2023-01-25T23:30:12Z",
+      "duration": 21407,
       "embeddable": true
     },
     {
@@ -678,6 +774,7 @@
       "title": "Race 27 - Gold Coast 600 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-25T12:45:02Z",
+      "duration": 9183,
       "embeddable": true
     },
     {
@@ -685,6 +782,7 @@
       "title": "Race 26 - Gold Coast 600 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-24T12:45:01Z",
+      "duration": 8776,
       "embeddable": true
     },
     {
@@ -692,6 +790,7 @@
       "title": "FULL RACE: Race 25 - Bathurst 1000 | Throwback | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-22T12:45:11Z",
+      "duration": 24325,
       "embeddable": true
     },
     {
@@ -699,6 +798,7 @@
       "title": "Race 24 - Sandown 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-20T12:45:02Z",
+      "duration": 12981,
       "embeddable": true
     },
     {
@@ -706,6 +806,7 @@
       "title": "Race 23 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-18T12:45:04Z",
+      "duration": 6313,
       "embeddable": true
     },
     {
@@ -713,6 +814,7 @@
       "title": "Race 17 - Ipswich 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2023-01-17T07:30:10Z",
+      "duration": 5105,
       "embeddable": true
     },
     {
@@ -720,6 +822,7 @@
       "title": "Race 22 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-16T12:45:01Z",
+      "duration": 2406,
       "embeddable": true
     },
     {
@@ -727,6 +830,7 @@
       "title": "Race 21 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-14T12:45:04Z",
+      "duration": 2232,
       "embeddable": true
     },
     {
@@ -734,6 +838,7 @@
       "title": "Race 20 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-12T12:45:02Z",
+      "duration": 5690,
       "embeddable": true
     },
     {
@@ -741,6 +846,7 @@
       "title": "Race 19 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-10T12:45:03Z",
+      "duration": 2268,
       "embeddable": true
     },
     {
@@ -748,6 +854,7 @@
       "title": "Race 18 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-08T12:45:00Z",
+      "duration": 2288,
       "embeddable": true
     },
     {
@@ -755,6 +862,7 @@
       "title": "Race 17 - Townsville 400 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-06T12:45:03Z",
+      "duration": 6377,
       "embeddable": true
     },
     {
@@ -762,6 +870,7 @@
       "title": "Race 16 - Townsville 400 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-04T12:45:00Z",
+      "duration": 6207,
       "embeddable": true
     },
     {
@@ -769,6 +878,7 @@
       "title": "Race 15 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2023-01-02T12:45:02Z",
+      "duration": 5728,
       "embeddable": true
     },
     {
@@ -776,6 +886,7 @@
       "title": "Race 14 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-31T12:45:02Z",
+      "duration": 2632,
       "embeddable": true
     },
     {
@@ -783,6 +894,7 @@
       "title": "Race 29 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-31T12:45:02Z",
+      "duration": 2468,
       "embeddable": true
     },
     {
@@ -790,6 +902,7 @@
       "title": "Race 12 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-27T12:45:02Z",
+      "duration": 7129,
       "embeddable": true
     },
     {
@@ -797,6 +910,7 @@
       "title": "Race 11 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-25T12:45:00Z",
+      "duration": 2648,
       "embeddable": true
     },
     {
@@ -804,6 +918,7 @@
       "title": "Race 10 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-23T12:45:00Z",
+      "duration": 2451,
       "embeddable": true
     },
     {
@@ -811,6 +926,7 @@
       "title": "Race 9 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-21T12:45:01Z",
+      "duration": 6124,
       "embeddable": true
     },
     {
@@ -818,6 +934,7 @@
       "title": "Race 8 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-19T12:45:03Z",
+      "duration": 2297,
       "embeddable": true
     },
     {
@@ -825,6 +942,7 @@
       "title": "Race 7 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-17T12:45:05Z",
+      "duration": 2153,
       "embeddable": true
     },
     {
@@ -832,6 +950,7 @@
       "title": "Race 6 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-16T12:45:02Z",
+      "duration": 5439,
       "embeddable": true
     },
     {
@@ -839,6 +958,7 @@
       "title": "Race 5 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-14T12:45:04Z",
+      "duration": 2242,
       "embeddable": true
     },
     {
@@ -846,6 +966,7 @@
       "title": "Race 4 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-12-12T12:45:02Z",
+      "duration": 2267,
       "embeddable": true
     },
     {
@@ -853,6 +974,7 @@
       "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-11-29T12:45:01Z",
+      "duration": 8173,
       "embeddable": true
     },
     {
@@ -860,6 +982,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
       "year": 2015,
       "published": "2022-11-28T12:45:01Z",
+      "duration": 4563,
       "embeddable": true
     },
     {
@@ -867,6 +990,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2015 International V8 Supercars Championship",
       "year": 2015,
       "published": "2022-11-25T10:46:10Z",
+      "duration": 4610,
       "embeddable": true
     },
     {
@@ -874,6 +998,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2022-05-13T08:00:15Z",
+      "duration": 6042,
       "embeddable": true
     },
     {
@@ -881,6 +1006,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race Recap - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2022-05-13T07:45:00Z",
+      "duration": 2019,
       "embeddable": true
     },
     {
@@ -888,6 +1014,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-05-08T08:00:15Z",
+      "duration": 8401,
       "embeddable": true
     },
     {
@@ -895,6 +1022,7 @@
       "title": "Race 26 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-05-07T08:00:14Z",
+      "duration": 2484,
       "embeddable": true
     },
     {
@@ -902,6 +1030,7 @@
       "title": "Race 25 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-28T08:00:13Z",
+      "duration": 2569,
       "embeddable": true
     },
     {
@@ -909,6 +1038,7 @@
       "title": "Race 24 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-26T08:00:13Z",
+      "duration": 1544,
       "embeddable": true
     },
     {
@@ -916,6 +1046,7 @@
       "title": "Race 14 - Winton Motor Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-21T08:00:15Z",
+      "duration": 4661,
       "embeddable": true
     },
     {
@@ -923,6 +1054,7 @@
       "title": "Race 12 - Barbagallo Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-18T08:00:10Z",
+      "duration": 2078,
       "embeddable": true
     },
     {
@@ -930,6 +1062,7 @@
       "title": "Race 11 - Barbagallo Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-17T08:00:18Z",
+      "duration": 2418,
       "embeddable": true
     },
     {
@@ -937,6 +1070,7 @@
       "title": "Race 20 - Gold Coast 600 [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
       "year": 2010,
       "published": "2022-04-15T08:00:13Z",
+      "duration": 9291,
       "embeddable": true
     },
     {
@@ -944,6 +1078,7 @@
       "title": "Race 5 - V8 International Pukekohe [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-06T08:00:29Z",
+      "duration": 1721,
       "embeddable": true
     },
     {
@@ -951,6 +1086,7 @@
       "title": "Race 4 - V8 International Pukekohe [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-04T08:00:10Z",
+      "duration": 1771,
       "embeddable": true
     },
     {
@@ -958,6 +1094,7 @@
       "title": "Race 3 - Eastern Creek [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-04-03T08:00:15Z",
+      "duration": 4085,
       "embeddable": true
     },
     {
@@ -965,6 +1102,7 @@
       "title": "Race 17 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-04-01T07:00:12Z",
+      "duration": 1621,
       "embeddable": true
     },
     {
@@ -972,6 +1110,7 @@
       "title": "Race 16 - Oran Park [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-03-24T07:00:13Z",
+      "duration": 2636,
       "embeddable": true
     },
     {
@@ -979,6 +1118,7 @@
       "title": "Race 15 - Oran Park [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2022-03-22T07:00:14Z",
+      "duration": 2003,
       "embeddable": true
     },
     {
@@ -986,6 +1126,7 @@
       "title": "Race 23 - Sandown Challenge [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
       "year": 2010,
       "published": "2022-03-20T07:00:12Z",
+      "duration": 4646,
       "embeddable": true
     },
     {
@@ -993,6 +1134,7 @@
       "title": "Race 33 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-03-18T07:00:11Z",
+      "duration": 2707,
       "embeddable": true
     },
     {
@@ -1000,6 +1142,7 @@
       "title": "Race 13 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2022-03-13T07:00:18Z",
+      "duration": 2962,
       "embeddable": true
     },
     {
@@ -1007,6 +1150,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2022-03-11T07:00:12Z",
+      "duration": 4038,
       "embeddable": true
     },
     {
@@ -1014,6 +1158,7 @@
       "title": "Race 29 - Sandown International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2022-03-03T07:00:15Z",
+      "duration": 7182,
       "embeddable": true
     },
     {
@@ -1021,6 +1166,7 @@
       "title": "Race 4: Leg 2 - Adelaide 500 [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-03-02T07:00:12Z",
+      "duration": 5866,
       "embeddable": true
     },
     {
@@ -1028,6 +1174,7 @@
       "title": "Race 32 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-02-27T07:00:14Z",
+      "duration": 2473,
       "embeddable": true
     },
     {
@@ -1035,6 +1182,7 @@
       "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-02-25T07:00:14Z",
+      "duration": 2850,
       "embeddable": true
     },
     {
@@ -1042,6 +1190,7 @@
       "title": "Race 15 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-02-20T07:00:15Z",
+      "duration": 2776,
       "embeddable": true
     },
     {
@@ -1049,6 +1198,7 @@
       "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-02-18T07:00:14Z",
+      "duration": 2687,
       "embeddable": true
     },
     {
@@ -1056,6 +1206,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2022-02-13T07:00:16Z",
+      "duration": 6705,
       "embeddable": true
     },
     {
@@ -1063,6 +1214,7 @@
       "title": "Race 17 - Queensland 300 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2022-02-11T07:00:14Z",
+      "duration": 5579,
       "embeddable": true
     },
     {
@@ -1070,6 +1222,7 @@
       "title": "Race 17 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-02-05T07:00:12Z",
+      "duration": 3597,
       "embeddable": true
     },
     {
@@ -1077,6 +1230,7 @@
       "title": "Race 11 - Phillip Island [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2022,
       "published": "2022-02-02T07:00:15Z",
+      "duration": 1385,
       "embeddable": true
     },
     {
@@ -1084,6 +1238,7 @@
       "title": "Race 2 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-30T07:00:12Z",
+      "duration": 1251,
       "embeddable": true
     },
     {
@@ -1091,6 +1246,7 @@
       "title": "Race 9 - Hidden Valley Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2022-01-27T07:00:10Z",
+      "duration": 2596,
       "embeddable": true
     },
     {
@@ -1098,6 +1254,7 @@
       "title": "Race 6 - Eastern Creek [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2022-01-24T07:00:14Z",
+      "duration": 2145,
       "embeddable": true
     },
     {
@@ -1105,6 +1262,7 @@
       "title": "Race 3 - Sandown Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2022,
       "published": "2022-01-23T07:00:14Z",
+      "duration": 1307,
       "embeddable": true
     },
     {
@@ -1112,6 +1270,7 @@
       "title": "Race 28 - Sandown International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2022-01-21T07:00:14Z",
+      "duration": 2867,
       "embeddable": true
     },
     {
@@ -1119,6 +1278,7 @@
       "title": "Race 3 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-19T07:00:13Z",
+      "duration": 1445,
       "embeddable": true
     },
     {
@@ -1126,6 +1286,7 @@
       "title": "Race 1 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-17T07:00:16Z",
+      "duration": 1389,
       "embeddable": true
     },
     {
@@ -1133,6 +1294,7 @@
       "title": "Race 16 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2022-01-16T07:00:13Z",
+      "duration": 2952,
       "embeddable": true
     },
     {
@@ -1140,6 +1302,7 @@
       "title": "Race 10 - Phillip Island [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2022,
       "published": "2022-01-14T07:00:17Z",
+      "duration": 1363,
       "embeddable": true
     },
     {
@@ -1147,6 +1310,7 @@
       "title": "Race 8 - Hidden Valley Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2022-01-12T07:00:12Z",
+      "duration": 2088,
       "embeddable": true
     },
     {
@@ -1154,6 +1318,7 @@
       "title": "Race 5 - Eastern Creek [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2022-01-10T07:00:14Z",
+      "duration": 2403,
       "embeddable": true
     },
     {
@@ -1161,6 +1326,7 @@
       "title": "Race 13 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-09T07:00:10Z",
+      "duration": 1527,
       "embeddable": true
     },
     {
@@ -1168,6 +1334,7 @@
       "title": "Race 12 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-08T07:00:01Z",
+      "duration": 1397,
       "embeddable": true
     },
     {
@@ -1175,6 +1342,7 @@
       "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-07T07:00:13Z",
+      "duration": 1402,
       "embeddable": true
     },
     {
@@ -1182,6 +1350,7 @@
       "title": "Race 9 - Hidden Valley Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2022-01-05T07:00:09Z",
+      "duration": 2358,
       "embeddable": true
     },
     {
@@ -1189,6 +1358,7 @@
       "title": "Race 30 - Oran Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2022,
       "published": "2022-01-04T07:00:03Z",
+      "duration": 1848,
       "embeddable": true
     },
     {
@@ -1196,6 +1366,7 @@
       "title": "Race 7 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-03T07:00:12Z",
+      "duration": 1542,
       "embeddable": true
     },
     {
@@ -1203,6 +1374,7 @@
       "title": "Race 6 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-02T07:00:01Z",
+      "duration": 1523,
       "embeddable": true
     },
     {
@@ -1210,6 +1382,7 @@
       "title": "Race 5 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2022,
       "published": "2022-01-01T07:00:13Z",
+      "duration": 1431,
       "embeddable": true
     },
     {
@@ -1217,6 +1390,7 @@
       "title": "Race 34 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-12-31T07:00:14Z",
+      "duration": 3727,
       "embeddable": true
     },
     {
@@ -1224,6 +1398,7 @@
       "title": "Race 27 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-12-30T07:00:00Z",
+      "duration": 1607,
       "embeddable": true
     },
     {
@@ -1231,6 +1406,7 @@
       "title": "Race 26 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-12-29T07:00:23Z",
+      "duration": 1727,
       "embeddable": true
     },
     {
@@ -1238,6 +1414,7 @@
       "title": "Race 19 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-12-28T07:00:10Z",
+      "duration": 1546,
       "embeddable": true
     },
     {
@@ -1245,6 +1422,7 @@
       "title": "Race 18 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-12-27T07:00:02Z",
+      "duration": 1099,
       "embeddable": true
     },
     {
@@ -1252,6 +1430,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-12-26T07:00:11Z",
+      "duration": 2990,
       "embeddable": true
     },
     {
@@ -1259,6 +1438,7 @@
       "title": "Race 22 - Eastern Creek Main Event [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-12-25T07:00:15Z",
+      "duration": 5504,
       "embeddable": true
     },
     {
@@ -1266,6 +1446,7 @@
       "title": "Race 21 - Eastern Creek Main Event [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-12-24T07:00:11Z",
+      "duration": 3390,
       "embeddable": true
     },
     {
@@ -1273,6 +1454,7 @@
       "title": "Race 25 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-12-23T07:00:01Z",
+      "duration": 1448,
       "embeddable": true
     },
     {
@@ -1280,6 +1462,7 @@
       "title": "Race 7 - Perth 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-12-22T07:00:14Z",
+      "duration": 2421,
       "embeddable": true
     },
     {
@@ -1287,6 +1470,7 @@
       "title": "Race 14 - Winton Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-12-20T07:00:20Z",
+      "duration": 1326,
       "embeddable": true
     },
     {
@@ -1294,6 +1478,7 @@
       "title": "Race 13 - Winton Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-12-19T07:00:07Z",
+      "duration": 1440,
       "embeddable": true
     },
     {
@@ -1301,6 +1486,7 @@
       "title": "Race 27 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-12-18T07:00:01Z",
+      "duration": 2407,
       "embeddable": true
     },
     {
@@ -1308,6 +1494,7 @@
       "title": "Race 26 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-12-17T07:00:03Z",
+      "duration": 1963,
       "embeddable": true
     },
     {
@@ -1315,6 +1502,7 @@
       "title": "Race 25 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-12-16T07:00:15Z",
+      "duration": 2198,
       "embeddable": true
     },
     {
@@ -1322,6 +1510,7 @@
       "title": "Race 20 - Oran Park [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-12-15T07:00:08Z",
+      "duration": 2394,
       "embeddable": true
     },
     {
@@ -1329,6 +1518,7 @@
       "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-12-14T07:00:02Z",
+      "duration": 2248,
       "embeddable": true
     },
     {
@@ -1336,6 +1526,7 @@
       "title": "Race 5 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-12-13T07:00:14Z",
+      "duration": 1608,
       "embeddable": true
     },
     {
@@ -1343,6 +1534,7 @@
       "title": "Race 4 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-12-12T07:00:29Z",
+      "duration": 1298,
       "embeddable": true
     },
     {
@@ -1350,6 +1542,7 @@
       "title": "Race 3 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-12-11T07:00:03Z",
+      "duration": 1592,
       "embeddable": true
     },
     {
@@ -1357,6 +1550,7 @@
       "title": "Race 16 - Sandown Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-12-11T07:00:02Z",
+      "duration": 1446,
       "embeddable": true
     },
     {
@@ -1364,6 +1558,7 @@
       "title": "Race 10 - Hidden Valley Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-12-10T07:00:12Z",
+      "duration": 2347,
       "embeddable": true
     },
     {
@@ -1371,6 +1566,7 @@
       "title": "Race 14 - Sandown Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-12-09T07:00:14Z",
+      "duration": 1504,
       "embeddable": true
     },
     {
@@ -1378,6 +1574,7 @@
       "title": "Race 25 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-28T07:00:13Z",
+      "duration": 1452,
       "embeddable": true
     },
     {
@@ -1385,6 +1582,7 @@
       "title": "Race 24 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-27T07:00:14Z",
+      "duration": 1546,
       "embeddable": true
     },
     {
@@ -1392,6 +1590,7 @@
       "title": "Race 23 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-26T07:00:14Z",
+      "duration": 1679,
       "embeddable": true
     },
     {
@@ -1399,6 +1598,7 @@
       "title": "Race 10 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-25T07:00:13Z",
+      "duration": 1328,
       "embeddable": true
     },
     {
@@ -1406,6 +1606,7 @@
       "title": "Race 9 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-24T07:00:16Z",
+      "duration": 1338,
       "embeddable": true
     },
     {
@@ -1413,6 +1614,7 @@
       "title": "Race 8 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-11-23T07:00:14Z",
+      "duration": 1886,
       "embeddable": true
     },
     {
@@ -1420,6 +1622,7 @@
       "title": "Race 32 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-22T07:00:09Z",
+      "duration": 1472,
       "embeddable": true
     },
     {
@@ -1427,6 +1630,7 @@
       "title": "Race 25 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-19T07:00:12Z",
+      "duration": 1555,
       "embeddable": true
     },
     {
@@ -1434,6 +1638,7 @@
       "title": "Race 31 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-18T07:00:12Z",
+      "duration": 1461,
       "embeddable": true
     },
     {
@@ -1441,6 +1646,7 @@
       "title": "Race 30 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-17T07:00:12Z",
+      "duration": 1422,
       "embeddable": true
     },
     {
@@ -1448,6 +1654,7 @@
       "title": "Race 23 - Calder Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-11-16T07:00:14Z",
+      "duration": 1312,
       "embeddable": true
     },
     {
@@ -1455,6 +1662,7 @@
       "title": "Race 22 - Calder Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-11-14T13:00:32Z",
+      "duration": 1355,
       "embeddable": true
     },
     {
@@ -1462,6 +1670,7 @@
       "title": "Race 10 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-12T07:00:13Z",
+      "duration": 1382,
       "embeddable": true
     },
     {
@@ -1469,6 +1678,7 @@
       "title": "Race 9 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-11T07:00:10Z",
+      "duration": 1344,
       "embeddable": true
     },
     {
@@ -1476,6 +1686,7 @@
       "title": "Race 8 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-10T07:00:11Z",
+      "duration": 1382,
       "embeddable": true
     },
     {
@@ -1483,6 +1694,7 @@
       "title": "Race 24 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-08T07:00:14Z",
+      "duration": 1391,
       "embeddable": true
     },
     {
@@ -1490,6 +1702,7 @@
       "title": "Race 23 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-11-05T07:00:09Z",
+      "duration": 1465,
       "embeddable": true
     },
     {
@@ -1497,6 +1710,7 @@
       "title": "Race 16 - Hidden Valley Raceway [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-11-04T07:00:11Z",
+      "duration": 3305,
       "embeddable": true
     },
     {
@@ -1504,6 +1718,7 @@
       "title": "Race 15 - Hidden Valley Raceway [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-11-03T07:00:22Z",
+      "duration": 2480,
       "embeddable": true
     },
     {
@@ -1511,6 +1726,7 @@
       "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-11-02T07:00:15Z",
+      "duration": 2379,
       "embeddable": true
     },
     {
@@ -1518,6 +1734,7 @@
       "title": "Race 10 - Hidden Valley Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-11-01T07:00:02Z",
+      "duration": 2551,
       "embeddable": true
     },
     {
@@ -1525,6 +1742,7 @@
       "title": "Race 8 - Perth 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-10-28T07:00:12Z",
+      "duration": 3382,
       "embeddable": true
     },
     {
@@ -1532,6 +1750,7 @@
       "title": "Race 32 - Queensland 500 [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-10-27T07:00:12Z",
+      "duration": 10175,
       "embeddable": true
     },
     {
@@ -1539,6 +1758,7 @@
       "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-10-26T07:00:11Z",
+      "duration": 3201,
       "embeddable": true
     },
     {
@@ -1546,6 +1766,7 @@
       "title": "Race 7 - Perth 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-10-25T07:00:12Z",
+      "duration": 3435,
       "embeddable": true
     },
     {
@@ -1553,6 +1774,7 @@
       "title": "Race 30 - V8 Ultimate Sandown [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-10-21T07:00:14Z",
+      "duration": 3788,
       "embeddable": true
     },
     {
@@ -1560,6 +1782,7 @@
       "title": "Race 15 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-10-20T07:00:12Z",
+      "duration": 1587,
       "embeddable": true
     },
     {
@@ -1567,6 +1790,7 @@
       "title": "Race 14 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-10-19T07:00:09Z",
+      "duration": 1568,
       "embeddable": true
     },
     {
@@ -1574,6 +1798,7 @@
       "title": "Race 13 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-10-18T07:00:12Z",
+      "duration": 1519,
       "embeddable": true
     },
     {
@@ -1581,6 +1806,7 @@
       "title": "Race 29 - V8 Ultimate Sandown [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-10-14T07:00:11Z",
+      "duration": 3004,
       "embeddable": true
     },
     {
@@ -1588,6 +1814,7 @@
       "title": "Race 22 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-10-13T07:00:13Z",
+      "duration": 1407,
       "embeddable": true
     },
     {
@@ -1595,6 +1822,7 @@
       "title": "Race 21 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-10-12T07:00:11Z",
+      "duration": 1594,
       "embeddable": true
     },
     {
@@ -1602,6 +1830,7 @@
       "title": "Race 20 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-10-11T07:00:12Z",
+      "duration": 1487,
       "embeddable": true
     },
     {
@@ -1609,6 +1838,7 @@
       "title": "Race 3 - Phillip Island [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-10-07T07:00:12Z",
+      "duration": 4392,
       "embeddable": true
     },
     {
@@ -1616,6 +1846,7 @@
       "title": "Race 27 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-10-06T07:00:15Z",
+      "duration": 2005,
       "embeddable": true
     },
     {
@@ -1623,6 +1854,7 @@
       "title": "Race 26 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-10-05T07:00:12Z",
+      "duration": 2643,
       "embeddable": true
     },
     {
@@ -1630,6 +1862,7 @@
       "title": "Race 25 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-10-04T07:00:13Z",
+      "duration": 2014,
       "embeddable": true
     },
     {
@@ -1637,6 +1870,7 @@
       "title": "Race 8 - Perth 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-09-30T08:00:13Z",
+      "duration": 2273,
       "embeddable": true
     },
     {
@@ -1644,6 +1878,7 @@
       "title": "Race 22 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-29T00:00:14Z",
+      "duration": 1493,
       "embeddable": true
     },
     {
@@ -1651,6 +1886,7 @@
       "title": "Race 21 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-28T08:00:11Z",
+      "duration": 1375,
       "embeddable": true
     },
     {
@@ -1658,6 +1894,7 @@
       "title": "Race 20 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-27T08:00:11Z",
+      "duration": 1465,
       "embeddable": true
     },
     {
@@ -1665,6 +1902,7 @@
       "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-09-26T00:00:02Z",
+      "duration": 9598,
       "embeddable": true
     },
     {
@@ -1672,6 +1910,7 @@
       "title": "Race 16 - Canberra 400 [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-25T00:30:14Z",
+      "duration": 4595,
       "embeddable": true
     },
     {
@@ -1679,6 +1918,7 @@
       "title": "Race 16 - Barbagallo 300 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-09-21T08:00:12Z",
+      "duration": 2050,
       "embeddable": true
     },
     {
@@ -1686,6 +1926,7 @@
       "title": "Race 15 - Barbagallo 300 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-09-19T08:00:12Z",
+      "duration": 1997,
       "embeddable": true
     },
     {
@@ -1693,6 +1934,7 @@
       "title": "Race 21 - Queensland 500 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-09-15T00:00:11Z",
+      "duration": 7062,
       "embeddable": true
     },
     {
@@ -1700,6 +1942,7 @@
       "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-09-13T08:00:12Z",
+      "duration": 3410,
       "embeddable": true
     },
     {
@@ -1707,6 +1950,7 @@
       "title": "Race 12 - Queensland 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-09-12T00:00:15Z",
+      "duration": 4810,
       "embeddable": true
     },
     {
@@ -1714,6 +1958,7 @@
       "title": "Race 19 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-10T10:00:12Z",
+      "duration": 1458,
       "embeddable": true
     },
     {
@@ -1721,6 +1966,7 @@
       "title": "Race 18 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-10T09:00:13Z",
+      "duration": 1327,
       "embeddable": true
     },
     {
@@ -1728,6 +1974,7 @@
       "title": "Race 17 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-09-10T08:00:11Z",
+      "duration": 1509,
       "embeddable": true
     },
     {
@@ -1735,6 +1982,7 @@
       "title": "Race 23 - Winton Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-09-09T09:00:15Z",
+      "duration": 2621,
       "embeddable": true
     },
     {
@@ -1742,6 +1990,7 @@
       "title": "Race 22 - Winton Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-09-09T08:00:14Z",
+      "duration": 1950,
       "embeddable": true
     },
     {
@@ -1749,6 +1998,7 @@
       "title": "Race 33 - Bathurst 1000 [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-09-05T00:00:12Z",
+      "duration": 17725,
       "embeddable": true
     },
     {
@@ -1756,6 +2006,7 @@
       "title": "Race 2 - Phillip Island [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-09-03T08:00:12Z",
+      "duration": 2514,
       "embeddable": true
     },
     {
@@ -1763,6 +2014,7 @@
       "title": "Race 1 - Phillip Island [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-08-30T08:00:13Z",
+      "duration": 2468,
       "embeddable": true
     },
     {
@@ -1770,6 +2022,7 @@
       "title": "Race 24 - Bathurst 1000 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-08-29T00:00:14Z",
+      "duration": 9885,
       "embeddable": true
     },
     {
@@ -1777,6 +2030,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-08-26T08:00:16Z",
+      "duration": 7627,
       "embeddable": true
     },
     {
@@ -1784,6 +2038,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-08-23T08:00:15Z",
+      "duration": 8053,
       "embeddable": true
     },
     {
@@ -1791,6 +2046,7 @@
       "title": "Race 22 - Bathurst 1000 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-08-22T00:00:16Z",
+      "duration": 16491,
       "embeddable": true
     },
     {
@@ -1798,6 +2054,7 @@
       "title": "Race 4 - Adelaide 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-08-21T08:00:12Z",
+      "duration": 3141,
       "embeddable": true
     },
     {
@@ -1805,6 +2062,7 @@
       "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-08-20T08:30:05Z",
+      "duration": 2431,
       "embeddable": true
     },
     {
@@ -1812,6 +2070,7 @@
       "title": "Race 31 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-08-19T08:30:14Z",
+      "duration": 1571,
       "embeddable": true
     },
     {
@@ -1819,6 +2078,7 @@
       "title": "Race 30 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-08-18T08:30:02Z",
+      "duration": 1474,
       "embeddable": true
     },
     {
@@ -1826,6 +2086,7 @@
       "title": "Race 29 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-08-17T08:30:13Z",
+      "duration": 1496,
       "embeddable": true
     },
     {
@@ -1833,6 +2094,7 @@
       "title": "Race 18 - Phillip Island Finale [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-16T09:30:04Z",
+      "duration": 1162,
       "embeddable": true
     },
     {
@@ -1840,6 +2102,7 @@
       "title": "Race 17 - Phillip Island Finale [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-16T08:30:06Z",
+      "duration": 1424,
       "embeddable": true
     },
     {
@@ -1847,6 +2110,7 @@
       "title": "Race 14 - Oran Park 400 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-15T09:30:12Z",
+      "duration": 1151,
       "embeddable": true
     },
     {
@@ -1854,6 +2118,7 @@
       "title": "Race 13 - Oran Park 400 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-15T08:30:10Z",
+      "duration": 972,
       "embeddable": true
     },
     {
@@ -1861,6 +2126,7 @@
       "title": "Race 11 - Queensland 300 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-14T07:00:13Z",
+      "duration": 1114,
       "embeddable": true
     },
     {
@@ -1868,6 +2134,7 @@
       "title": "Race 10 - Queensland 300 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-14T06:00:16Z",
+      "duration": 905,
       "embeddable": true
     },
     {
@@ -1875,6 +2142,7 @@
       "title": "Race 20 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-08-13T09:30:14Z",
+      "duration": 3619,
       "embeddable": true
     },
     {
@@ -1882,6 +2150,7 @@
       "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-08-13T08:30:13Z",
+      "duration": 3307,
       "embeddable": true
     },
     {
@@ -1889,6 +2158,7 @@
       "title": "Race 8 - Winton Raceway [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-13T07:00:28Z",
+      "duration": 1210,
       "embeddable": true
     },
     {
@@ -1896,6 +2166,7 @@
       "title": "Race 7 - Winton Raceway [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-13T06:30:00Z",
+      "duration": 923,
       "embeddable": true
     },
     {
@@ -1903,6 +2174,7 @@
       "title": "Race 5 - Wakefield Park [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-12T09:00:12Z",
+      "duration": 1068,
       "embeddable": true
     },
     {
@@ -1910,6 +2182,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-11T09:30:14Z",
+      "duration": 1206,
       "embeddable": true
     },
     {
@@ -1917,6 +2190,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
       "year": 2007,
       "published": "2021-08-11T08:30:14Z",
+      "duration": 1374,
       "embeddable": true
     },
     {
@@ -1924,6 +2198,7 @@
       "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-10T09:30:11Z",
+      "duration": 1455,
       "embeddable": true
     },
     {
@@ -1931,6 +2206,7 @@
       "title": "Race 14 - Winton Raceway [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-09T09:30:15Z",
+      "duration": 1070,
       "embeddable": true
     },
     {
@@ -1938,6 +2214,7 @@
       "title": "Race 13 - Winton Raceway [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-09T08:30:15Z",
+      "duration": 1153,
       "embeddable": true
     },
     {
@@ -1945,6 +2222,7 @@
       "title": "Race 11 - Ipswich 300 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-08T09:30:10Z",
+      "duration": 1165,
       "embeddable": true
     },
     {
@@ -1952,6 +2230,7 @@
       "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-08T08:30:14Z",
+      "duration": 1037,
       "embeddable": true
     },
     {
@@ -1959,6 +2238,7 @@
       "title": "Race 8 - Sandown 400 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-07T09:30:13Z",
+      "duration": 984,
       "embeddable": true
     },
     {
@@ -1966,6 +2246,7 @@
       "title": "Race 7 - Sandown 400 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-07T08:30:14Z",
+      "duration": 1082,
       "embeddable": true
     },
     {
@@ -1973,6 +2254,7 @@
       "title": "Race 5 - Wakefield Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-06T09:30:12Z",
+      "duration": 1254,
       "embeddable": true
     },
     {
@@ -1980,6 +2262,7 @@
       "title": "Race 4 - Wakefield Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-06T08:30:12Z",
+      "duration": 963,
       "embeddable": true
     },
     {
@@ -1987,6 +2270,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
       "year": 2008,
       "published": "2021-08-05T08:30:12Z",
+      "duration": 1475,
       "embeddable": true
     },
     {
@@ -1994,6 +2278,7 @@
       "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-04T09:30:14Z",
+      "duration": 971,
       "embeddable": true
     },
     {
@@ -2001,6 +2286,7 @@
       "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-04T08:30:13Z",
+      "duration": 1621,
       "embeddable": true
     },
     {
@@ -2008,6 +2294,7 @@
       "title": "Race 16 - Bathurst 1000 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-03T09:30:14Z",
+      "duration": 2856,
       "embeddable": true
     },
     {
@@ -2015,6 +2302,7 @@
       "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-03T08:30:12Z",
+      "duration": 2045,
       "embeddable": true
     },
     {
@@ -2022,6 +2310,7 @@
       "title": "Race 14 - Queensland 300 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-02T09:30:13Z",
+      "duration": 1047,
       "embeddable": true
     },
     {
@@ -2029,6 +2318,7 @@
       "title": "Race 13 - Queensland 300 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-02T08:30:16Z",
+      "duration": 994,
       "embeddable": true
     },
     {
@@ -2036,6 +2326,7 @@
       "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
       "year": 2009,
       "published": "2021-08-01T09:30:14Z",
+      "duration": 1229,
       "embeddable": true
     },
     {
@@ -2043,6 +2334,7 @@
       "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-31T09:30:14Z",
+      "duration": 1113,
       "embeddable": true
     },
     {
@@ -2050,6 +2342,7 @@
       "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-31T08:30:14Z",
+      "duration": 1481,
       "embeddable": true
     },
     {
@@ -2057,6 +2350,7 @@
       "title": "Race 16 - Sandown Challenge [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-31T07:30:12Z",
+      "duration": 1042,
       "embeddable": true
     },
     {
@@ -2064,6 +2358,7 @@
       "title": "Race 15 - Sandown Challenge [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-30T09:30:12Z",
+      "duration": 1055,
       "embeddable": true
     },
     {
@@ -2071,6 +2366,7 @@
       "title": "Race 13 - Bathurst 1000 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-30T07:30:14Z",
+      "duration": 1639,
       "embeddable": true
     },
     {
@@ -2078,6 +2374,7 @@
       "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-29T09:30:10Z",
+      "duration": 1538,
       "embeddable": true
     },
     {
@@ -2085,6 +2382,7 @@
       "title": "Race 11 - Townsville 400 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-29T08:30:14Z",
+      "duration": 1051,
       "embeddable": true
     },
     {
@@ -2092,6 +2390,7 @@
       "title": "Race 10 - Townsville 400 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-29T07:30:13Z",
+      "duration": 905,
       "embeddable": true
     },
     {
@@ -2099,6 +2398,7 @@
       "title": "Race 8 - Winton Raceway [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-28T08:30:15Z",
+      "duration": 1193,
       "embeddable": true
     },
     {
@@ -2106,6 +2406,7 @@
       "title": "Race 5 - Ipswich 300 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-27T08:30:09Z",
+      "duration": 1285,
       "embeddable": true
     },
     {
@@ -2113,6 +2414,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-26T08:30:12Z",
+      "duration": 1114,
       "embeddable": true
     },
     {
@@ -2120,6 +2422,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
       "year": 2010,
       "published": "2021-07-26T07:30:16Z",
+      "duration": 1482,
       "embeddable": true
     },
     {
@@ -2127,6 +2430,7 @@
       "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T09:00:15Z",
+      "duration": 1241,
       "embeddable": true
     },
     {
@@ -2134,6 +2438,7 @@
       "title": "Race 16 - Sydney 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T08:00:16Z",
+      "duration": 1352,
       "embeddable": true
     },
     {
@@ -2141,6 +2446,7 @@
       "title": "Race 15 - Sandown Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T07:00:15Z",
+      "duration": 975,
       "embeddable": true
     },
     {
@@ -2148,6 +2454,7 @@
       "title": "Race 14 - Sandown Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T06:00:14Z",
+      "duration": 999,
       "embeddable": true
     },
     {
@@ -2155,6 +2462,7 @@
       "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T04:00:15Z",
+      "duration": 2070,
       "embeddable": true
     },
     {
@@ -2162,6 +2470,7 @@
       "title": "Race 11 - Bathurst 1000 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T03:00:12Z",
+      "duration": 1918,
       "embeddable": true
     },
     {
@@ -2169,6 +2478,7 @@
       "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-25T02:00:15Z",
+      "duration": 1278,
       "embeddable": true
     },
     {
@@ -2176,6 +2486,7 @@
       "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-24T23:00:15Z",
+      "duration": 1310,
       "embeddable": true
     },
     {
@@ -2183,6 +2494,7 @@
       "title": "Race 4 - Perth Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-24T07:00:13Z",
+      "duration": 1074,
       "embeddable": true
     },
     {
@@ -2190,6 +2502,7 @@
       "title": "Race 3 - Perth Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-24T06:00:14Z",
+      "duration": 1520,
       "embeddable": true
     },
     {
@@ -2197,6 +2510,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
       "year": 2011,
       "published": "2021-07-24T05:00:13Z",
+      "duration": 1433,
       "embeddable": true
     },
     {
@@ -2204,6 +2518,7 @@
       "title": "Race 18 - Sydney Olympic Park [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-24T03:00:14Z",
+      "duration": 1053,
       "embeddable": true
     },
     {
@@ -2211,6 +2526,7 @@
       "title": "Race 17 - Sydney Olympic Park [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-24T02:00:13Z",
+      "duration": 1264,
       "embeddable": true
     },
     {
@@ -2218,6 +2534,7 @@
       "title": "Race 16 - Winton Raceway [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-24T01:00:12Z",
+      "duration": 956,
       "embeddable": true
     },
     {
@@ -2225,6 +2542,7 @@
       "title": "Race 15 - Winton Raceway [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-24T00:00:12Z",
+      "duration": 1139,
       "embeddable": true
     },
     {
@@ -2232,6 +2550,7 @@
       "title": "Race 13 - Bathurst 1000 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-23T06:00:14Z",
+      "duration": 1022,
       "embeddable": true
     },
     {
@@ -2239,6 +2558,7 @@
       "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-23T05:00:14Z",
+      "duration": 1272,
       "embeddable": true
     },
     {
@@ -2246,6 +2566,7 @@
       "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-23T03:00:14Z",
+      "duration": 1295,
       "embeddable": true
     },
     {
@@ -2253,6 +2574,7 @@
       "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-23T01:00:14Z",
+      "duration": 1174,
       "embeddable": true
     },
     {
@@ -2260,6 +2582,7 @@
       "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-23T00:00:15Z",
+      "duration": 935,
       "embeddable": true
     },
     {
@@ -2267,6 +2590,7 @@
       "title": "Race 5 - Perth Challenge [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-22T07:00:14Z",
+      "duration": 1047,
       "embeddable": true
     },
     {
@@ -2274,6 +2598,7 @@
       "title": "Race 3 - Perth Challenge [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-22T05:00:14Z",
+      "duration": 980,
       "embeddable": true
     },
     {
@@ -2281,6 +2606,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-22T04:00:15Z",
+      "duration": 1239,
       "embeddable": true
     },
     {
@@ -2288,6 +2614,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
       "year": 2012,
       "published": "2021-07-22T03:00:17Z",
+      "duration": 1007,
       "embeddable": true
     },
     {
@@ -2295,6 +2622,7 @@
       "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-22T01:00:12Z",
+      "duration": 1074,
       "embeddable": true
     },
     {
@@ -2302,6 +2630,7 @@
       "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-22T00:00:16Z",
+      "duration": 1520,
       "embeddable": true
     },
     {
@@ -2309,6 +2638,7 @@
       "title": "Race 16 - Bathurst 1000 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T07:00:13Z",
+      "duration": 1038,
       "embeddable": true
     },
     {
@@ -2316,6 +2646,7 @@
       "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T06:00:11Z",
+      "duration": 1562,
       "embeddable": true
     },
     {
@@ -2323,6 +2654,7 @@
       "title": "Race 14 - Winton 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T05:00:12Z",
+      "duration": 1054,
       "embeddable": true
     },
     {
@@ -2330,6 +2662,7 @@
       "title": "Race 13 - Winton 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T04:00:14Z",
+      "duration": 1084,
       "embeddable": true
     },
     {
@@ -2337,6 +2670,7 @@
       "title": "Race 11 - Ipswich 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T02:00:11Z",
+      "duration": 1030,
       "embeddable": true
     },
     {
@@ -2344,6 +2678,7 @@
       "title": "Race 9 - Ipswich 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-21T00:00:12Z",
+      "duration": 1505,
       "embeddable": true
     },
     {
@@ -2351,6 +2686,7 @@
       "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T07:00:15Z",
+      "duration": 1055,
       "embeddable": true
     },
     {
@@ -2358,6 +2694,7 @@
       "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T06:00:14Z",
+      "duration": 1438,
       "embeddable": true
     },
     {
@@ -2365,6 +2702,7 @@
       "title": "Race 5 - Perth 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T04:00:16Z",
+      "duration": 1195,
       "embeddable": true
     },
     {
@@ -2372,6 +2710,7 @@
       "title": "Race 4 - Perth 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T03:00:15Z",
+      "duration": 1402,
       "embeddable": true
     },
     {
@@ -2379,6 +2718,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T01:00:15Z",
+      "duration": 973,
       "embeddable": true
     },
     {
@@ -2386,6 +2726,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
       "year": 2013,
       "published": "2021-07-20T00:00:15Z",
+      "duration": 1626,
       "embeddable": true
     },
     {
@@ -2393,6 +2734,7 @@
       "title": "Race 13 - Sydney 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-19T03:00:16Z",
+      "duration": 1020,
       "embeddable": true
     },
     {
@@ -2400,6 +2742,7 @@
       "title": "Race 12 - Sydney 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-19T02:00:16Z",
+      "duration": 1578,
       "embeddable": true
     },
     {
@@ -2407,6 +2750,7 @@
       "title": "Race 11 - Bathurst 250 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-19T01:00:15Z",
+      "duration": 2567,
       "embeddable": true
     },
     {
@@ -2414,6 +2758,7 @@
       "title": "Race 10 - Ipswich 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-19T00:00:11Z",
+      "duration": 1381,
       "embeddable": true
     },
     {
@@ -2421,6 +2766,7 @@
       "title": "Race 9 - Ipswich 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-16T02:00:14Z",
+      "duration": 1220,
       "embeddable": true
     },
     {
@@ -2428,6 +2774,7 @@
       "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-16T01:00:11Z",
+      "duration": 919,
       "embeddable": true
     },
     {
@@ -2435,6 +2782,7 @@
       "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-16T00:00:12Z",
+      "duration": 1683,
       "embeddable": true
     },
     {
@@ -2442,6 +2790,7 @@
       "title": "Race 6 - Perth 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-15T02:00:15Z",
+      "duration": 1021,
       "embeddable": true
     },
     {
@@ -2449,6 +2798,7 @@
       "title": "Race 5 - Perth 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-15T01:00:15Z",
+      "duration": 1580,
       "embeddable": true
     },
     {
@@ -2456,6 +2806,7 @@
       "title": "Race 4 - Winton 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-15T00:00:16Z",
+      "duration": 1348,
       "embeddable": true
     },
     {
@@ -2463,6 +2814,7 @@
       "title": "Race 3 - Winton 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-14T02:00:14Z",
+      "duration": 1250,
       "embeddable": true
     },
     {
@@ -2470,6 +2822,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-14T01:00:12Z",
+      "duration": 1155,
       "embeddable": true
     },
     {
@@ -2477,6 +2830,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
       "year": 2014,
       "published": "2021-07-14T00:00:17Z",
+      "duration": 1388,
       "embeddable": true
     },
     {
@@ -2484,6 +2838,7 @@
       "title": "Race 12 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-07-08T01:00:13Z",
+      "duration": 3466,
       "embeddable": true
     },
     {
@@ -2491,6 +2846,7 @@
       "title": "Race 11 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-07-08T00:00:12Z",
+      "duration": 2991,
       "embeddable": true
     },
     {
@@ -2498,6 +2854,7 @@
       "title": "Race 19 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-07-07T08:30:14Z",
+      "duration": 1872,
       "embeddable": true
     },
     {
@@ -2505,6 +2862,7 @@
       "title": "Race 18 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-07-07T07:30:14Z",
+      "duration": 1564,
       "embeddable": true
     },
     {
@@ -2512,6 +2870,7 @@
       "title": "Race 18 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-07-06T01:00:16Z",
+      "duration": 2691,
       "embeddable": true
     },
     {
@@ -2519,6 +2878,7 @@
       "title": "Race 17 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-07-06T00:00:16Z",
+      "duration": 1411,
       "embeddable": true
     },
     {
@@ -2526,6 +2886,7 @@
       "title": "Race 16 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-07-05T09:30:14Z",
+      "duration": 1463,
       "embeddable": true
     },
     {
@@ -2533,6 +2894,7 @@
       "title": "Race 17 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-07-05T08:30:16Z",
+      "duration": 1896,
       "embeddable": true
     },
     {
@@ -2540,6 +2902,7 @@
       "title": "Race 22 - Bathurst 1000 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-07-04T00:30:17Z",
+      "duration": 26008,
       "embeddable": true
     },
     {
@@ -2547,6 +2910,7 @@
       "title": "Race 13 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-07-03T08:30:13Z",
+      "duration": 3171,
       "embeddable": true
     },
     {
@@ -2554,6 +2918,7 @@
       "title": "Race 12 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-07-02T08:30:15Z",
+      "duration": 1573,
       "embeddable": true
     },
     {
@@ -2561,6 +2926,7 @@
       "title": "Race 11 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-07-01T08:30:14Z",
+      "duration": 1708,
       "embeddable": true
     },
     {
@@ -2568,6 +2934,7 @@
       "title": "Race 28 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-06-30T08:30:16Z",
+      "duration": 1420,
       "embeddable": true
     },
     {
@@ -2575,6 +2942,7 @@
       "title": "Race 27 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-06-29T08:30:06Z",
+      "duration": 1269,
       "embeddable": true
     },
     {
@@ -2582,6 +2950,7 @@
       "title": "Race 26 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
       "year": 2021,
       "published": "2021-06-28T08:30:16Z",
+      "duration": 1773,
       "embeddable": true
     },
     {
@@ -2589,6 +2958,7 @@
       "title": "Race 20 - Sandown 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-06-27T00:00:14Z",
+      "duration": 10158,
       "embeddable": true
     },
     {
@@ -2596,6 +2966,7 @@
       "title": "Race 18 - Oran Park Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-26T08:30:15Z",
+      "duration": 2145,
       "embeddable": true
     },
     {
@@ -2603,6 +2974,7 @@
       "title": "Race 17 - Oran Park Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-25T08:30:16Z",
+      "duration": 2580,
       "embeddable": true
     },
     {
@@ -2610,6 +2982,7 @@
       "title": "Race 4 - Phillip Island [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-24T00:00:15Z",
+      "duration": 2346,
       "embeddable": true
     },
     {
@@ -2617,6 +2990,7 @@
       "title": "Race 3 - Phillip Island [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-23T00:00:15Z",
+      "duration": 2553,
       "embeddable": true
     },
     {
@@ -2624,6 +2998,7 @@
       "title": "Race 24 - Sandown 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-06-21T00:00:17Z",
+      "duration": 12743,
       "embeddable": true
     },
     {
@@ -2631,6 +3006,7 @@
       "title": "Race 16 - Ipswich 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-06-17T09:30:15Z",
+      "duration": 3670,
       "embeddable": true
     },
     {
@@ -2638,6 +3014,7 @@
       "title": "Race 14 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-06-17T01:30:20Z",
+      "duration": 3462,
       "embeddable": true
     },
     {
@@ -2645,6 +3022,7 @@
       "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-06-17T00:30:15Z",
+      "duration": 3238,
       "embeddable": true
     },
     {
@@ -2652,6 +3030,7 @@
       "title": "Race 13 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-06-16T08:30:15Z",
+      "duration": 1411,
       "embeddable": true
     },
     {
@@ -2659,6 +3038,7 @@
       "title": "Race 12 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-06-16T00:30:16Z",
+      "duration": 4516,
       "embeddable": true
     },
     {
@@ -2666,6 +3046,7 @@
       "title": "Race 12 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-06-15T08:30:14Z",
+      "duration": 1233,
       "embeddable": true
     },
     {
@@ -2673,6 +3054,7 @@
       "title": "Race 11 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-06-15T00:30:16Z",
+      "duration": 2085,
       "embeddable": true
     },
     {
@@ -2680,6 +3062,7 @@
       "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-06-14T08:30:15Z",
+      "duration": 1502,
       "embeddable": true
     },
     {
@@ -2687,6 +3070,7 @@
       "title": "Race 10 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-06-14T00:30:15Z",
+      "duration": 3144,
       "embeddable": true
     },
     {
@@ -2694,6 +3078,7 @@
       "title": "Race 21 - Bathurst 1000 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-06-13T00:00:18Z",
+      "duration": 23197,
       "embeddable": true
     },
     {
@@ -2701,6 +3086,7 @@
       "title": "Race 18 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-12T08:30:15Z",
+      "duration": 1504,
       "embeddable": true
     },
     {
@@ -2708,6 +3094,7 @@
       "title": "Race 27 - Sydney 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-06-11T09:30:17Z",
+      "duration": 7868,
       "embeddable": true
     },
     {
@@ -2715,6 +3102,7 @@
       "title": "Race 17 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-11T08:30:15Z",
+      "duration": 1245,
       "embeddable": true
     },
     {
@@ -2722,6 +3110,7 @@
       "title": "Race 16 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-10T08:30:15Z",
+      "duration": 1348,
       "embeddable": true
     },
     {
@@ -2729,6 +3118,7 @@
       "title": "Race 24 - Tasmania Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-06-09T09:30:15Z",
+      "duration": 5272,
       "embeddable": true
     },
     {
@@ -2736,6 +3126,7 @@
       "title": "Race 15 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-09T08:30:16Z",
+      "duration": 1180,
       "embeddable": true
     },
     {
@@ -2743,6 +3134,7 @@
       "title": "Race 23 - Tasmania Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-06-08T09:30:14Z",
+      "duration": 3629,
       "embeddable": true
     },
     {
@@ -2750,6 +3142,7 @@
       "title": "Race 14 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-08T08:30:15Z",
+      "duration": 1205,
       "embeddable": true
     },
     {
@@ -2757,6 +3150,7 @@
       "title": "Race 22 - Gold Coast 600 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-06-07T09:30:14Z",
+      "duration": 8945,
       "embeddable": true
     },
     {
@@ -2764,6 +3158,7 @@
       "title": "Race 13 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-06-07T08:30:15Z",
+      "duration": 1329,
       "embeddable": true
     },
     {
@@ -2771,6 +3166,7 @@
       "title": "Race 20 - Winton Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-06T01:30:16Z",
+      "duration": 2248,
       "embeddable": true
     },
     {
@@ -2778,6 +3174,7 @@
       "title": "Race 19 - Winton Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-06T00:00:19Z",
+      "duration": 1972,
       "embeddable": true
     },
     {
@@ -2785,6 +3182,7 @@
       "title": "Race 21 - Queensland 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
       "year": 2001,
       "published": "2021-06-05T00:00:15Z",
+      "duration": 7524,
       "embeddable": true
     },
     {
@@ -2792,6 +3190,7 @@
       "title": "Race 5 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-06-04T05:00:16Z",
+      "duration": 3620,
       "embeddable": true
     },
     {
@@ -2799,6 +3198,7 @@
       "title": "Race 4 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-06-04T00:00:15Z",
+      "duration": 3325,
       "embeddable": true
     },
     {
@@ -2806,6 +3206,7 @@
       "title": "Race 3 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-06-03T00:00:14Z",
+      "duration": 1752,
       "embeddable": true
     },
     {
@@ -2813,6 +3214,7 @@
       "title": "Race 7 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-02T00:00:16Z",
+      "duration": 2299,
       "embeddable": true
     },
     {
@@ -2820,6 +3222,7 @@
       "title": "Race 6 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-06-01T00:00:15Z",
+      "duration": 2792,
       "embeddable": true
     },
     {
@@ -2827,6 +3230,7 @@
       "title": "Race 5 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
       "year": 2002,
       "published": "2021-05-31T07:00:16Z",
+      "duration": 1299,
       "embeddable": true
     },
     {
@@ -2834,6 +3238,7 @@
       "title": "Race 9 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-05-29T00:00:14Z",
+      "duration": 4796,
       "embeddable": true
     },
     {
@@ -2841,6 +3246,7 @@
       "title": "Race 7 - Adelaide 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-05-28T00:00:14Z",
+      "duration": 6783,
       "embeddable": true
     },
     {
@@ -2848,6 +3254,7 @@
       "title": "Race 6 - Adelaide 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-05-27T02:00:16Z",
+      "duration": 6518,
       "embeddable": true
     },
     {
@@ -2855,6 +3262,7 @@
       "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-26T09:00:16Z",
+      "duration": 2524,
       "embeddable": true
     },
     {
@@ -2862,6 +3270,7 @@
       "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-25T09:00:15Z",
+      "duration": 2907,
       "embeddable": true
     },
     {
@@ -2869,6 +3278,7 @@
       "title": "Race 31 - Bathurst 1000 [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-05-24T00:00:20Z",
+      "duration": 20243,
       "embeddable": true
     },
     {
@@ -2876,6 +3286,7 @@
       "title": "Race 25 - Bathurst 1000 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-05-23T00:00:16Z",
+      "duration": 23469,
       "embeddable": true
     },
     {
@@ -2883,6 +3294,7 @@
       "title": "Race 8 - Perth 400 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-22T04:00:16Z",
+      "duration": 3405,
       "embeddable": true
     },
     {
@@ -2890,6 +3302,7 @@
       "title": "Race 7 - Perth 400 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-22T02:00:15Z",
+      "duration": 1948,
       "embeddable": true
     },
     {
@@ -2897,6 +3310,7 @@
       "title": "Race 10 - Eastern Creek [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-21T00:00:19Z",
+      "duration": 2780,
       "embeddable": true
     },
     {
@@ -2904,6 +3318,7 @@
       "title": "Race 9 - Eastern Creek [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-20T00:00:19Z",
+      "duration": 2715,
       "embeddable": true
     },
     {
@@ -2911,6 +3326,7 @@
       "title": "Race 5 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-19T00:00:18Z",
+      "duration": 5182,
       "embeddable": true
     },
     {
@@ -2918,6 +3334,7 @@
       "title": "Race 4 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-18T00:00:19Z",
+      "duration": 3200,
       "embeddable": true
     },
     {
@@ -2925,6 +3342,7 @@
       "title": "Race 3 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-17T00:00:19Z",
+      "duration": 2615,
       "embeddable": true
     },
     {
@@ -2932,6 +3350,7 @@
       "title": "Race 30 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-15T00:30:15Z",
+      "duration": 4136,
       "embeddable": true
     },
     {
@@ -2939,6 +3358,7 @@
       "title": "Race 29 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-14T04:30:18Z",
+      "duration": 2235,
       "embeddable": true
     },
     {
@@ -2946,6 +3366,7 @@
       "title": "Race 28 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-13T08:00:19Z",
+      "duration": 2481,
       "embeddable": true
     },
     {
@@ -2953,6 +3374,7 @@
       "title": "Race 27 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-12T08:00:19Z",
+      "duration": 2594,
       "embeddable": true
     },
     {
@@ -2960,6 +3382,7 @@
       "title": "Race 26 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-11T08:00:18Z",
+      "duration": 2414,
       "embeddable": true
     },
     {
@@ -2967,6 +3390,7 @@
       "title": "Race 25 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
       "year": 2005,
       "published": "2021-05-10T08:00:19Z",
+      "duration": 1892,
       "embeddable": true
     },
     {
@@ -2974,6 +3398,7 @@
       "title": "Race 13 - Oran Park Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-05-05T08:00:17Z",
+      "duration": 4453,
       "embeddable": true
     },
     {
@@ -2981,6 +3406,7 @@
       "title": "Race 27 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-05-04T08:00:18Z",
+      "duration": 1487,
       "embeddable": false
     },
     {
@@ -2988,6 +3414,7 @@
       "title": "Race 5 - Winton Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-05-03T08:00:18Z",
+      "duration": 4501,
       "embeddable": true
     },
     {
@@ -2995,6 +3422,7 @@
       "title": "Race 4 - Eastern Creek [Full Race - SuperArchive] | 2003 Supercars Championship Series",
       "year": 2003,
       "published": "2021-05-01T05:00:16Z",
+      "duration": 4166,
       "embeddable": false
     },
     {
@@ -3002,6 +3430,7 @@
       "title": "Race 2 - Phillip Island [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-04-21T08:30:16Z",
+      "duration": 2697,
       "embeddable": false
     },
     {
@@ -3009,6 +3438,7 @@
       "title": "Race 23 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2021-04-15T08:30:17Z",
+      "duration": 2750,
       "embeddable": true
     },
     {
@@ -3016,6 +3446,7 @@
       "title": "Race 22 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2021-04-14T08:30:16Z",
+      "duration": 1983,
       "embeddable": true
     },
     {
@@ -3023,6 +3454,7 @@
       "title": "Race 21 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2021-04-13T08:30:17Z",
+      "duration": 2107,
       "embeddable": true
     },
     {
@@ -3030,6 +3462,7 @@
       "title": "Race 28 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-04-09T08:00:19Z",
+      "duration": 2949,
       "embeddable": true
     },
     {
@@ -3037,6 +3470,7 @@
       "title": "Race 27 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-04-08T08:30:18Z",
+      "duration": 2981,
       "embeddable": true
     },
     {
@@ -3044,6 +3478,7 @@
       "title": "Race 26 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-04-04T08:00:20Z",
+      "duration": 2122,
       "embeddable": true
     },
     {
@@ -3051,6 +3486,7 @@
       "title": "Race 36 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-03-18T07:00:18Z",
+      "duration": 3121,
       "embeddable": true
     },
     {
@@ -3058,6 +3494,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-03-17T07:00:18Z",
+      "duration": 6391,
       "embeddable": false
     },
     {
@@ -3065,6 +3502,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2021-03-15T07:00:17Z",
+      "duration": 3304,
       "embeddable": false
     },
     {
@@ -3072,6 +3510,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2004 Supercars Championship Series",
       "year": 2004,
       "published": "2021-03-12T07:00:17Z",
+      "duration": 3070,
       "embeddable": false
     },
     {
@@ -3079,6 +3518,7 @@
       "title": "Race 29 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-03-10T07:00:17Z",
+      "duration": 2851,
       "embeddable": false
     },
     {
@@ -3086,6 +3526,7 @@
       "title": "Race 29 - Queensland 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-03-08T07:30:17Z",
+      "duration": 4282,
       "embeddable": false
     },
     {
@@ -3093,6 +3534,7 @@
       "title": "Race 38 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-15T03:00:20Z",
+      "duration": 7365,
       "embeddable": false
     },
     {
@@ -3100,6 +3542,7 @@
       "title": "Race 37 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-15T01:00:19Z",
+      "duration": 4147,
       "embeddable": false
     },
     {
@@ -3107,6 +3550,7 @@
       "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-14T23:00:17Z",
+      "duration": 4540,
       "embeddable": false
     },
     {
@@ -3114,6 +3558,7 @@
       "title": "Race 15 - Townsville 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-14T10:00:17Z",
+      "duration": 6391,
       "embeddable": false
     },
     {
@@ -3121,6 +3566,7 @@
       "title": "Race 14 - Townsville 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-14T08:00:18Z",
+      "duration": 6266,
       "embeddable": false
     },
     {
@@ -3128,6 +3574,7 @@
       "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-14T06:30:17Z",
+      "duration": 5992,
       "embeddable": false
     },
     {
@@ -3135,6 +3582,7 @@
       "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-14T05:00:18Z",
+      "duration": 3984,
       "embeddable": false
     },
     {
@@ -3142,6 +3590,7 @@
       "title": "Race 9 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-14T04:00:17Z",
+      "duration": 1198,
       "embeddable": false
     },
     {
@@ -3149,6 +3598,7 @@
       "title": "Race 8 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-14T03:00:18Z",
+      "duration": 1280,
       "embeddable": false
     },
     {
@@ -3156,6 +3606,7 @@
       "title": "Race 7 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-14T02:00:17Z",
+      "duration": 1332,
       "embeddable": false
     },
     {
@@ -3163,6 +3614,7 @@
       "title": "Race 28 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-02-14T01:00:19Z",
+      "duration": 1423,
       "embeddable": false
     },
     {
@@ -3170,6 +3622,7 @@
       "title": "Race 27 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-02-14T00:00:18Z",
+      "duration": 1423,
       "embeddable": false
     },
     {
@@ -3177,6 +3630,7 @@
       "title": "Race 26 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
       "year": 2000,
       "published": "2021-02-13T23:00:18Z",
+      "duration": 1481,
       "embeddable": false
     },
     {
@@ -3184,6 +3638,7 @@
       "title": "Race 20 - Bathurst 1000 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-13T03:30:17Z",
+      "duration": 24516,
       "embeddable": true
     },
     {
@@ -3191,6 +3646,7 @@
       "title": "Race 2 - Yas V8 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-13T01:30:20Z",
+      "duration": 6642,
       "embeddable": false
     },
     {
@@ -3198,6 +3654,7 @@
       "title": "Race 1 - Yas V8 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-12T23:00:16Z",
+      "duration": 6047,
       "embeddable": false
     },
     {
@@ -3205,6 +3662,7 @@
       "title": "Race 28 - Sandown 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-12T08:00:18Z",
+      "duration": 13014,
       "embeddable": false
     },
     {
@@ -3212,6 +3670,7 @@
       "title": "Race 30 - Bathurst 1000 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-11T22:00:17Z",
+      "duration": 30109,
       "embeddable": true
     },
     {
@@ -3219,6 +3678,7 @@
       "title": "Race 9 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-11T10:00:19Z",
+      "duration": 3511,
       "embeddable": false
     },
     {
@@ -3226,6 +3686,7 @@
       "title": "Race 8 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-11T08:00:17Z",
+      "duration": 5654,
       "embeddable": true
     },
     {
@@ -3233,6 +3694,7 @@
       "title": "Race 7 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-11T06:00:20Z",
+      "duration": 3676,
       "embeddable": false
     },
     {
@@ -3240,6 +3702,7 @@
       "title": "Race 21 - Bathurst 1000 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-10T22:00:19Z",
+      "duration": 23836,
       "embeddable": true
     },
     {
@@ -3247,6 +3710,7 @@
       "title": "Race 24 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-10T08:00:18Z",
+      "duration": 2997,
       "embeddable": false
     },
     {
@@ -3254,6 +3718,7 @@
       "title": "Race 23 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-10T06:00:19Z",
+      "duration": 3019,
       "embeddable": false
     },
     {
@@ -3261,6 +3726,7 @@
       "title": "Race 22 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-10T04:00:17Z",
+      "duration": 5071,
       "embeddable": false
     },
     {
@@ -3268,6 +3734,7 @@
       "title": "Race 6 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-10T03:00:19Z",
+      "duration": 1310,
       "embeddable": false
     },
     {
@@ -3275,6 +3742,7 @@
       "title": "Race 5 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-10T02:00:19Z",
+      "duration": 1141,
       "embeddable": false
     },
     {
@@ -3282,6 +3750,7 @@
       "title": "Race 4 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-10T01:00:18Z",
+      "duration": 1321,
       "embeddable": false
     },
     {
@@ -3289,6 +3758,7 @@
       "title": "Race 6 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:05:08Z",
+      "duration": 5367,
       "embeddable": false
     },
     {
@@ -3296,6 +3766,7 @@
       "title": "Race 7 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:05:08Z",
+      "duration": 3769,
       "embeddable": false
     },
     {
@@ -3303,6 +3774,7 @@
       "title": "Race 9 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:05:08Z",
+      "duration": 6613,
       "embeddable": false
     },
     {
@@ -3310,6 +3782,7 @@
       "title": "Race 8 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:05:08Z",
+      "duration": 3823,
       "embeddable": false
     },
     {
@@ -3317,6 +3790,7 @@
       "title": "Race 27 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:03:23Z",
+      "duration": 3366,
       "embeddable": false
     },
     {
@@ -3324,6 +3798,7 @@
       "title": "Race 17 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:32Z",
+      "duration": 3232,
       "embeddable": false
     },
     {
@@ -3331,6 +3806,7 @@
       "title": "Race 6 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:32Z",
+      "duration": 3067,
       "embeddable": false
     },
     {
@@ -3338,6 +3814,7 @@
       "title": "Race 10 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:31Z",
+      "duration": 5186,
       "embeddable": false
     },
     {
@@ -3345,6 +3822,7 @@
       "title": "Race 30 - Gold Coast 600 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:27Z",
+      "duration": 8720,
       "embeddable": false
     },
     {
@@ -3352,6 +3830,7 @@
       "title": "Race 3 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:27Z",
+      "duration": 5273,
       "embeddable": false
     },
     {
@@ -3359,6 +3838,7 @@
       "title": "Race 21 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:20Z",
+      "duration": 4165,
       "embeddable": false
     },
     {
@@ -3366,6 +3846,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:19Z",
+      "duration": 4192,
       "embeddable": false
     },
     {
@@ -3373,6 +3854,7 @@
       "title": "Race 35 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 5261,
       "embeddable": false
     },
     {
@@ -3380,6 +3862,7 @@
       "title": "Race 20 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 4275,
       "embeddable": false
     },
     {
@@ -3387,6 +3870,7 @@
       "title": "Race 33 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 2872,
       "embeddable": false
     },
     {
@@ -3394,6 +3878,7 @@
       "title": "Race 24 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 3121,
       "embeddable": false
     },
     {
@@ -3401,6 +3886,7 @@
       "title": "Race 23 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 3053,
       "embeddable": false
     },
     {
@@ -3408,6 +3894,7 @@
       "title": "Race 8 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 3322,
       "embeddable": false
     },
     {
@@ -3415,6 +3902,7 @@
       "title": "Race 13 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 5602,
       "embeddable": false
     },
     {
@@ -3422,6 +3910,7 @@
       "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:02:18Z",
+      "duration": 7598,
       "embeddable": false
     },
     {
@@ -3429,6 +3918,7 @@
       "title": "Race 34 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:53Z",
+      "duration": 2988,
       "embeddable": false
     },
     {
@@ -3436,6 +3926,7 @@
       "title": "Race 19 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 6063,
       "embeddable": false
     },
     {
@@ -3443,6 +3934,7 @@
       "title": "Race 4 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3044,
       "embeddable": false
     },
     {
@@ -3450,6 +3942,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 4178,
       "embeddable": false
     },
     {
@@ -3457,6 +3950,7 @@
       "title": "Race 32 - Gold Coast 600 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 8862,
       "embeddable": false
     },
     {
@@ -3464,6 +3958,7 @@
       "title": "Race 11 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 2946,
       "embeddable": false
     },
     {
@@ -3471,6 +3966,7 @@
       "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 7465,
       "embeddable": false
     },
     {
@@ -3478,6 +3974,7 @@
       "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 7803,
       "embeddable": false
     },
     {
@@ -3485,6 +3982,7 @@
       "title": "Race 4 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3019,
       "embeddable": false
     },
     {
@@ -3492,6 +3990,7 @@
       "title": "Race 16 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 5717,
       "embeddable": false
     },
     {
@@ -3499,6 +3998,7 @@
       "title": "Race 31 - Gold Coast 600 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 8715,
       "embeddable": false
     },
     {
@@ -3506,6 +4006,7 @@
       "title": "Race 5 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3150,
       "embeddable": false
     },
     {
@@ -3513,6 +4014,7 @@
       "title": "Race 14 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3417,
       "embeddable": false
     },
     {
@@ -3520,6 +4022,7 @@
       "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 8528,
       "embeddable": false
     },
     {
@@ -3527,6 +4030,7 @@
       "title": "Race 21 - Townsville 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 6184,
       "embeddable": false
     },
     {
@@ -3534,6 +4038,7 @@
       "title": "Race 18 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3513,
       "embeddable": false
     },
     {
@@ -3541,6 +4046,7 @@
       "title": "Race 29 - Sandown 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 13087,
       "embeddable": false
     },
     {
@@ -3548,6 +4054,7 @@
       "title": "Race 20 - Townsville 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 6113,
       "embeddable": false
     },
     {
@@ -3555,6 +4062,7 @@
       "title": "Race 9 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 3044,
       "embeddable": false
     },
     {
@@ -3562,6 +4070,7 @@
       "title": "Race 22 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:52Z",
+      "duration": 7453,
       "embeddable": false
     },
     {
@@ -3569,6 +4078,7 @@
       "title": "Race 15 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:34Z",
+      "duration": 3313,
       "embeddable": false
     },
     {
@@ -3576,6 +4086,7 @@
       "title": "Race 7 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:33Z",
+      "duration": 3166,
       "embeddable": false
     },
     {
@@ -3583,6 +4094,7 @@
       "title": "Race 13 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3476,
       "embeddable": false
     },
     {
@@ -3590,6 +4102,7 @@
       "title": "Race 25 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 5620,
       "embeddable": false
     },
     {
@@ -3597,6 +4110,7 @@
       "title": "Race 14 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3118,
       "embeddable": false
     },
     {
@@ -3604,6 +4118,7 @@
       "title": "Race 5 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3149,
       "embeddable": false
     },
     {
@@ -3611,6 +4126,7 @@
       "title": "Race 28 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 5949,
       "embeddable": false
     },
     {
@@ -3618,6 +4134,7 @@
       "title": "Race 35 - Sydney 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 8228,
       "embeddable": false
     },
     {
@@ -3625,6 +4142,7 @@
       "title": "Race 12 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3120,
       "embeddable": false
     },
     {
@@ -3632,6 +4150,7 @@
       "title": "Race 10 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3127,
       "embeddable": false
     },
     {
@@ -3639,6 +4158,7 @@
       "title": "Race 12 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3651,
       "embeddable": false
     },
     {
@@ -3646,6 +4166,7 @@
       "title": "Race 26 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3636,
       "embeddable": false
     },
     {
@@ -3653,6 +4174,7 @@
       "title": "Race 31 - Gold Coast 600 [Full Race - SuperArchive] | 2014 International Supercars Championship",
       "year": 2014,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 9182,
       "embeddable": false
     },
     {
@@ -3660,6 +4182,7 @@
       "title": "Race 11 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T22:01:31Z",
+      "duration": 3241,
       "embeddable": false
     },
     {
@@ -3667,6 +4190,7 @@
       "title": "Race 24 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:47Z",
+      "duration": 2485,
       "embeddable": false
     },
     {
@@ -3674,6 +4198,7 @@
       "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:47Z",
+      "duration": 6015,
       "embeddable": false
     },
     {
@@ -3681,6 +4206,7 @@
       "title": "Race 15 - Townsville 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:47Z",
+      "duration": 6319,
       "embeddable": false
     },
     {
@@ -3688,6 +4214,7 @@
       "title": "Race 29 - Sydney 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:47Z",
+      "duration": 8219,
       "embeddable": false
     },
     {
@@ -3695,6 +4222,7 @@
       "title": "Race 5 - Hamilton 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:47Z",
+      "duration": 6131,
       "embeddable": false
     },
     {
@@ -3702,6 +4230,7 @@
       "title": "Race 16 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:26Z",
+      "duration": 3659,
       "embeddable": false
     },
     {
@@ -3709,6 +4238,7 @@
       "title": "Race 26 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:26Z",
+      "duration": 3872,
       "embeddable": false
     },
     {
@@ -3716,6 +4246,7 @@
       "title": "Race 17 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:26Z",
+      "duration": 1033,
       "embeddable": false
     },
     {
@@ -3723,6 +4254,7 @@
       "title": "Race 22 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:26Z",
+      "duration": 1389,
       "embeddable": false
     },
     {
@@ -3730,6 +4262,7 @@
       "title": "Race 19 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:26Z",
+      "duration": 3712,
       "embeddable": false
     },
     {
@@ -3737,6 +4270,7 @@
       "title": "Race 19 - SMSP 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 5995,
       "embeddable": false
     },
     {
@@ -3744,6 +4278,7 @@
       "title": "Race 34 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 3396,
       "embeddable": false
     },
     {
@@ -3751,6 +4286,7 @@
       "title": "Race 29 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 1269,
       "embeddable": false
     },
     {
@@ -3758,6 +4294,7 @@
       "title": "Race 17 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 5441,
       "embeddable": false
     },
     {
@@ -3765,6 +4302,7 @@
       "title": "Race 20 - Sandown 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 12814,
       "embeddable": false
     },
     {
@@ -3772,6 +4310,7 @@
       "title": "Race 9 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:13Z",
+      "duration": 1418,
       "embeddable": false
     },
     {
@@ -3779,6 +4318,7 @@
       "title": "Race 28 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:12Z",
+      "duration": 1292,
       "embeddable": false
     },
     {
@@ -3786,6 +4326,7 @@
       "title": "Race 18 - SMSP 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:59:12Z",
+      "duration": 4133,
       "embeddable": false
     },
     {
@@ -3793,6 +4334,7 @@
       "title": "Race 24 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:12Z",
+      "duration": 1299,
       "embeddable": false
     },
     {
@@ -3800,6 +4342,7 @@
       "title": "Race 32 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:59:12Z",
+      "duration": 5431,
       "embeddable": false
     },
     {
@@ -3807,6 +4350,7 @@
       "title": "Race 19 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:59:12Z",
+      "duration": 1306,
       "embeddable": false
     },
     {
@@ -3814,6 +4358,7 @@
       "title": "Race 33 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 3072,
       "embeddable": false
     },
     {
@@ -3821,6 +4366,7 @@
       "title": "Race 25 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 5793,
       "embeddable": false
     },
     {
@@ -3828,6 +4374,7 @@
       "title": "Race 18 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1264,
       "embeddable": false
     },
     {
@@ -3835,6 +4382,7 @@
       "title": "Race 26 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1264,
       "embeddable": false
     },
     {
@@ -3842,6 +4390,7 @@
       "title": "Race 25 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 2529,
       "embeddable": false
     },
     {
@@ -3849,6 +4398,7 @@
       "title": "Race 28 - Winton Raceway [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 6595,
       "embeddable": false
     },
     {
@@ -3856,6 +4406,7 @@
       "title": "Race 7 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 3850,
       "embeddable": false
     },
     {
@@ -3863,6 +4414,7 @@
       "title": "Race 15 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 3415,
       "embeddable": false
     },
     {
@@ -3870,6 +4422,7 @@
       "title": "Race 6 - Hamilton 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 6054,
       "embeddable": false
     },
     {
@@ -3877,6 +4430,7 @@
       "title": "Race 10 - Phillip Island 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 4109,
       "embeddable": false
     },
     {
@@ -3884,6 +4438,7 @@
       "title": "Race 20 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1249,
       "embeddable": false
     },
     {
@@ -3891,6 +4446,7 @@
       "title": "Race 18 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 3229,
       "embeddable": false
     },
     {
@@ -3898,6 +4454,7 @@
       "title": "Race 21 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1162,
       "embeddable": false
     },
     {
@@ -3905,6 +4462,7 @@
       "title": "Race 16 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1085,
       "embeddable": false
     },
     {
@@ -3912,6 +4470,7 @@
       "title": "Race 30 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:46Z",
+      "duration": 1348,
       "embeddable": false
     },
     {
@@ -3919,6 +4478,7 @@
       "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 3827,
       "embeddable": false
     },
     {
@@ -3926,6 +4486,7 @@
       "title": "Race 7 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 1118,
       "embeddable": false
     },
     {
@@ -3933,6 +4494,7 @@
       "title": "Race 9 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 3734,
       "embeddable": false
     },
     {
@@ -3940,6 +4502,7 @@
       "title": "Race 8 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 1244,
       "embeddable": false
     },
     {
@@ -3947,6 +4510,7 @@
       "title": "Race 27 - Winton Raceway [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 4842,
       "embeddable": false
     },
     {
@@ -3954,6 +4518,7 @@
       "title": "Race 11 - Phillip Island 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 5547,
       "embeddable": false
     },
     {
@@ -3961,6 +4526,7 @@
       "title": "Race 27 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
       "year": 2013,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 4125,
       "embeddable": false
     },
     {
@@ -3968,6 +4534,7 @@
       "title": "Race 26 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 2700,
       "embeddable": false
     },
     {
@@ -3975,6 +4542,7 @@
       "title": "Race 3 - Tasmania Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 3842,
       "embeddable": false
     },
     {
@@ -3982,6 +4550,7 @@
       "title": "Race 25 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 1303,
       "embeddable": false
     },
     {
@@ -3989,6 +4558,7 @@
       "title": "Race 4 - Tasmania Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 5380,
       "embeddable": false
     },
     {
@@ -3996,6 +4566,7 @@
       "title": "Race 14 - Townsville 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 6491,
       "embeddable": false
     },
     {
@@ -4003,6 +4574,7 @@
       "title": "Race 23 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
       "year": 2021,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 1220,
       "embeddable": false
     },
     {
@@ -4010,6 +4582,7 @@
       "title": "Race 8 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:58:25Z",
+      "duration": 3162,
       "embeddable": false
     },
     {
@@ -4017,6 +4590,7 @@
       "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:52:12Z",
+      "duration": 8072,
       "embeddable": false
     },
     {
@@ -4024,6 +4598,7 @@
       "title": "Race 33 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:50Z",
+      "duration": 3009,
       "embeddable": false
     },
     {
@@ -4031,6 +4606,7 @@
       "title": "Race 17 - Hidden Valley Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:50Z",
+      "duration": 3405,
       "embeddable": false
     },
     {
@@ -4038,6 +4614,7 @@
       "title": "Race 21 - Gold Coast 600 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:50Z",
+      "duration": 8762,
       "embeddable": false
     },
     {
@@ -4045,6 +4622,7 @@
       "title": "Race 32 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3296,
       "embeddable": false
     },
     {
@@ -4052,6 +4630,7 @@
       "title": "Race 25 - Sandown Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3875,
       "embeddable": false
     },
     {
@@ -4059,6 +4638,7 @@
       "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 6483,
       "embeddable": false
     },
     {
@@ -4066,6 +4646,7 @@
       "title": "Race 29 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3410,
       "embeddable": false
     },
     {
@@ -4073,6 +4654,7 @@
       "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 4454,
       "embeddable": false
     },
     {
@@ -4080,6 +4662,7 @@
       "title": "Race 6 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3098,
       "embeddable": false
     },
     {
@@ -4087,6 +4670,7 @@
       "title": "Race 27 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3378,
       "embeddable": false
     },
     {
@@ -4094,6 +4678,7 @@
       "title": "Race 16 - Hidden Valley Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3811,
       "embeddable": false
     },
     {
@@ -4101,6 +4686,7 @@
       "title": "Race 22 - Gold Coast 600 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 9978,
       "embeddable": false
     },
     {
@@ -4108,6 +4694,7 @@
       "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3920,
       "embeddable": false
     },
     {
@@ -4115,6 +4702,7 @@
       "title": "Race 22 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3939,
       "embeddable": false
     },
     {
@@ -4122,6 +4710,7 @@
       "title": "Race 17 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 2396,
       "embeddable": false
     },
     {
@@ -4129,6 +4718,7 @@
       "title": "Race 4 - Adelaide 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 8219,
       "embeddable": false
     },
     {
@@ -4136,6 +4726,7 @@
       "title": "Race 26 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:37Z",
+      "duration": 3590,
       "embeddable": false
     },
     {
@@ -4143,6 +4734,7 @@
       "title": "Race 28 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:31Z",
+      "duration": 3523,
       "embeddable": false
     },
     {
@@ -4150,6 +4742,7 @@
       "title": "Race 20 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 3383,
       "embeddable": false
     },
     {
@@ -4157,6 +4750,7 @@
       "title": "Race 26 - Sandown Challenge [Full Race - SuperArchive] | 2011 V8 Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 5591,
       "embeddable": false
     },
     {
@@ -4164,6 +4758,7 @@
       "title": "Race 13 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 3548,
       "embeddable": false
     },
     {
@@ -4171,6 +4766,7 @@
       "title": "Race 3 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 3573,
       "embeddable": false
     },
     {
@@ -4178,6 +4774,7 @@
       "title": "Race 15 - Darwin Triple Crown [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 3636,
       "embeddable": false
     },
     {
@@ -4185,6 +4782,7 @@
       "title": "Race 14 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 3549,
       "embeddable": false
     },
     {
@@ -4192,6 +4790,7 @@
       "title": "Race 23 - Gold Coast 600 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 9007,
       "embeddable": false
     },
     {
@@ -4199,6 +4798,7 @@
       "title": "Race 16 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 2501,
       "embeddable": false
     },
     {
@@ -4206,6 +4806,7 @@
       "title": "Race 19 - Phillip Island 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:51:11Z",
+      "duration": 12951,
       "embeddable": false
     },
     {
@@ -4213,6 +4814,7 @@
       "title": "Race 37 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 3832,
       "embeddable": false
     },
     {
@@ -4220,6 +4822,7 @@
       "title": "Race 18 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 3143,
       "embeddable": false
     },
     {
@@ -4227,6 +4830,7 @@
       "title": "Race 35 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 3257,
       "embeddable": false
     },
     {
@@ -4234,6 +4838,7 @@
       "title": "Race 12 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 3495,
       "embeddable": false
     },
     {
@@ -4241,6 +4846,7 @@
       "title": "Race 8 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 3249,
       "embeddable": false
     },
     {
@@ -4248,6 +4854,7 @@
       "title": "Race 23 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:51:10Z",
+      "duration": 4303,
       "embeddable": true
     },
     {
@@ -4255,6 +4862,7 @@
       "title": "Race 30 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3127,
       "embeddable": false
     },
     {
@@ -4262,6 +4870,7 @@
       "title": "Race 18 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 5577,
       "embeddable": false
     },
     {
@@ -4269,6 +4878,7 @@
       "title": "Race 34 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3401,
       "embeddable": false
     },
     {
@@ -4276,6 +4886,7 @@
       "title": "Race 31 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3188,
       "embeddable": false
     },
     {
@@ -4283,6 +4894,7 @@
       "title": "Race 6 - Hamilton 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 6110,
       "embeddable": true
     },
     {
@@ -4290,6 +4902,7 @@
       "title": "Race 19 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3112,
       "embeddable": false
     },
     {
@@ -4297,6 +4910,7 @@
       "title": "Race 5 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3596,
       "embeddable": false
     },
     {
@@ -4304,6 +4918,7 @@
       "title": "Race 21 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3701,
       "embeddable": false
     },
     {
@@ -4311,6 +4926,7 @@
       "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 4380,
       "embeddable": false
     },
     {
@@ -4318,6 +4934,7 @@
       "title": "Race 28 - Sydney Olympic Park [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 8498,
       "embeddable": false
     },
     {
@@ -4325,6 +4942,7 @@
       "title": "Race 30 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 2602,
       "embeddable": false
     },
     {
@@ -4332,6 +4950,7 @@
       "title": "Race 31 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
       "year": 2006,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3518,
       "embeddable": false
     },
     {
@@ -4339,6 +4958,7 @@
       "title": "Race 7 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3056,
       "embeddable": false
     },
     {
@@ -4346,6 +4966,7 @@
       "title": "Race 4 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
       "year": 2007,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 3581,
       "embeddable": false
     },
     {
@@ -4353,6 +4974,7 @@
       "title": "Race 5 - Hamilton 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
       "year": 2011,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 6356,
       "embeddable": false
     },
     {
@@ -4360,6 +4982,7 @@
       "title": "Race 30 - Sydney 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
       "year": 2012,
       "published": "2021-02-09T21:50:50Z",
+      "duration": 8222,
       "embeddable": false
     },
     {
@@ -4367,6 +4990,7 @@
       "title": "FULL RACE: Race #26 - Winton Motor Raceway | Shell Championship Series 1999",
       "year": 2020,
       "published": "2020-09-23T09:00:10Z",
+      "duration": 1721,
       "embeddable": true
     },
     {
@@ -4374,6 +4998,7 @@
       "title": "FULL RACE: Race #8 - Barbagallo Raceway | V8 Supercar Championship Series 2005",
       "year": 2005,
       "published": "2020-09-16T09:00:13Z",
+      "duration": 3390,
       "embeddable": true
     },
     {
@@ -4381,6 +5006,7 @@
       "title": "FULL RACE: Race #25 - Sydney Olympic Park | V8 Supercar Championship Series 2010",
       "year": 2010,
       "published": "2020-09-09T09:00:14Z",
+      "duration": 8869,
       "embeddable": true
     },
     {
@@ -4388,6 +5014,7 @@
       "title": "FULL RACE: Race #11 - Townsville Street Circuit | V8 Supercar Championship Series 2009",
       "year": 2009,
       "published": "2020-09-02T09:00:16Z",
+      "duration": 6797,
       "embeddable": true
     },
     {
@@ -4395,6 +5022,7 @@
       "title": "FULL RACE: Race #13 - Canberra Street Circuit | V8 Supercar Championship Series 2002",
       "year": 2002,
       "published": "2020-08-26T09:00:14Z",
+      "duration": 3404,
       "embeddable": true
     },
     {
@@ -4402,6 +5030,7 @@
       "title": "FULL RACE: Race #5 - Pukekohe Park Raceway | V8 Supercar Championship Series 2005",
       "year": 2005,
       "published": "2020-08-19T09:00:13Z",
+      "duration": 5713,
       "embeddable": true
     },
     {
@@ -4409,6 +5038,7 @@
       "title": "FULL RACE: Race #8 - Hidden Valley Raceway | V8 Supercar Championship Series 2004",
       "year": 2004,
       "published": "2020-08-09T09:00:14Z",
+      "duration": 2649,
       "embeddable": true
     },
     {
@@ -4416,6 +5046,7 @@
       "title": "FULL RACE: Race #11 - Hidden Valley Raceway | V8 Supercar Championship Series 2003",
       "year": 2003,
       "published": "2020-08-05T09:00:14Z",
+      "duration": 2476,
       "embeddable": true
     }
   ]

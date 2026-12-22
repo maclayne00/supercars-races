@@ -1,0 +1,25 @@
+name: Update races
+on:
+  schedule:
+    - cron: "0 20 * * *"   # daily, about 7am Melbourne time
+  workflow_dispatch:        # lets you run it by hand
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python fetch_races.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add races.json
+          git diff --staged --quiet || git commit -m "Update races"
+          git push

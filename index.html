@@ -42,7 +42,7 @@
   .wrap { max-width: 1280px; margin: 0 auto; padding: 36px 32px 60px; }
 
   /* Live channel */
-  .live { display: grid; grid-template-columns: 1.9fr 1fr; background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .live { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
   .tv { position: relative; aspect-ratio: 16 / 9; background: linear-gradient(160deg, #7a3a0c, #170a02); }
   .tv iframe { width: 100%; height: 100%; border: 0; display: block; }
   .tv .shield { position: absolute; inset: 0; }
@@ -53,14 +53,21 @@
     font: italic 700 34px var(--display); padding: 16px 44px;
   }
   .tune:hover { background: #ff8533; }
-  .side { padding: 30px; display: flex; flex-direction: column; gap: 10px; }
+  .side { padding: 28px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
   .side small { font: 600 14px var(--body); color: var(--orange); }
-  .side h1 { font: italic 700 52px/.95 var(--display); margin: 0; white-space: pre-line; }
+  .side h1 {
+    font: italic 700 clamp(30px, 3vw, 44px)/1.02 var(--display); margin: 0;
+    overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
+  }
+  .side .yr { font: 600 28px/1 var(--display); color: var(--soft); }
   .prog { height: 6px; background: #3a3a3a; border-radius: 3px; margin: 14px 0 4px; overflow: hidden; }
   .prog i { display: block; height: 100%; width: 0; background: var(--orange); }
   .times { display: flex; justify-content: space-between; color: var(--soft); font-size: 13px; }
   .next { margin-top: auto; border-top: 1px solid #3a3a3a; padding-top: 16px; color: var(--soft); font-size: 15px; }
-  .next b { display: block; margin-top: 4px; font: italic 700 26px/1.1 var(--display); color: var(--ink); white-space: pre-line; }
+  .next b {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+    margin-top: 4px; font: italic 700 22px/1.15 var(--display); color: var(--ink); overflow-wrap: anywhere;
+  }
 
   h2.sm { font: italic 700 40px/1 var(--display); margin: 46px 0 18px; display: flex; justify-content: space-between; align-items: baseline; color: #fff; }
   h2.sm .link { background: none; border: 0; cursor: pointer; font: 600 15px var(--body); color: var(--muted); }
@@ -102,6 +109,10 @@
   .empty { padding: 2rem; background: #1a1a1a; border: 1px dashed #444; }
   .empty code { background: #000; padding: .1rem .35rem; }
 
+  @media (min-width: 901px) {
+    body { zoom: .85; }
+    .rail { max-height: calc(100vh / .85 - 48px); }
+  }
   @media (max-width: 900px) {
     .live { grid-template-columns: 1fr; }
     .grid4 { grid-template-columns: repeat(2, 1fr); }
@@ -117,7 +128,6 @@
     .tabs { gap: 20px; overflow-x: auto; width: 100%; }
     .tabs button { padding-bottom: 12px; }
     .wrap { padding: 20px 16px 40px; }
-    .side h1 { font-size: 40px; }
     .grid4 { grid-template-columns: 1fr; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .t img { transition: none; } }
@@ -159,6 +169,7 @@ function cleanTitle(title) {
   const t = title
     .replace(/full\s+race(\s+replay)?/gi, "")
     .replace(/\b20\d\d\b/g, "")
+    .replace(/(v8\s+)?supercars\s+championship(\s+series)?/gi, "")
     .replace(/\s{2,}/g, " ")
     .replace(/^[\s|:\-–—•·]+|[\s|:\-–—•·]+$/g, "")
     .replace(/\s*[|\-–—]\s*[|\-–—]\s*/g, " | ");
@@ -249,6 +260,7 @@ function renderLive() {
       <div class="side">
         <small>On air now</small>
         <h1 id="np"></h1>
+        <div class="yr" id="yr"></div>
         <div><div class="prog"><i id="bar"></i></div><div class="times"><span id="el"></span><span id="tt"></span></div></div>
         <div class="next"><span id="nxt"></span><b id="nx"></b></div>
       </div>
@@ -277,12 +289,13 @@ function renderLive() {
   }
   function tick() {
     const np = nowPlaying(), dur = np.race.duration;
-    $("np").textContent = `${cleanTitle(np.race.title)}\n${np.race.year}`;
+    $("np").textContent = cleanTitle(np.race.title);
+    $("yr").textContent = np.race.year;
     $("bar").style.width = `${((dur - np.remaining) / dur) * 100}%`;
     $("el").textContent = fmtDur(dur - np.remaining);
     $("tt").textContent = fmtDur(dur);
     $("nxt").textContent = `Up next in ${fmtDur(np.remaining)}`;
-    $("nx").textContent = `${cleanTitle(np.next.title)}\n${np.next.year}`;
+    $("nx").textContent = `${cleanTitle(np.next.title)} (${np.next.year})`;
     if (tuned && np.race.id !== playingId) load(np);
   }
   $("tune").addEventListener("click", e => { e.currentTarget.remove(); tuned = true; load(nowPlaying()); });

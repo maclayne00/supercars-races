@@ -168,7 +168,7 @@ function showEmpty(html) { app.innerHTML = `<div class="empty">${html}</div>`; }
 function cleanTitle(title) {
   const t = title
     .replace(/full\s+race(\s+replay)?/gi, "")
-    .replace(/\b20\d\d\b/g, "")
+    .replace(/\b(19|20)\d\d\b/g, "")
     .replace(/(v8\s+)?supercars\s+championship(\s+series)?/gi, "")
     .replace(/\s{2,}/g, " ")
     .replace(/^[\s|:\-–—•·]+|[\s|:\-–—•·]+$/g, "")
@@ -214,7 +214,9 @@ function nowPlaying() {
 /* ---- Pages ---- */
 function render(races) {
   if (!races.length) return showEmpty("No races yet. Run <code>fetch_races.py</code> (or the GitHub “Update races” action) to build <code>races.json</code>.");
-  allRaces = races.map(r => ({ ...r, series: seriesOf(r.title) }));
+  // Season comes from the year in the title (replays can be uploaded years later)
+  const yearOf = r => { const m = r.title.match(/\b(19\d\d|20\d\d)\b/); return m ? +m[1] : r.year; };
+  allRaces = races.map(r => ({ ...r, year: yearOf(r), series: seriesOf(r.title) }));
   schedule = buildSchedule();
   const keys = [];
   if (schedule.pool.length >= 2) keys.push("live");
@@ -279,7 +281,7 @@ function renderLive() {
     playingId = np.race.id;
     tv.querySelectorAll("iframe, .shield").forEach(e => e.remove());
     const f = document.createElement("iframe");
-    f.src = `https://www.youtube-nocookie.com/embed/${np.race.id}?autoplay=1&controls=0&disablekb=1&rel=0&playsinline=1&start=${np.offset}`;
+    f.src = `https://www.youtube-nocookie.com/embed/${np.race.id}?autoplay=1&controls=0&disablekb=1&rel=0&playsinline=1&cc_load_policy=0&iv_load_policy=3&start=${np.offset}`;
     f.allow = "autoplay; encrypted-media; fullscreen";
     f.title = np.race.title;
     tv.appendChild(f);
@@ -343,7 +345,7 @@ function play(race) {
   player.innerHTML = "";
   if (race.embeddable) {
     const f = document.createElement("iframe");
-    f.src = `https://www.youtube-nocookie.com/embed/${race.id}?autoplay=1&rel=0`;
+    f.src = `https://www.youtube-nocookie.com/embed/${race.id}?autoplay=1&rel=0&cc_load_policy=0&iv_load_policy=3`;
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
     f.title = race.title;

@@ -81,7 +81,7 @@ def main():
                 continue
             published = v["snippet"]["publishedAt"]
             # Prefer the season in the title; replays can be uploaded years later
-            m = re.search(r"\b(20\d\d)\b", title)
+            m = re.search(r"\b(19\d\d|20\d\d)\b", title)
             year = int(m.group(1)) if m else int(published[:4])
             races.append(
                 {

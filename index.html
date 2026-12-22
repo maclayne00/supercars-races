@@ -3,251 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Supercars Full Races</title>
+<title>V8 Supercars Replay – Full Races</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --concrete: #e8eaeb;
-    --paper: #f7f8f8;
-    --ink: #14213d;
-    --muted: #5b6577;
-    --kerb: #d7263d;
-    --line: #c9cdd2;
+    --page: #121212; --panel: #000; --line: #2a2a2a;
+    --orange: #ff6a00; --ink: #f2f2f2; --muted: #9a9a9a; --soft: #b8b8b8;
     --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
     --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --concrete: #171c26;
-      --paper: #1f2532;
-      --ink: #eef0f4;
-      --muted: #9aa3b5;
-      --kerb: #ff5468;
-      --line: #333b4d;
-    }
-  }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
-  body {
-    margin: 0;
-    background: var(--concrete);
-    color: var(--ink);
-    font-family: var(--body);
-    line-height: 1.5;
-  }
-  a { color: inherit; }
-  :focus-visible { outline: 3px solid var(--kerb); outline-offset: 2px; }
+  body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--body); line-height: 1.5; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 
-  .layout {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 2rem 1.25rem 4rem;
-    display: grid;
-    grid-template-columns: 9rem 1fr;
-    gap: 2.5rem;
+  header { background: #000; border-bottom: 3px solid var(--orange); }
+  header::after {
+    content: ""; display: block; height: 12px;
+    background: conic-gradient(#fff 25%, #000 0 50%, #fff 0 75%, #000 0) 0 0 / 24px 24px;
   }
-  .rail {
-    position: sticky; top: 2rem; align-self: start;
-    display: flex; flex-direction: column;
-    max-height: calc(100vh - 4rem);
+  .bar { max-width: 1280px; margin: 0 auto; padding: 0 32px; height: 112px; display: flex; align-items: flex-end; gap: 48px; }
+  .logo { padding-bottom: 10px; }
+  .logo img { height: 88px; width: auto; display: block; }
+  .tabs { display: flex; gap: 30px; }
+  .tabs button {
+    background: none; border: 0; border-bottom: 4px solid transparent; cursor: pointer;
+    font: 600 17px var(--body); color: var(--soft); padding: 0 0 22px; white-space: nowrap;
   }
-  .rail h1 {
-    font: 700 1.6rem/1.05 var(--display);
-    margin: 0 0 1.25rem;
-  }
-  .rail nav {
-    display: flex; flex-direction: column; gap: .15rem;
-    position: relative; min-height: 0; overflow-y: auto;
-    scrollbar-width: thin;
-  }
-  .rail a {
-    font: 600 1.5rem/1.2 var(--display);
-    text-decoration: none;
-    color: var(--muted);
-    padding: .1rem 0 .1rem .75rem;
-    border-left: 4px solid transparent;
-  }
-  .rail a:hover { color: var(--ink); }
-  .rail a.active { color: var(--ink); border-left-color: var(--kerb); }
+  .tabs button:hover { color: #fff; }
+  .tabs button[aria-current="page"] { color: #fff; border-bottom-color: var(--orange); }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--orange); margin-right: 8px; box-shadow: 0 0 0 3px rgb(255 106 0 / .3); }
 
-  .series { display: flex; flex-direction: column; gap: .4rem; margin: 0 0 1.5rem; }
-  .series button {
-    font: 600 .95rem var(--body); text-align: left; cursor: pointer;
-    padding: .45rem .6rem; border: 2px solid var(--line);
-    background: transparent; color: var(--muted);
-  }
-  .series button:hover { color: var(--ink); }
-  .series button[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); background: var(--paper); }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 36px 32px 60px; }
 
-  .tv { position: relative; aspect-ratio: 16 / 9; background: #000; }
+  /* Live channel */
+  .live { display: grid; grid-template-columns: 1.9fr 1fr; background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .tv { position: relative; aspect-ratio: 16 / 9; background: linear-gradient(160deg, #7a3a0c, #170a02); }
   .tv iframe { width: 100%; height: 100%; border: 0; display: block; }
   .tv .shield { position: absolute; inset: 0; }
-  .tv .tune {
-    position: absolute; inset: 0; margin: auto; width: max-content; height: max-content;
-    font: 700 1.5rem var(--display); cursor: pointer;
-    padding: .6rem 1.6rem; border: 0; background: var(--kerb); color: #fff;
+  .badge { position: absolute; left: 18px; top: 18px; z-index: 2; background: var(--orange); color: #000; font: italic 700 15px var(--display); letter-spacing: 1px; padding: 4px 12px 3px; border-radius: 3px; }
+  .tune {
+    position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; z-index: 2;
+    background: var(--orange); color: #000; border: 0; border-radius: 4px; cursor: pointer;
+    font: italic 700 34px var(--display); padding: 16px 44px;
   }
-  .live-info { margin: 1rem 0 0; }
-  .live-info strong { font: 700 1.6rem/1.2 var(--display); display: block; }
-  .live-info span { color: var(--muted); }
+  .tune:hover { background: #ff8533; }
+  .side { padding: 30px; display: flex; flex-direction: column; gap: 10px; }
+  .side small { font: 600 14px var(--body); color: var(--orange); }
+  .side h1 { font: italic 700 52px/.95 var(--display); margin: 0; white-space: pre-line; }
+  .prog { height: 6px; background: #3a3a3a; border-radius: 3px; margin: 14px 0 4px; overflow: hidden; }
+  .prog i { display: block; height: 100%; width: 0; background: var(--orange); }
+  .times { display: flex; justify-content: space-between; color: var(--soft); font-size: 13px; }
+  .next { margin-top: auto; border-top: 1px solid #3a3a3a; padding-top: 16px; color: var(--soft); font-size: 15px; }
+  .next b { display: block; margin-top: 4px; font: italic 700 26px/1.1 var(--display); color: var(--ink); white-space: pre-line; }
 
-  section { margin-bottom: 3rem; }
-  section h2 {
-    font: 700 clamp(3.5rem, 9vw, 6rem)/.9 var(--display);
-    margin: 0 0 1.25rem;
-    padding-bottom: .5rem;
-    border-bottom: 2px solid var(--ink);
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 1.25rem;
-  }
-  .card {
-    all: unset;
-    cursor: pointer;
-    display: block;
-    background: var(--paper);
-    border: 1px solid var(--line);
-  }
-  .card:focus-visible { outline: 3px solid var(--kerb); outline-offset: 2px; }
-  .thumb { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .thumb::after {
-    content: "";
-    position: absolute; left: 50%; top: 50%;
-    width: 3.2rem; height: 3.2rem; margin: -1.6rem 0 0 -1.6rem;
-    border-radius: 50%;
-    background: var(--kerb) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center / 60% no-repeat;
-    transition: transform .15s;
-  }
-  .card:hover .thumb::after { transform: scale(1.12); }
-  .card h3 { font: 600 1rem/1.35 var(--body); margin: 0; padding: .75rem .9rem .2rem; }
-  .card time { display: block; padding: 0 .9rem .8rem; font-size: .85rem; color: var(--muted); }
+  h2.sm { font: italic 700 40px/1 var(--display); margin: 46px 0 18px; display: flex; justify-content: space-between; align-items: baseline; color: #fff; }
+  h2.sm .link { background: none; border: 0; cursor: pointer; font: 600 15px var(--body); color: var(--muted); }
+  h2.sm .link:hover { color: #fff; }
 
-  dialog {
-    width: min(1000px, 94vw);
-    padding: 0;
-    border: 0;
-    background: var(--paper);
-    color: var(--ink);
-  }
-  dialog::backdrop { background: rgb(10 14 22 / .8); }
+  /* Cards */
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; margin-bottom: 48px; }
+  .card { all: unset; display: block; cursor: pointer; align-self: start; }
+  .card:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+  .t { position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: #1c1c1c; }
+  .t img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
+  .card:hover .t img { transform: scale(1.04); }
+  .t::before { content: ""; position: absolute; left: 12px; bottom: 12px; width: 42px; height: 42px; border-radius: 50%; background: var(--orange); }
+  .t::after { content: ""; position: absolute; left: 28px; bottom: 24px; border-left: 14px solid #000; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+  .d { position: absolute; right: 8px; bottom: 8px; z-index: 1; background: rgb(0 0 0 / .85); color: #fff; font: 600 13px var(--body); padding: 2px 7px; border-radius: 3px; }
+  .card h3 { font: 700 22px/1.15 var(--display); margin: 11px 0 3px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  /* Archive */
+  .layout { display: grid; grid-template-columns: 150px 1fr; gap: 44px; }
+  .rail { position: sticky; top: 20px; align-self: start; max-height: calc(100vh - 40px); overflow-y: auto; display: flex; flex-direction: column; scrollbar-width: thin; }
+  .rail a { display: flex; justify-content: space-between; align-items: baseline; text-decoration: none; color: var(--muted); font: 600 26px/1 var(--display); padding: 9px 10px 9px 14px; border-left: 5px solid transparent; flex: none; }
+  .rail a i { font: 500 13px var(--body); }
+  .rail a:hover { color: #fff; }
+  .rail a.active { color: #fff; border-left-color: var(--orange); background: #1d1d1d; }
+  h2.year { font: italic 700 92px/.85 var(--display); margin: 0 0 22px; padding-bottom: 12px; border-bottom: 3px solid var(--orange); color: #fff; display: flex; align-items: baseline; gap: 18px; }
+  h2.year span { font: 500 16px var(--body); color: var(--muted); }
+
+  dialog { width: min(1000px, 94vw); padding: 0; border: 1px solid var(--line); background: #0a0a0a; color: var(--ink); }
+  dialog::backdrop { background: rgb(0 0 0 / .85); }
   .player { aspect-ratio: 16 / 9; background: #000; }
   .player iframe { width: 100%; height: 100%; border: 0; display: block; }
-  .bar { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: .8rem 1rem; }
-  .bar p { margin: 0; font-weight: 600; }
-  .bar button {
-    font: inherit; cursor: pointer; padding: .4rem .9rem;
-    border: 2px solid var(--ink); background: transparent; color: var(--ink);
-  }
-  .bar button:hover { background: var(--ink); color: var(--paper); }
+  .pbar { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: .8rem 1rem; }
+  .pbar p { margin: 0; font-weight: 600; }
+  .pbar button { cursor: pointer; padding: .4rem .9rem; border: 2px solid var(--orange); background: transparent; }
+  .pbar button:hover { background: var(--orange); color: #000; }
   .nofallback { padding: 3rem 1rem; text-align: center; color: #fff; }
-  .nofallback a { color: #fff; }
+  .empty { padding: 2rem; background: #1a1a1a; border: 1px dashed #444; }
+  .empty code { background: #000; padding: .1rem .35rem; }
 
-  .empty { padding: 2rem; background: var(--paper); border: 1px dashed var(--line); }
-  .empty code { background: var(--concrete); padding: .1rem .35rem; }
-
-  @media (max-width: 760px) {
-    .layout { grid-template-columns: 1fr; gap: 1rem; }
-    .rail { position: sticky; top: 0; z-index: 5; background: var(--concrete); padding: .75rem 0; max-height: none; }
-    .rail h1 { margin-bottom: .5rem; font-size: 1.4rem; }
-    .rail nav { flex-direction: row; overflow-x: auto; gap: 1rem; }
-    .series { flex-direction: row; overflow-x: auto; margin-bottom: .6rem; }
-    .series button { white-space: nowrap; }
-    .rail a { border-left: 0; border-bottom: 4px solid transparent; padding: 0 0 .1rem; }
-    .rail a.active { border-bottom-color: var(--kerb); }
+  @media (max-width: 900px) {
+    .live { grid-template-columns: 1fr; }
+    .grid4 { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; gap: 16px; }
+    .rail { top: 0; z-index: 5; background: var(--page); flex-direction: row; overflow-x: auto; overflow-y: hidden; max-height: none; padding: .5rem 0; gap: .5rem; }
+    .rail a { border-left: 0; border-bottom: 4px solid transparent; padding: 0 .5rem .2rem; gap: .4rem; }
+    .rail a.active { border-bottom-color: var(--orange); background: none; }
+    h2.year { font-size: 64px; }
   }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .thumb::after { transition: none; }
+  @media (max-width: 640px) {
+    .bar { height: auto; flex-direction: column; align-items: flex-start; gap: 0; padding: 12px 16px 0; }
+    .logo { padding-bottom: 6px; } .logo img { height: 64px; }
+    .tabs { gap: 20px; overflow-x: auto; width: 100%; }
+    .tabs button { padding-bottom: 12px; }
+    .wrap { padding: 20px 16px 40px; }
+    .side h1 { font-size: 40px; }
+    .grid4 { grid-template-columns: 1fr; }
   }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .t img { transition: none; } }
 </style>
 </head>
 <body>
-<div class="layout">
-  <aside class="rail">
-    <h1>Supercars<br>full races</h1>
-    <div class="series" id="series" aria-label="Series"></div>
-    <nav id="years" aria-label="Seasons"></nav>
-  </aside>
-  <main id="main"></main>
-</div>
+<header>
+  <div class="bar">
+    <a class="logo" href="./"><img src="logo.png" alt="V8 Supercars Australia Championship Series"></a>
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  </div>
+</header>
+<div class="wrap" id="app"></div>
 
 <dialog id="dlg" aria-label="Race player">
   <div class="player" id="player"></div>
-  <div class="bar">
-    <p id="dlgTitle"></p>
-    <button id="close">Close</button>
-  </div>
+  <div class="pbar"><p id="dlgTitle"></p><button id="close">Close</button></div>
 </dialog>
 
 <script>
-const main = document.getElementById("main");
-const nav = document.getElementById("years");
+const app = document.getElementById("app");
+const tabsEl = document.getElementById("tabs");
 const dlg = document.getElementById("dlg");
 const player = document.getElementById("player");
+const fmtDate = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short", year: "numeric" });
+const LABELS = { live: "Live channel", supercars: "Supercars", dunlop: "Dunlop / Fujitsu Series" };
 
-const fmt = new Intl.DateTimeFormat(undefined, { day: "numeric", month: "short", year: "numeric" });
+let allRaces = [], schedule = null, liveTimer, observer;
 
 fetch("races.json")
   .then(r => r.json())
-  .then(data => render(data.races || []))
-  .catch(() => showEmpty("Couldn’t load <code>races.json</code>. Open this page through a local server (<code>python3 -m http.server</code>) rather than double-clicking the file."));
+  .then(d => render(d.races || []))
+  .catch(() => showEmpty("Couldn’t load <code>races.json</code>. Open this page through a local server (<code>python -m http.server</code>) or the published site, not by double-clicking the file."));
 
-function showEmpty(html) {
-  main.innerHTML = `<div class="empty">${html}</div>`;
+function showEmpty(html) { app.innerHTML = `<div class="empty">${html}</div>`; }
+
+// "2024 Bathurst 1000 | Full Race" -> "Bathurst 1000"
+function cleanTitle(title) {
+  const t = title
+    .replace(/full\s+race(\s+replay)?/gi, "")
+    .replace(/\b20\d\d\b/g, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/^[\s|:\-–—•·]+|[\s|:\-–—•·]+$/g, "")
+    .replace(/\s*[|\-–—]\s*[|\-–—]\s*/g, " | ");
+  return t || title;
 }
-
-const SERIES = [
-  { key: "supercars", label: "Supercars" },
-  { key: "dunlop", label: "Dunlop / Fujitsu Series" },
-];
-const seriesNav = document.getElementById("series");
-let allRaces = [];
-let observer;
 
 // Dunlop Series and Fujitsu Series are the same series under different sponsors
-function seriesOf(title) {
-  if (/dunlop|fujitsu|super\s?2/i.test(title)) return "dunlop";
-  return "supercars";
+function seriesOf(title) { return /dunlop|fujitsu|super\s?2/i.test(title) ? "dunlop" : "supercars"; }
+
+function fmtDur(s) {
+  s = Math.max(0, Math.round(s));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return h ? `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}` : `${m}:${String(sec).padStart(2, "0")}`;
 }
 
-function render(races) {
-  if (!races.length) {
-    return showEmpty("No races yet. Run <code>python3 fetch_races.py</code> to build <code>races.json</code>.");
-  }
-  allRaces = races.map(r => ({ ...r, series: seriesOf(r.title) }));
-
-  // Only offer series that have races
-  const present = SERIES.filter(s => allRaces.some(r => r.series === s.key));
-  seriesNav.innerHTML = "";
-  present.forEach(s => {
-    const b = document.createElement("button");
-    b.textContent = s.label;
-    b.dataset.key = s.key;
-    b.addEventListener("click", () => show(s.key));
-    seriesNav.appendChild(b);
-  });
-  schedule = buildSchedule();
-  if (schedule.pool.length >= 2) {
-    const b = document.createElement("button");
-    b.textContent = "Live channel";
-    b.dataset.key = "live";
-    b.addEventListener("click", () => show("live"));
-    seriesNav.appendChild(b);
-  }
-  seriesNav.hidden = seriesNav.children.length < 2;
-  show(present[0].key);
-}
-
-// ---- Live channel: everyone computes the same "now playing" from the clock ----
+/* ---- Live schedule: every visitor derives the same "now playing" from the clock ---- */
 const EPOCH = Date.UTC(2026, 0, 1);
-let schedule = null;
-let liveTimer;
-
 function mulberry32(a) {
   return function () {
     a |= 0; a = (a + 0x6D2B79F5) | 0;
@@ -256,51 +184,84 @@ function mulberry32(a) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-
-// Same list + same seed = same shuffled order for every visitor
 function buildSchedule() {
-  const pool = allRaces
-    .filter(r => r.embeddable && r.duration > 0)
-    .sort((a, b) => (a.id < b.id ? -1 : 1));
+  const pool = allRaces.filter(r => r.embeddable && r.duration > 0).sort((a, b) => (a.id < b.id ? -1 : 1));
   const rnd = mulberry32(20260101);
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(rnd() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
   let total = 0;
   const starts = pool.map(r => { const s = total; total += r.duration; return s; });
   return { pool, starts, total };
 }
-
 function nowPlaying() {
   const { pool, starts, total } = schedule;
   const t = ((Date.now() - EPOCH) / 1000) % total;
   let i = starts.length - 1;
   while (starts[i] > t) i--;
-  return {
-    race: pool[i],
-    offset: Math.floor(t - starts[i]),
-    remaining: starts[i] + pool[i].duration - t,
-    next: pool[(i + 1) % pool.length],
-  };
+  return { race: pool[i], offset: Math.floor(t - starts[i]), remaining: starts[i] + pool[i].duration - t, next: pool[(i + 1) % pool.length] };
 }
 
-const mmss = s => {
-  s = Math.max(0, Math.round(s));
-  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
-  return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(sec).padStart(2, "0");
-};
+/* ---- Pages ---- */
+function render(races) {
+  if (!races.length) return showEmpty("No races yet. Run <code>fetch_races.py</code> (or the GitHub “Update races” action) to build <code>races.json</code>.");
+  allRaces = races.map(r => ({ ...r, series: seriesOf(r.title) }));
+  schedule = buildSchedule();
+  const keys = [];
+  if (schedule.pool.length >= 2) keys.push("live");
+  ["supercars", "dunlop"].forEach(k => { if (allRaces.some(r => r.series === k)) keys.push(k); });
+  keys.forEach(k => {
+    const b = document.createElement("button");
+    b.dataset.key = k;
+    b.innerHTML = (k === "live" ? '<span class="dot"></span>' : "") + LABELS[k];
+    b.addEventListener("click", () => show(k));
+    tabsEl.appendChild(b);
+  });
+  show(keys[0]);
+}
 
-function showLive() {
-  main.innerHTML = `
-    <section>
-      <h2>Live</h2>
-      <div class="tv" id="tv"><button class="tune" id="tune">Tune in</button></div>
-      <p class="live-info"><strong id="np"></strong><span id="nx"></span></p>
-    </section>`;
+function show(key) {
+  clearInterval(liveTimer);
+  if (observer) observer.disconnect();
+  tabsEl.querySelectorAll("button").forEach(b => {
+    if (b.dataset.key === key) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  });
+  window.scrollTo(0, 0);
+  key === "live" ? renderLive() : renderArchive(key);
+}
+
+function card(race) {
+  const b = document.createElement("button");
+  b.className = "card";
+  b.innerHTML = `<div class="t"><img loading="lazy" alt=""><span class="d"></span></div><h3></h3><p></p>`;
+  b.querySelector("img").src = `https://i.ytimg.com/vi/${race.id}/hqdefault.jpg`;
+  const d = b.querySelector(".d");
+  race.duration ? (d.textContent = fmtDur(race.duration)) : d.remove();
+  b.querySelector("h3").textContent = `${cleanTitle(race.title)}`;
+  b.querySelector("p").textContent = `${race.year} · ${fmtDate.format(new Date(race.published))}`;
+  b.title = race.title;
+  b.addEventListener("click", () => play(race));
+  return b;
+}
+
+function renderLive() {
+  app.innerHTML = `
+    <div class="live">
+      <div class="tv" id="tv"><span class="badge">LIVE NOW</span><button class="tune" id="tune">Tune in</button></div>
+      <div class="side">
+        <small>On air now</small>
+        <h1 id="np"></h1>
+        <div><div class="prog"><i id="bar"></i></div><div class="times"><span id="el"></span><span id="tt"></span></div></div>
+        <div class="next"><span id="nxt"></span><b id="nx"></b></div>
+      </div>
+    </div>
+    <h2 class="sm">Latest races <button class="link" id="all">Browse all by year</button></h2>
+    <div class="grid4" id="latest"></div>`;
+  const latest = document.getElementById("latest");
+  allRaces.slice(0, 4).forEach(r => latest.appendChild(card(r)));
+  document.getElementById("all").addEventListener("click", () => show(allRaces.some(r => r.series === "supercars") ? "supercars" : "dunlop"));
+
   const tv = document.getElementById("tv");
-  let playingId = null;
-  let tuned = false;
+  let playingId = null, tuned = false;
+  const $ = id => document.getElementById(id);
 
   function load(np) {
     playingId = np.race.id;
@@ -314,90 +275,56 @@ function showLive() {
     shield.className = "shield";
     tv.appendChild(shield);
   }
-
   function tick() {
-    const np = nowPlaying();
-    document.getElementById("np").textContent = `${np.race.year} ${cleanTitle(np.race.title)}`;
-    document.getElementById("nx").textContent = `Next in ${mmss(np.remaining)}: ${np.next.year} ${cleanTitle(np.next.title)}`;
+    const np = nowPlaying(), dur = np.race.duration;
+    $("np").textContent = `${cleanTitle(np.race.title)}\n${np.race.year}`;
+    $("bar").style.width = `${((dur - np.remaining) / dur) * 100}%`;
+    $("el").textContent = fmtDur(dur - np.remaining);
+    $("tt").textContent = fmtDur(dur);
+    $("nxt").textContent = `Up next in ${fmtDur(np.remaining)}`;
+    $("nx").textContent = `${cleanTitle(np.next.title)}\n${np.next.year}`;
     if (tuned && np.race.id !== playingId) load(np);
   }
-
-  document.getElementById("tune").addEventListener("click", e => {
-    e.currentTarget.remove();
-    tuned = true;
-    load(nowPlaying());
-  });
+  $("tune").addEventListener("click", e => { e.currentTarget.remove(); tuned = true; load(nowPlaying()); });
   tick();
   liveTimer = setInterval(tick, 1000);
 }
 
-function show(key) {
-  seriesNav.querySelectorAll("button").forEach(b =>
-    b.setAttribute("aria-pressed", String(b.dataset.key === key)));
-  main.innerHTML = "";
-  nav.innerHTML = "";
-  if (observer) observer.disconnect();
-  window.scrollTo(0, 0);
-  clearInterval(liveTimer);
-  if (key === "live") return showLive();
-
+function renderArchive(key) {
+  app.innerHTML = `<div class="layout"><aside class="rail" id="rail" aria-label="Seasons"></aside><main id="main"></main></div>`;
+  const rail = document.getElementById("rail"), main = document.getElementById("main");
   const byYear = {};
   allRaces.filter(r => r.series === key).forEach(r => (byYear[r.year] ||= []).push(r));
   const years = Object.keys(byYear).sort((a, b) => b - a);
 
   years.forEach(y => {
-    const link = document.createElement("a");
-    link.href = "#y" + y;
-    link.textContent = y;
-    nav.appendChild(link);
+    const a = document.createElement("a");
+    a.href = "#y" + y;
+    a.innerHTML = `<span>${y}</span><i>${byYear[y].length}</i>`;
+    rail.appendChild(a);
 
     const sec = document.createElement("section");
     sec.id = "y" + y;
-    sec.innerHTML = `<h2>${y}</h2><div class="grid"></div>`;
-    const grid = sec.querySelector(".grid");
-    byYear[y].forEach(race => grid.appendChild(card(race)));
+    sec.innerHTML = `<h2 class="year">${y}<span>${byYear[y].length} ${byYear[y].length === 1 ? "race" : "races"}</span></h2><div class="grid"></div>`;
+    byYear[y].forEach(r => sec.querySelector(".grid").appendChild(card(r)));
     main.appendChild(sec);
   });
 
-  const links = [...nav.querySelectorAll("a")];
+  const links = [...rail.querySelectorAll("a")];
   observer = new IntersectionObserver(entries => {
     entries.forEach(e => {
-      if (e.isIntersecting) {
-        links.forEach(l => l.classList.toggle("active", l.hash === "#" + e.target.id));
-        const a = links.find(l => l.hash === "#" + e.target.id);
-        if (a) {
-          if (getComputedStyle(nav).flexDirection === "row") nav.scrollTo({ left: a.offsetLeft - 16 });
-          else nav.scrollTo({ top: a.offsetTop - nav.clientHeight / 2 });
-        }
-      }
+      if (!e.isIntersecting) return;
+      links.forEach(l => l.classList.toggle("active", l.hash === "#" + e.target.id));
+      const a = links.find(l => l.hash === "#" + e.target.id);
+      if (!a) return;
+      if (getComputedStyle(rail).flexDirection === "row") rail.scrollTo({ left: a.offsetLeft - 16 });
+      else rail.scrollTo({ top: a.offsetTop - rail.clientHeight / 2 });
     });
   }, { rootMargin: "-20% 0px -70% 0px" });
-  main.querySelectorAll("section").forEach(sec => observer.observe(sec));
+  main.querySelectorAll("section").forEach(s => observer.observe(s));
 }
 
-// "2024 Bathurst 1000 | Full Race" -> "Bathurst 1000" (falls back to the original title)
-function cleanTitle(title) {
-  const t = title
-    .replace(/full\s+race(\s+replay)?/gi, "")
-    .replace(/\b20\d\d\b/g, "")
-    .replace(/\s{2,}/g, " ")
-    .replace(/^[\s|:\-–—•·]+|[\s|:\-–—•·]+$/g, "")
-    .replace(/\s*[|\-–—]\s*[|\-–—]\s*/g, " | ");
-  return t || title;
-}
-
-function card(race) {
-  const b = document.createElement("button");
-  b.className = "card";
-  b.innerHTML = `<div class="thumb"><img loading="lazy" alt=""></div><h3></h3><time></time>`;
-  b.querySelector("img").src = `https://i.ytimg.com/vi/${race.id}/hqdefault.jpg`;
-  b.querySelector("h3").textContent = cleanTitle(race.title);
-  b.title = race.title;
-  b.querySelector("time").textContent = fmt.format(new Date(race.published));
-  b.addEventListener("click", () => play(race));
-  return b;
-}
-
+/* ---- Player popup ---- */
 function play(race) {
   document.getElementById("dlgTitle").textContent = `${race.year} ${cleanTitle(race.title)}`;
   player.innerHTML = "";
@@ -409,15 +336,13 @@ function play(race) {
     f.title = race.title;
     player.appendChild(f);
   } else {
-    player.innerHTML = `<div class="nofallback"><p>The owner has disabled embedding for this video.</p><p><a href="https://www.youtube.com/watch?v=${race.id}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>`;
+    player.innerHTML = `<div class="nofallback"><p>Embedding is disabled for this video.</p><p><a href="https://www.youtube.com/watch?v=${race.id}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>`;
   }
   dlg.showModal();
 }
-
-function closePlayer() { dlg.close(); }
-document.getElementById("close").addEventListener("click", closePlayer);
+document.getElementById("close").addEventListener("click", () => dlg.close());
 dlg.addEventListener("close", () => (player.innerHTML = ""));
-dlg.addEventListener("click", e => { if (e.target === dlg) closePlayer(); });
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 </script>
 </body>
 </html>

@@ -1,0 +1,4422 @@
+{
+  "updated": "2026-12-22T06:34:34.852498+00:00",
+  "races": [
+    {
+      "id": "sR07J2wQQIg",
+      "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
+      "year": 2017,
+      "published": "2026-12-21T03:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "ZpcktQOQEnc",
+      "title": "FULL RACE: RACE 30 | 2019 Sandown | Supercars Throwback",
+      "year": 2019,
+      "published": "2026-12-17T03:00:37Z",
+      "embeddable": true
+    },
+    {
+      "id": "XBveId8o70s",
+      "title": "FULL RACE: RACE 24 | 2024 Adelaide 500 | Supercars Throwback",
+      "year": 2024,
+      "published": "2026-11-24T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "J7ISlv7tjfo",
+      "title": "FULL RACE: RACE 33 | 2022 Adelaide 500 | Supercars Throwback",
+      "year": 2022,
+      "published": "2026-11-22T07:00:32Z",
+      "embeddable": true
+    },
+    {
+      "id": "6-kLvCc8Cwo",
+      "title": "FULL RACE: RACE 1 | 2018 Adelaide 500 | Supercars Throwback",
+      "year": 2018,
+      "published": "2026-11-21T07:00:38Z",
+      "embeddable": true
+    },
+    {
+      "id": "iMpf6qD4ctU",
+      "title": "FULL RACE: RACE 1 | 2017 Adelaide 500 | Supercars Throwback",
+      "year": 2017,
+      "published": "2026-11-19T05:00:37Z",
+      "embeddable": true
+    },
+    {
+      "id": "Baf2T41H7ME",
+      "title": "FULL RACE: RACE 2 | 2016 Adelaide 500 | Supercars Throwback",
+      "year": 2016,
+      "published": "2026-11-17T07:00:08Z",
+      "embeddable": true
+    },
+    {
+      "id": "WsyVPRAkD_I",
+      "title": "FULL RACE: Race 12 | 2024 Sandown 500 | Supercars Throwback",
+      "year": 2024,
+      "published": "2026-11-05T05:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "VlzIdcnbd70",
+      "title": "FULL RACE: Race 5 | 2021 Sandown SuperSprint | Supercars Throwback",
+      "year": 2021,
+      "published": "2026-11-04T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "tJWzBXInxqI",
+      "title": "FULL RACE: Race 4 | 2021 Sandown SuperSprint | Supercars Throwback",
+      "year": 2021,
+      "published": "2026-11-03T05:00:21Z",
+      "embeddable": true
+    },
+    {
+      "id": "wUVO9CU6uV4",
+      "title": "FULL RACE: Race 20 | 2017 Sandown 500 | Supercars Throwback",
+      "year": 2017,
+      "published": "2026-10-31T20:00:05Z",
+      "embeddable": true
+    },
+    {
+      "id": "DRjJ39QAiFg",
+      "title": "FULL RACE: Race 3 | 2021 Sandown SuperSprint | Supercars Throwback",
+      "year": 2021,
+      "published": "2026-10-30T05:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "80qP6meTMCA",
+      "title": "FULL RACE: Race 20 | 2016 Sandown 500 | Supercars Throwback",
+      "year": 2016,
+      "published": "2026-10-29T07:00:26Z",
+      "embeddable": true
+    },
+    {
+      "id": "yVQedHFam6w",
+      "title": "FULL RACE: Race 26 - 2023 Gold Coast 500 | Throwback | 2023 Supercars Championship",
+      "year": 2023,
+      "published": "2026-10-19T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "9b_GnI5_ZGg",
+      "title": "FULL RACE: Race 25 - 2023 Gold Coast 500 | Throwback | 2023 Supercars Championship",
+      "year": 2023,
+      "published": "2026-10-18T07:00:36Z",
+      "embeddable": true
+    },
+    {
+      "id": "V0VyW56KWvc",
+      "title": "FULL RACE: Race 27 - 2019 Gold Coast 600 | Throwback | 2019 Supercars Championship",
+      "year": 2019,
+      "published": "2026-10-17T07:00:33Z",
+      "embeddable": true
+    },
+    {
+      "id": "2S4_xm_-2S0",
+      "title": "FULL RACE: Race 26 - 2019 Gold Coast 600 | Throwback | 2019 Supercars Championship",
+      "year": 2019,
+      "published": "2026-10-15T07:00:24Z",
+      "embeddable": true
+    },
+    {
+      "id": "WoKk42sMOBk",
+      "title": "FULL RACE: Race 18 - 2009 Bathurst 1000 | Throwback | 2009 Supercars Championship",
+      "year": 2009,
+      "published": "2026-10-05T07:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "rc3hb-UGyQs",
+      "title": "FULL RACE: Race 18 - 2010 Bathurst 1000 | Throwback | 2010 Supercars Championship",
+      "year": 2010,
+      "published": "2026-10-04T07:00:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "n406Dz3Ye1Y",
+      "title": "FULL RACE: Race 21 - 2016 Bathurst 1000 | Throwback | 2016 Repco Supercars Championship",
+      "year": 2016,
+      "published": "2026-09-30T23:00:21Z",
+      "embeddable": true
+    },
+    {
+      "id": "Prj2Ykl3UWQ",
+      "title": "FULL RACE: Race 20 - 2017 Bathurst 1000 | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-09-28T23:00:30Z",
+      "embeddable": true
+    },
+    {
+      "id": "4tHRWbM8X6E",
+      "title": "FULL RACE: Race 25 - 2018 Bathurst 1000 | Throwback | 2018 Supercars Championship",
+      "year": 2018,
+      "published": "2026-09-25T21:00:28Z",
+      "embeddable": true
+    },
+    {
+      "id": "Q8I5WEj4GsA",
+      "title": "FULL RACE: Race 25 - 2019 Bathurst 1000 | Throwback | 2019 Supercars Championship",
+      "year": 2019,
+      "published": "2026-09-23T23:00:26Z",
+      "embeddable": true
+    },
+    {
+      "id": "wae2KNaFWlU",
+      "title": "FULL RACE: Race 31 - 2020 Bathurst 1000 | Throwback | 2020 Supercars Championship",
+      "year": 2020,
+      "published": "2026-09-22T06:27:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "6jbqFgZrcjI",
+      "title": "FULL RACE: Race 30 - 2021 Bathurst 1000 | Throwback | 2021 Repco Supercars Championship",
+      "year": 2021,
+      "published": "2026-09-19T23:00:28Z",
+      "embeddable": true
+    },
+    {
+      "id": "TnXjXkZPvAo",
+      "title": "FULL RACE: Race 24 - 2023 Bathurst 1000 | Throwback | 2023 Repco Supercars Championship",
+      "year": 2023,
+      "published": "2026-09-18T23:00:21Z",
+      "embeddable": true
+    },
+    {
+      "id": "CAwUd2qROBg",
+      "title": "FULL RACE: Race 20 - 2024 Bathurst 1000 | Throwback | 2024 Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-09-17T23:00:35Z",
+      "embeddable": true
+    },
+    {
+      "id": "xR4xYts5I7c",
+      "title": "FULL RACE: Race 30 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
+      "year": 2020,
+      "published": "2026-09-05T02:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "kLtT8hgvXNM",
+      "title": "FULL RACE: Race 29 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
+      "year": 2020,
+      "published": "2026-09-04T03:38:53Z",
+      "embeddable": true
+    },
+    {
+      "id": "kicnH8xUuH8",
+      "title": "FULL RACE: Race 28 - The Bend SuperSprint | Throwback | 2020 Virgin Australia Supercars Championship",
+      "year": 2020,
+      "published": "2026-09-03T09:10:52Z",
+      "embeddable": true
+    },
+    {
+      "id": "zu9o1rBAjkU",
+      "title": "FULL RACE: Race 16 - Ipswich SuperSprint | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-08-19T06:45:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "mc3egyZ6QMQ",
+      "title": "FULL RACE: Race 15 - Ipswich SuperSprint | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-08-17T07:00:23Z",
+      "embeddable": true
+    },
+    {
+      "id": "zIsR7PvKTK4",
+      "title": "FULL RACE: Race 17 - Ipswich SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-08-15T02:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "hslmV4eJsTM",
+      "title": "FULL RACE: Race 16 - Ipswich SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-08-14T01:53:25Z",
+      "embeddable": true
+    },
+    {
+      "id": "6-_5_-8kJOE",
+      "title": "FULL RACE: Race 20 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-08-09T02:00:31Z",
+      "embeddable": true
+    },
+    {
+      "id": "qsMCh_zgHNo",
+      "title": "FULL RACE: Race 19 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-08-08T02:00:30Z",
+      "embeddable": true
+    },
+    {
+      "id": "7p6NPejWmqQ",
+      "title": "FULL RACE: Race 18 - Ipswich 400 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-08-06T00:58:49Z",
+      "embeddable": true
+    },
+    {
+      "id": "JJYJpfWJOEA",
+      "title": "FULL RACE: Race 9 - Perth SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-07-29T06:00:08Z",
+      "embeddable": true
+    },
+    {
+      "id": "-MyFPw5zANc",
+      "title": "FULL RACE: Race 8 - Perth SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-07-28T07:00:26Z",
+      "embeddable": true
+    },
+    {
+      "id": "WXVd6dFKhJs",
+      "title": "FULL RACE: Race 9 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
+      "year": 2023,
+      "published": "2026-07-24T07:00:34Z",
+      "embeddable": true
+    },
+    {
+      "id": "YoC7jXl4Dxc",
+      "title": "FULL RACE: Race 8 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
+      "year": 2023,
+      "published": "2026-07-23T07:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "I44Dqnu5-cg",
+      "title": "FULL RACE: Race 7 - 2023 Perth SuperSprint | Throwback | Repco Supercars Championship",
+      "year": 2023,
+      "published": "2026-07-22T07:00:31Z",
+      "embeddable": true
+    },
+    {
+      "id": "AOIFYKAwjws",
+      "title": "FULL RACE: Race 12 - Perth SuperNight | Throwback | 2019 Supercars Championship",
+      "year": 2019,
+      "published": "2026-07-20T07:31:52Z",
+      "embeddable": true
+    },
+    {
+      "id": "4sXValRgt3Q",
+      "title": "FULL RACE: Race 10 - 2024 Perth SuperSprint | Throwback | Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-07-17T07:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "qCXT81TX-qo",
+      "title": "FULL RACE: Race 9 - 2024 Perth SuperSprint | Throwback | Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-07-15T07:00:20Z",
+      "embeddable": true
+    },
+    {
+      "id": "x7zGWvOKck4",
+      "title": "FULL RACE: Race 11 - 2022 Perth SuperNight | Throwback | Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-07-13T07:00:08Z",
+      "embeddable": true
+    },
+    {
+      "id": "6RgkMPGtsA4",
+      "title": "FULL RACE: Race 13 - 2024 Townsville 500 | Supercars Throwback | 2024 Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-07-04T10:00:05Z",
+      "embeddable": true
+    },
+    {
+      "id": "rlbtBUxnt9o",
+      "title": "FULL RACE: Race 13 - Townsville 400 | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-07-02T08:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "PjF6AwHPeB0",
+      "title": "FULL RACE: Race 18 - Townsville 400 | Throwback | 2019 Supercars Championship",
+      "year": 2019,
+      "published": "2026-07-01T07:00:36Z",
+      "embeddable": true
+    },
+    {
+      "id": "9Sese_a7y3U",
+      "title": "FULL RACE: Race 12 - Darwin Triple Crown | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-06-17T09:05:59Z",
+      "embeddable": true
+    },
+    {
+      "id": "GC6eY5smYqc",
+      "title": "FULL RACE: Race 11 - Darwin Triple Crown | Throwback | 2017 Supercars Championship",
+      "year": 2017,
+      "published": "2026-06-17T06:20:46Z",
+      "embeddable": true
+    },
+    {
+      "id": "u3vYDsD3OhQ",
+      "title": "FULL RACE: Race 13 - Darwin Triple Crown | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-06-14T02:00:05Z",
+      "embeddable": true
+    },
+    {
+      "id": "Hkf_OXbcxRo",
+      "title": "FULL RACE: Race 12 - Darwin Triple Crown | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-06-12T07:00:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "ep1nBFS2UGU",
+      "title": "FULL RACE: Race 9 - Hidden Valley Raceway | Throwback | 2004 V8 Supercar Championship Series",
+      "year": 2004,
+      "published": "2026-06-10T06:00:28Z",
+      "embeddable": true
+    },
+    {
+      "id": "EUVejxrZCIk",
+      "title": "FULL RACE: Race 2 - Clipsal 500 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-06-06T06:00:22Z",
+      "embeddable": true
+    },
+    {
+      "id": "KPHh_h8ZrW0",
+      "title": "FULL RACE: Race 1 - Clipsal 500 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-06-05T07:00:23Z",
+      "embeddable": true
+    },
+    {
+      "id": "GzBAo9fnLy8",
+      "title": "FULL RACE: Race 25 - Bathurst 1000 | Throwback | 2008 V8 Supercar Championship Series",
+      "year": 2008,
+      "published": "2026-06-03T07:00:33Z",
+      "embeddable": true
+    },
+    {
+      "id": "omxNhA0xk0U",
+      "title": "FULL RACE: Race 5 - Tasmania SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-05-16T07:00:37Z",
+      "embeddable": true
+    },
+    {
+      "id": "GkUTncsH9hs",
+      "title": "FULL RACE: Race 4 - Tasmania SuperSprint | Throwback | 2016 International V8 Supercars Championship",
+      "year": 2016,
+      "published": "2026-05-15T07:00:30Z",
+      "embeddable": true
+    },
+    {
+      "id": "9Gk_27g_pSs",
+      "title": "FULL RACE: Race 8 - Tasmania SuperSprint | Throwback | 2018 Virgin Australia Supercars Championship",
+      "year": 2018,
+      "published": "2026-05-14T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "m_Yae40IVmk",
+      "title": "FULL RACE: No Commentary - Race 22 - Tasmania | Throwback | 2010 V8 Supercar Championship Series",
+      "year": 2010,
+      "published": "2026-05-08T06:00:41Z",
+      "embeddable": true
+    },
+    {
+      "id": "GX57-kM59ZY",
+      "title": "FULL RACE: No Commentary - Race 21 - Tasmania | Throwback | 2010 V8 Supercar Championship Series",
+      "year": 2010,
+      "published": "2026-05-06T06:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "DNcpr8P__cc",
+      "title": "FULL RACE: Race 20 - 2022 Townsville 500 | Throwback | Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-05-03T08:00:22Z",
+      "embeddable": true
+    },
+    {
+      "id": "PeYkPCTn5LY",
+      "title": "FULL RACE: Race 13 - 2022 Winton SuperSprint | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-05-02T06:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "qgpm5nUrKgg",
+      "title": "FULL RACE: Race 34 - 2022 Adelaide 500 | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-04-29T07:00:42Z",
+      "embeddable": true
+    },
+    {
+      "id": "CFpbSVY9fno",
+      "title": "FULL RACE: Race 1 - 2010 Yas 400 | Throwback | 2010 V8 Supercar Championship Series",
+      "year": 2010,
+      "published": "2026-04-26T08:00:21Z",
+      "embeddable": true
+    },
+    {
+      "id": "uzGNzQq4nTE",
+      "title": "FULL RACE: Race 2 - 2020 Adelaide500 | Throwback | 2020 Virgin Australia Supercars Championship",
+      "year": 2020,
+      "published": "2026-04-25T08:00:58Z",
+      "embeddable": true
+    },
+    {
+      "id": "rRdYhSgNue4",
+      "title": "FULL RACE: Race 26 - 2010 Sydney 500 | Throwback | 2010 V8 Supercar Championship Series",
+      "year": 2010,
+      "published": "2026-04-24T08:00:52Z",
+      "embeddable": true
+    },
+    {
+      "id": "-2FyY6p_LB0",
+      "title": "FULL RACE: Round 9 - 2003 Sandown 500 | Throwback | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2026-04-09T10:00:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "tO0ZOiz6Bgg",
+      "title": "FULL RACE: Race 15 - 2000 Canberra 400 | Throwback | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2026-04-08T08:01:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "0UT7OBCLsZQ",
+      "title": "FULL RACE: Round 8 - 2006 Sandown 500 | Throwback | 2006 V8 Supercar Championship Series",
+      "year": 2006,
+      "published": "2026-04-07T11:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "PhW6RzuOs-s",
+      "title": "FULL RACE: Race 29 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-04-06T02:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "2lCE5UyxySA",
+      "title": "FULL RACE: Race 28 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-04-05T02:00:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "TAZ-Iuq5F24",
+      "title": "FULL RACE: Race 27 - 2022 Auckland SuperSprint | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-04-04T01:00:21Z",
+      "embeddable": true
+    },
+    {
+      "id": "qRWK3zzjjLA",
+      "title": "FULL RACE: Round 13 - 2000 Bathurst 1000 | Throwback | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2026-04-03T01:00:46Z",
+      "embeddable": true
+    },
+    {
+      "id": "D-VGTas8ZaA",
+      "title": "FULL RACE: Race 30 - 2022 Repco Bathurst 1000 | Throwback | 2022 Repco Supercars Championship",
+      "year": 2022,
+      "published": "2026-04-01T11:11:50Z",
+      "embeddable": true
+    },
+    {
+      "id": "V0uH-0u13xc",
+      "title": "FULL RACE: Race 10 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
+      "year": 2025,
+      "published": "2026-03-30T02:03:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "VKLEFtdo7YQ",
+      "title": "FULL RACE: Race 9 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
+      "year": 2025,
+      "published": "2026-03-30T02:02:45Z",
+      "embeddable": true
+    },
+    {
+      "id": "hBODNx4b4tQ",
+      "title": "FULL RACE: Race 8 - 2025 Taupō Super440 | Supercars Throwback | 2025 Repco Supercars Championship",
+      "year": 2025,
+      "published": "2026-03-30T02:02:26Z",
+      "embeddable": true
+    },
+    {
+      "id": "S3TG0pdmnPY",
+      "title": "FULL RACE: Race 8 - 2024 Taupō Super400 | Supercars Throwback | 2024 Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-03-30T02:02:08Z",
+      "embeddable": true
+    },
+    {
+      "id": "aKIuIUleuvc",
+      "title": "FULL RACE: Race 7 - 2024 Taupō Super400 | Supercars Throwback | 2024 Repco Supercars Championship",
+      "year": 2024,
+      "published": "2026-03-30T02:01:39Z",
+      "embeddable": true
+    },
+    {
+      "id": "x4KeLTRbwM0",
+      "title": "Race 25 - Sydney 500 [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
+      "year": 2010,
+      "published": "2023-02-19T02:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "IkPFAbirPSc",
+      "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-18T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "oPT20s4I_Es",
+      "title": "Race 35 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-16T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "tmFXY-lt9xM",
+      "title": "Race 34 - Sydney 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-14T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "EotFWTZPuXQ",
+      "title": "Race 33 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-12T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "z0KE1rSBXNA",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2023-02-11T07:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "rAu1lb9OjUY",
+      "title": "Race 32 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-10T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "8T8D2jeaSU4",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2023-02-09T07:30:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "S_GmOYv-cts",
+      "title": "Race 31 - Phillip Island SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-08T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "Gi82qgQaX5o",
+      "title": "Race 30 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-02-06T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "TyaGmMTD_3A",
+      "title": "Race 17 - Phillip Island 500 [Full Race - SuperArchive] | 2009 V8 Supercars Championship",
+      "year": 2009,
+      "published": "2023-01-30T06:30:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "XnQisElQYPY",
+      "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-29T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "0TyfpeeLCwI",
+      "title": "Race 24 - Sandown Challenge [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
+      "year": 2010,
+      "published": "2023-01-29T07:30:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "In7Xd1ZXICA",
+      "title": "Race 28 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-28T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "ojj8DauUYL8",
+      "title": "Race 29 - Bathurst 1000 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2023-01-25T23:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ibpR4OjM_DM",
+      "title": "Race 27 - Gold Coast 600 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-25T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "Jsu7AaKPeoc",
+      "title": "Race 26 - Gold Coast 600 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-24T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "m6dRYipm8ig",
+      "title": "FULL RACE: Race 25 - Bathurst 1000 | Throwback | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-22T12:45:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "YmiRH8PxXyk",
+      "title": "Race 24 - Sandown 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-20T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "uMoFd428UHw",
+      "title": "Race 23 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-18T12:45:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "Lvsy0YXtGwg",
+      "title": "Race 17 - Ipswich 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2023-01-17T07:30:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "FhJnMBItPXw",
+      "title": "Race 22 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-16T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "_7wM3SlJxOY",
+      "title": "Race 21 - SMSP SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-14T12:45:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "gUOYHzPZjf8",
+      "title": "Race 20 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-12T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "objXJ9mFFW0",
+      "title": "Race 19 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-10T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "22phNniVQEc",
+      "title": "Race 18 - Ipswich SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-08T12:45:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "iOqyikaH18s",
+      "title": "Race 17 - Townsville 400 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-06T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "FUxsRYw3A30",
+      "title": "Race 16 - Townsville 400 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-04T12:45:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "nj4ISyGgZFE",
+      "title": "Race 15 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2023-01-02T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "ffbO7VzfSpI",
+      "title": "Race 14 - Darwin Triple Crown [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-31T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "owyZZ_0Y9fc",
+      "title": "Race 29 - Auckland 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-31T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "SmwUKvRyd5M",
+      "title": "Race 12 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-27T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "TJaJnC5bWMo",
+      "title": "Race 11 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-25T12:45:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "4cHtMNoLc7c",
+      "title": "Race 10 - Winton SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-23T12:45:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "cdQZMUAmpPo",
+      "title": "Race 9 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-21T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "sI-Cknjd8RM",
+      "title": "Race 8 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-19T12:45:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "y9GOaJVzG9Q",
+      "title": "Race 7 - Perth SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-17T12:45:05Z",
+      "embeddable": true
+    },
+    {
+      "id": "loWZezjyJaM",
+      "title": "Race 6 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-16T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "x7G-9tcmc3Y",
+      "title": "Race 5 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-14T12:45:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "nBzs2boGtiQ",
+      "title": "Race 4 - Tasmania SuperSprint [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-12-12T12:45:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "SVXY1BzzQjM",
+      "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-11-29T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "O1PO6h0XsOk",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2015 V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-11-28T12:45:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "FOzQNfbVPus",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2015 International V8 Supercars Championship",
+      "year": 2015,
+      "published": "2022-11-25T10:46:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "KRzcVFp7aqY",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2022-05-13T08:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "OhTmANz74Co",
+      "title": "Race 1 - Adelaide 500 [Full Race Recap - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2022-05-13T07:45:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "0-ImwgqCluA",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-05-08T08:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "aGqNLbHHhZQ",
+      "title": "Race 26 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-05-07T08:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "fWrY__FcuGY",
+      "title": "Race 25 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-28T08:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "vnww9-bOMwM",
+      "title": "Race 24 - Eastern Creek Grand Finale [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-26T08:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "oI7svq0tW3Q",
+      "title": "Race 14 - Winton Motor Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-21T08:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "ZJRLF9InpV0",
+      "title": "Race 12 - Barbagallo Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-18T08:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "vQ92pgyh5dE",
+      "title": "Race 11 - Barbagallo Raceway [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-17T08:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "8LCGyWPJ3JM",
+      "title": "Race 20 - Gold Coast 600 [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
+      "year": 2010,
+      "published": "2022-04-15T08:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "9YsLz_I02FE",
+      "title": "Race 5 - V8 International Pukekohe [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-06T08:00:29Z",
+      "embeddable": true
+    },
+    {
+      "id": "4S9zv9Mtb8w",
+      "title": "Race 4 - V8 International Pukekohe [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-04T08:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "FSM5tJf8DUM",
+      "title": "Race 3 - Eastern Creek [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-04-03T08:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "uBVyOHM9GD0",
+      "title": "Race 17 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-04-01T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "0JhO9NIu-KI",
+      "title": "Race 16 - Oran Park [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-03-24T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "DcWgh2bK9BU",
+      "title": "Race 15 - Oran Park [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2022-03-22T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "SJDb1LD4WMY",
+      "title": "Race 23 - Sandown Challenge [Full Race - SuperArchive] | 2010 V8 Supercars Championship",
+      "year": 2010,
+      "published": "2022-03-20T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "jwn_1nVq5Tw",
+      "title": "Race 33 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-03-18T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "yE6DoKS8Naw",
+      "title": "Race 13 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2022-03-13T07:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "rXkVoErApnc",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2022-03-11T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "HgmXqNRU89Y",
+      "title": "Race 29 - Sandown International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2022-03-03T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "YQPauF0BkwY",
+      "title": "Race 4: Leg 2 - Adelaide 500 [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-03-02T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "8R0aas29uuE",
+      "title": "Race 32 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-02-27T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "SNCb-nhfxgk",
+      "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-02-25T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "6f06DwXXxw8",
+      "title": "Race 15 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-02-20T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "6t0_ANnXSCg",
+      "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-02-18T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "3XK6MBZRMB0",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2022-02-13T07:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "j7odozYVvzs",
+      "title": "Race 17 - Queensland 300 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2022-02-11T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "YX_50pbyCLo",
+      "title": "Race 17 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-02-05T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "7rF9cvjgPkc",
+      "title": "Race 11 - Phillip Island [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2022,
+      "published": "2022-02-02T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "Gt-Bdd3Z1Zs",
+      "title": "Race 2 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-30T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "Bq36cw50hjw",
+      "title": "Race 9 - Hidden Valley Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2022-01-27T07:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "ADJ43F4RgQ0",
+      "title": "Race 6 - Eastern Creek [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2022-01-24T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "fMV9zO1O6O8",
+      "title": "Race 3 - Sandown Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2022,
+      "published": "2022-01-23T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "gUCl_ZtE57I",
+      "title": "Race 28 - Sandown International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2022-01-21T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "lIe5B-FLyw4",
+      "title": "Race 3 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-19T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "ppxE26QM3t0",
+      "title": "Race 1 - Eastern Creek Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-17T07:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "YPvbxhYK3gw",
+      "title": "Race 16 - Ipswich 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2022-01-16T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "1B-BUg33LYU",
+      "title": "Race 10 - Phillip Island [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2022,
+      "published": "2022-01-14T07:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "WntK64rAwMs",
+      "title": "Race 8 - Hidden Valley Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2022-01-12T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "WoyxzrMH8Fw",
+      "title": "Race 5 - Eastern Creek [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2022-01-10T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "WTEi8m-65i8",
+      "title": "Race 13 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-09T07:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "3oAblEPOAy4",
+      "title": "Race 12 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-08T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "WFnHva8RUi4",
+      "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-07T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "dPKSrzJEOu8",
+      "title": "Race 9 - Hidden Valley Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2022-01-05T07:00:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "D5KQZVp8N8c",
+      "title": "Race 30 - Oran Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2022,
+      "published": "2022-01-04T07:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "qB4AZKdoa_g",
+      "title": "Race 7 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-03T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "76jzR_0mgcQ",
+      "title": "Race 6 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-02T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "tfjRSBrAiBY",
+      "title": "Race 5 - Barbagallo Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2022,
+      "published": "2022-01-01T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "gYjPXLbwBvI",
+      "title": "Race 34 - Phillip Island Finale [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-12-31T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "2NZNuqpCjq0",
+      "title": "Race 27 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-12-30T07:00:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "m5NoMDJM4hY",
+      "title": "Race 26 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-12-29T07:00:23Z",
+      "embeddable": true
+    },
+    {
+      "id": "ppqlr_I-jLg",
+      "title": "Race 19 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-12-28T07:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "MJqZ_TeB-B0",
+      "title": "Race 18 - Queensland Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-12-27T07:00:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "nCJ0oc_kxIc",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-12-26T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "P5aFYFRFxnY",
+      "title": "Race 22 - Eastern Creek Main Event [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-12-25T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "VBoBAKzvlDU",
+      "title": "Race 21 - Eastern Creek Main Event [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-12-24T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "7ZAGZk7dve0",
+      "title": "Race 25 - Hidden Valley [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-12-23T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "ADqDEE12nXs",
+      "title": "Race 7 - Perth 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-12-22T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "iIDamQStZhQ",
+      "title": "Race 14 - Winton Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-12-20T07:00:20Z",
+      "embeddable": true
+    },
+    {
+      "id": "CWBvnIDfSGM",
+      "title": "Race 13 - Winton Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-12-19T07:00:07Z",
+      "embeddable": true
+    },
+    {
+      "id": "7Uuhjmp7kIQ",
+      "title": "Race 27 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-12-18T07:00:01Z",
+      "embeddable": true
+    },
+    {
+      "id": "E3ihRZT-Sgo",
+      "title": "Race 26 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-12-17T07:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "D8naqzByBzk",
+      "title": "Race 25 - Pukekohe International [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-12-16T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "edtnOLg08gc",
+      "title": "Race 20 - Oran Park [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-12-15T07:00:08Z",
+      "embeddable": true
+    },
+    {
+      "id": "BcTLxn6vA54",
+      "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-12-14T07:00:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "MioRdhgPWGo",
+      "title": "Race 5 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-12-13T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "t9Kc2fslRA0",
+      "title": "Race 4 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-12-12T07:00:29Z",
+      "embeddable": true
+    },
+    {
+      "id": "EdxHI9aAkIY",
+      "title": "Race 3 - Barbagallo Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-12-11T07:00:03Z",
+      "embeddable": true
+    },
+    {
+      "id": "BLBTBN_wW7U",
+      "title": "Race 16 - Sandown Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-12-11T07:00:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "S8p18O2BXmM",
+      "title": "Race 10 - Hidden Valley Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-12-10T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ndhW9tY0dBs",
+      "title": "Race 14 - Sandown Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-12-09T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "qQDqVAkdDs0",
+      "title": "Race 25 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-28T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "h0HvJDazFWk",
+      "title": "Race 24 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-27T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "7ISFmAUCjQQ",
+      "title": "Race 23 - Symmons Plains [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-26T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "M7g2SK-5N7c",
+      "title": "Race 10 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-25T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "HSAgrsIDEck",
+      "title": "Race 9 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-24T07:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "CU6sVIKLn8I",
+      "title": "Race 8 - Phillip Island [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-11-23T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "lQaQhzLTWW8",
+      "title": "Race 32 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-22T07:00:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "G364GVFUq58",
+      "title": "Race 25 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-19T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "4cBmbeF3H_I",
+      "title": "Race 31 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-18T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "M_rUbKtVdnk",
+      "title": "Race 30 - Sandown [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-17T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "LOYxIOByhis",
+      "title": "Race 23 - Calder Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-11-16T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "x4ka2txZHu0",
+      "title": "Race 22 - Calder Park [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-11-14T13:00:32Z",
+      "embeddable": true
+    },
+    {
+      "id": "oJUkrDzaRQI",
+      "title": "Race 10 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-12T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "M2rVL3VYaBc",
+      "title": "Race 9 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-11T07:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "0nKA8i4ODGQ",
+      "title": "Race 8 - Eastern Creek [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-10T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "avGzlshr-Cg",
+      "title": "Race 24 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-08T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "xFQt86HQV_Q",
+      "title": "Race 23 - Oran Park [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-11-05T07:00:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "CSrsPHMlHrw",
+      "title": "Race 16 - Hidden Valley Raceway [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-11-04T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "p8N4eAbmZRc",
+      "title": "Race 15 - Hidden Valley Raceway [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-11-03T07:00:22Z",
+      "embeddable": true
+    },
+    {
+      "id": "xupKATJobSI",
+      "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-11-02T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "A80cey_y8Ps",
+      "title": "Race 10 - Hidden Valley Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-11-01T07:00:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "9A5-wDKK5lA",
+      "title": "Race 8 - Perth 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-10-28T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "iE3akSY4lfU",
+      "title": "Race 32 - Queensland 500 [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-10-27T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "7N_kVTcXsd8",
+      "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-10-26T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "w0sKL6RfxFw",
+      "title": "Race 7 - Perth 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-10-25T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ZTis2rlGiS8",
+      "title": "Race 30 - V8 Ultimate Sandown [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-10-21T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "w6fPTC0D_uQ",
+      "title": "Race 15 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-10-20T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "rZT-ZQxSbfo",
+      "title": "Race 14 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-10-19T07:00:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "g-2fUgtRhV4",
+      "title": "Race 13 - Barbagallo Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-10-18T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "yz8HHmkFJr8",
+      "title": "Race 29 - V8 Ultimate Sandown [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-10-14T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "8Qay3h7DLt4",
+      "title": "Race 22 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-10-13T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "83bd8wKReJA",
+      "title": "Race 21 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-10-12T07:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "9CbjhbHzXvQ",
+      "title": "Race 20 - Calder Park [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-10-11T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "LCGoWu9sMm4",
+      "title": "Race 3 - Phillip Island [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-10-07T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "NgDKBrpeytw",
+      "title": "Race 27 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-10-06T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "WS8FcxjM8-Y",
+      "title": "Race 26 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-10-05T07:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "j6L82QO2948",
+      "title": "Race 25 - Pukekohe International [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-10-04T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "dzrOOm-xjfk",
+      "title": "Race 8 - Perth 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-09-30T08:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "-_TRySWLTCU",
+      "title": "Race 22 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-29T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "s52DaD6TeII",
+      "title": "Race 21 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-28T08:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "2rDQuTE2yfI",
+      "title": "Race 20 - Winton Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-27T08:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "6hDiaRargf8",
+      "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-09-26T00:00:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "5RFDR988qzM",
+      "title": "Race 16 - Canberra 400 [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-25T00:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "yhktfjQG7Dg",
+      "title": "Race 16 - Barbagallo 300 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-09-21T08:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "RfSgMLpb1O0",
+      "title": "Race 15 - Barbagallo 300 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-09-19T08:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "WnVGcpzz0Yo",
+      "title": "Race 21 - Queensland 500 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-09-15T00:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "BDpuwpp1YrI",
+      "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-09-13T08:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "TWrCzmyFB8U",
+      "title": "Race 12 - Queensland 300 [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-09-12T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "4vQ09L1f6YY",
+      "title": "Race 19 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-10T10:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "NegV65hJCnw",
+      "title": "Race 18 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-10T09:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "dkKAQ_kcovE",
+      "title": "Race 17 - Queensland Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-09-10T08:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "asRi922HlrI",
+      "title": "Race 23 - Winton Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-09-09T09:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "_UQ-xP7eP7s",
+      "title": "Race 22 - Winton Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-09-09T08:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "X1oq2kkRkYE",
+      "title": "Race 33 - Bathurst 1000 [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-09-05T00:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "F8rNjgQvPtQ",
+      "title": "Race 2 - Phillip Island [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-09-03T08:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "C9Q34e5kbHA",
+      "title": "Race 1 - Phillip Island [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-08-30T08:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "FGTS_kGPRfE",
+      "title": "Race 24 - Bathurst 1000 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-08-29T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "APL0yGKPyvw",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-08-26T08:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "RX9I6-UvCqU",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-08-23T08:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "Cx3wSBfRlYA",
+      "title": "Race 22 - Bathurst 1000 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-08-22T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "48yYGS1Yb5E",
+      "title": "Race 4 - Adelaide 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-08-21T08:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "uOFhNbFnx-I",
+      "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-08-20T08:30:05Z",
+      "embeddable": true
+    },
+    {
+      "id": "WyyUPvzoUIo",
+      "title": "Race 31 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-08-19T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "LFLPkt_GwRs",
+      "title": "Race 30 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-08-18T08:30:02Z",
+      "embeddable": true
+    },
+    {
+      "id": "MdGO0eX0xRs",
+      "title": "Race 29 - Oran Park Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-08-17T08:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "JPVfG-CqFoU",
+      "title": "Race 18 - Phillip Island Finale [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-16T09:30:04Z",
+      "embeddable": true
+    },
+    {
+      "id": "yy-avf1jTM8",
+      "title": "Race 17 - Phillip Island Finale [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-16T08:30:06Z",
+      "embeddable": true
+    },
+    {
+      "id": "V0ikyjzdNOM",
+      "title": "Race 14 - Oran Park 400 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-15T09:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ctmMrwh2Tqs",
+      "title": "Race 13 - Oran Park 400 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-15T08:30:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "h-SGoSz2hHw",
+      "title": "Race 11 - Queensland 300 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-14T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "VCC2-RUo6ts",
+      "title": "Race 10 - Queensland 300 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-14T06:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "CcTFF8T5YRg",
+      "title": "Race 20 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-08-13T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "j3qvj0Mg8j0",
+      "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-08-13T08:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "xBWFBqTHoaw",
+      "title": "Race 8 - Winton Raceway [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-13T07:00:28Z",
+      "embeddable": true
+    },
+    {
+      "id": "aJEeB812PYc",
+      "title": "Race 7 - Winton Raceway [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-13T06:30:00Z",
+      "embeddable": true
+    },
+    {
+      "id": "JzfoGrhUYwc",
+      "title": "Race 5 - Wakefield Park [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-12T09:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "A9pHc921IhM",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-11T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "SceKgth0exs",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2007 Fujitsu V8 Supercar Series",
+      "year": 2007,
+      "published": "2021-08-11T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "rxynpPqOBYs",
+      "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-10T09:30:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "IDC6QipRRlk",
+      "title": "Race 14 - Winton Raceway [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-09T09:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "LcBmt8ziRrs",
+      "title": "Race 13 - Winton Raceway [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-09T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "qBtKOX3Uk6M",
+      "title": "Race 11 - Ipswich 300 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-08T09:30:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "j9Ra2tmam4E",
+      "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-08T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "xYQQRM9BTLA",
+      "title": "Race 8 - Sandown 400 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-07T09:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "kMP-AjAvwTA",
+      "title": "Race 7 - Sandown 400 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-07T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "SEO8bLnCHJU",
+      "title": "Race 5 - Wakefield Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-06T09:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "BJ6UkvZlbp8",
+      "title": "Race 4 - Wakefield Park [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-06T08:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "p-DUsToezH4",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2008 Fujitsu V8 Supercar Series",
+      "year": 2008,
+      "published": "2021-08-05T08:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "VzZw0j-bTlM",
+      "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-04T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "41gfbvUs0x4",
+      "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-04T08:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "D1w9HmlxykE",
+      "title": "Race 16 - Bathurst 1000 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-03T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "wY8oKrJyqzU",
+      "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-03T08:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "QulVbaGE-4M",
+      "title": "Race 14 - Queensland 300 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-02T09:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "KRd7GKj2O_w",
+      "title": "Race 13 - Queensland 300 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-02T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "Lurhd4Lqq7I",
+      "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2009 Fujitsu V8 Supercar Series",
+      "year": 2009,
+      "published": "2021-08-01T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "VwfaccmY9h4",
+      "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-31T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "WsZy75tMVAE",
+      "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-31T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "3WGJzPQRS1M",
+      "title": "Race 16 - Sandown Challenge [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-31T07:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "y_yS52H7lhM",
+      "title": "Race 15 - Sandown Challenge [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-30T09:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "BUzCjV6rdkw",
+      "title": "Race 13 - Bathurst 1000 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-30T07:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "XiiOEwhAi1o",
+      "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-29T09:30:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "X63NwAw_GFQ",
+      "title": "Race 11 - Townsville 400 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-29T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "7-5V3YYiw6Y",
+      "title": "Race 10 - Townsville 400 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-29T07:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "PiC-eWlhQYM",
+      "title": "Race 8 - Winton Raceway [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-28T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "N0Ed_5Xh0xM",
+      "title": "Race 5 - Ipswich 300 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-27T08:30:09Z",
+      "embeddable": true
+    },
+    {
+      "id": "7GqnogfCWCg",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-26T08:30:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "kpYNGMNLims",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2010 Fujitsu V8 Supercar Series",
+      "year": 2010,
+      "published": "2021-07-26T07:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "jOdntU7OSSM",
+      "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T09:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "8JMF3om1u-I",
+      "title": "Race 16 - Sydney 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T08:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "6TxQXs1eJoU",
+      "title": "Race 15 - Sandown Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "V1FrYNK05Tg",
+      "title": "Race 14 - Sandown Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T06:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "aGyR0Dt6J9w",
+      "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T04:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "cYhqNsXZ25I",
+      "title": "Race 11 - Bathurst 1000 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T03:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "4ZItCvy46Gg",
+      "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-25T02:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "ItSSmIV4c_c",
+      "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-24T23:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "7pADQ-kzIcs",
+      "title": "Race 4 - Perth Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-24T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "bJGHxB_ZIBU",
+      "title": "Race 3 - Perth Challenge [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-24T06:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "zO4KoDF4bS4",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2011 Fujitsu V8 Supercar Series",
+      "year": 2011,
+      "published": "2021-07-24T05:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "tYsRhbMHVXA",
+      "title": "Race 18 - Sydney Olympic Park [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-24T03:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "9X3DXUhYTMU",
+      "title": "Race 17 - Sydney Olympic Park [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-24T02:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "s6C2J8AbYC0",
+      "title": "Race 16 - Winton Raceway [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-24T01:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "kfO5NtrXAtQ",
+      "title": "Race 15 - Winton Raceway [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-24T00:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "wDh4uXmglOk",
+      "title": "Race 13 - Bathurst 1000 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-23T06:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "paRx-VlKI2Y",
+      "title": "Race 12 - Bathurst 1000 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-23T05:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "01JTtXPxObk",
+      "title": "Race 10 - Ipswich 300 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-23T03:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "DIAGC1OgdO8",
+      "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-23T01:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "P8Fukvh9-Qs",
+      "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-23T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "pI0hb91X79g",
+      "title": "Race 5 - Perth Challenge [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-22T07:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "vIqzjjWdCSk",
+      "title": "Race 3 - Perth Challenge [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-22T05:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "53Q0jAgF3tU",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-22T04:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "tW7XVLH4eIo",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2012 Dunlop V8 Supercar Series",
+      "year": 2012,
+      "published": "2021-07-22T03:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "7-vKfH2x9LE",
+      "title": "Race 18 - Sydney 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-22T01:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ABgL_-smKwY",
+      "title": "Race 17 - Sydney 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-22T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "Ez5KKpFEqBY",
+      "title": "Race 16 - Bathurst 1000 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T07:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "A-FicIlr6Vs",
+      "title": "Race 15 - Bathurst 1000 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T06:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "paUW8SCA978",
+      "title": "Race 14 - Winton 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T05:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "QUwwtAz-iw8",
+      "title": "Race 13 - Winton 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T04:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "DnsybC_vzE4",
+      "title": "Race 11 - Ipswich 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T02:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "ndloGB6OEQw",
+      "title": "Race 9 - Ipswich 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-21T00:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "KvvWt_mYaSA",
+      "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T07:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "io4_FXrscTs",
+      "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T06:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "2URGr5IbXR8",
+      "title": "Race 5 - Perth 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T04:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "4O32JU8dtfU",
+      "title": "Race 4 - Perth 360 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T03:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "oxDZ7rv-5TE",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T01:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "8f6YLcteRDw",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2013 Dunlop V8 Supercar Series",
+      "year": 2013,
+      "published": "2021-07-20T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "QzEHbUBVrl8",
+      "title": "Race 13 - Sydney 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-19T03:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "LPIwZqVk6c8",
+      "title": "Race 12 - Sydney 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-19T02:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "SFMELkw32a4",
+      "title": "Race 11 - Bathurst 250 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-19T01:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "9SHwTDG6do0",
+      "title": "Race 10 - Ipswich 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-19T00:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "zgNNOCCfB8k",
+      "title": "Race 9 - Ipswich 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-16T02:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "PRJ16A4WoyE",
+      "title": "Race 8 - Townsville 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-16T01:00:11Z",
+      "embeddable": true
+    },
+    {
+      "id": "Y5cgLZUD8EM",
+      "title": "Race 7 - Townsville 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-16T00:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "dIp3XzXGNAg",
+      "title": "Race 6 - Perth 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-15T02:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "sgsjywJjW08",
+      "title": "Race 5 - Perth 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-15T01:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "kOQ2ZZ03sqw",
+      "title": "Race 4 - Winton 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-15T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "FMJg2o2lr_w",
+      "title": "Race 3 - Winton 400 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-14T02:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "famnQmy2kL8",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-14T01:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "n5amyOze2WQ",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2014 Dunlop V8 Supercar Series",
+      "year": 2014,
+      "published": "2021-07-14T00:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "1Ax43tB9rM4",
+      "title": "Race 12 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-07-08T01:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "xGBxsIH8xQA",
+      "title": "Race 11 - Shanghai International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-07-08T00:00:12Z",
+      "embeddable": true
+    },
+    {
+      "id": "ctwct-yXzRs",
+      "title": "Race 19 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-07-07T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "ho3MReGravM",
+      "title": "Race 18 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-07-07T07:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "eMr2osVigOk",
+      "title": "Race 18 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-07-06T01:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "_fDMGygMJs4",
+      "title": "Race 17 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-07-06T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "Zjtjtn2tU5s",
+      "title": "Race 16 - Calder Park Raceway [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-07-05T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "X8TctYn3P-s",
+      "title": "Race 17 - Pukekohe International [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-07-05T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "hXst_57xipY",
+      "title": "Race 22 - Bathurst 1000 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-07-04T00:30:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "PeVB4SRFve0",
+      "title": "Race 13 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-07-03T08:30:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "wqKWommAU14",
+      "title": "Race 12 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-07-02T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "lVVfBMQhWik",
+      "title": "Race 11 - Canberra 400 [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-07-01T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "huZRGrgSPcc",
+      "title": "Race 28 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-06-30T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "zrPb1qcKg1k",
+      "title": "Race 27 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-06-29T08:30:06Z",
+      "embeddable": true
+    },
+    {
+      "id": "vFbY4QQXNC8",
+      "title": "Race 26 - Winton Motor Raceway [Full Race - SuperArchive] | 1999 Shell Championship Series",
+      "year": 2021,
+      "published": "2021-06-28T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "F_CHqkLyJy0",
+      "title": "Race 20 - Sandown 500 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-06-27T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "U1vz07tH8sk",
+      "title": "Race 18 - Oran Park Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-26T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "ZeoARXnzoyo",
+      "title": "Race 17 - Oran Park Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-25T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "Nwe6U2U0Kdc",
+      "title": "Race 4 - Phillip Island [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-24T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "UJiVs8FHcFY",
+      "title": "Race 3 - Phillip Island [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-23T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "H_p8kqG9Mvs",
+      "title": "Race 24 - Sandown 500 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-06-21T00:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "32P4MHtnulk",
+      "title": "Race 16 - Ipswich 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-06-17T09:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "cQwgCOtk7Ag",
+      "title": "Race 14 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-06-17T01:30:20Z",
+      "embeddable": true
+    },
+    {
+      "id": "jgHNUcG4zvo",
+      "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-06-17T00:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "ZNMdV_Zxyw8",
+      "title": "Race 13 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-06-16T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "u8D0waUiv3A",
+      "title": "Race 12 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-06-16T00:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "pGH6A3kwgGg",
+      "title": "Race 12 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-06-15T08:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "-ya84d3_yIg",
+      "title": "Race 11 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-06-15T00:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "cn0lvGQ8Q48",
+      "title": "Race 11 - Hidden Valley Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-06-14T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "5qXYEz0IsHE",
+      "title": "Race 10 - Canberra 400 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-06-14T00:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "foNiFtSl5Ts",
+      "title": "Race 21 - Bathurst 1000 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-06-13T00:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "MS8SNGbWeQg",
+      "title": "Race 18 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-12T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "8zrt7hPJn2E",
+      "title": "Race 27 - Sydney 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-06-11T09:30:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "kL4FK2wQaNM",
+      "title": "Race 17 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-11T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "cs1XzpAyAjc",
+      "title": "Race 16 - Mallala [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-10T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "THVNYfhfGok",
+      "title": "Race 24 - Tasmania Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-06-09T09:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "fC5PH9wwj_M",
+      "title": "Race 15 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-09T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "FC4IXeby48Q",
+      "title": "Race 23 - Tasmania Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-06-08T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "lZAqSGqh0f0",
+      "title": "Race 14 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-08T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "OHfN7oSBIDg",
+      "title": "Race 22 - Gold Coast 600 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-06-07T09:30:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "jMbCfIqVO1o",
+      "title": "Race 13 - Winton Motor Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-06-07T08:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "BACL5y9Flz8",
+      "title": "Race 20 - Winton Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-06T01:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "qOnMxgYqncA",
+      "title": "Race 19 - Winton Raceway [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-06T00:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "x1UU4ZAKuME",
+      "title": "Race 21 - Queensland 500 [Full Race - SuperArchive] | 2001 Shell Championship Series",
+      "year": 2001,
+      "published": "2021-06-05T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "8JA6LY_8VWk",
+      "title": "Race 5 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-06-04T05:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "k5Y6owX0xpk",
+      "title": "Race 4 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-06-04T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "DzXYnWOskvk",
+      "title": "Race 3 - Pukekohe International [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-06-03T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "5mz9GRC6DNc",
+      "title": "Race 7 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-02T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "W51jVtJAzKY",
+      "title": "Race 6 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-06-01T00:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "JzIflCXOaOQ",
+      "title": "Race 5 - Eastern Creek [Full Race - SuperArchive] | 2002 V8 Supercar Championship Series",
+      "year": 2002,
+      "published": "2021-05-31T07:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "L5bHCEjqf64",
+      "title": "Race 9 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-05-29T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "R6p6GsfshBI",
+      "title": "Race 7 - Adelaide 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-05-28T00:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "uy-rw6I9fwY",
+      "title": "Race 6 - Adelaide 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-05-27T02:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "vlr1f-TI23I",
+      "title": "Race 19 - Oran Park [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-26T09:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "rHXIDEz6eBo",
+      "title": "Race 18 - Oran Park [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-25T09:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "y8C6qVQ2KoU",
+      "title": "Race 31 - Bathurst 1000 [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-05-24T00:00:20Z",
+      "embeddable": true
+    },
+    {
+      "id": "RWscVJbPn6E",
+      "title": "Race 25 - Bathurst 1000 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-05-23T00:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "lYm_ImnuvgE",
+      "title": "Race 8 - Perth 400 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-22T04:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "YCvdTcS_FUE",
+      "title": "Race 7 - Perth 400 [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-22T02:00:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "G0mdgZ2lMZA",
+      "title": "Race 10 - Eastern Creek [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-21T00:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "6zziL6vEIs4",
+      "title": "Race 9 - Eastern Creek [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-20T00:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "39a4xbOS4W4",
+      "title": "Race 5 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-19T00:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "eDcGtAPHQDI",
+      "title": "Race 4 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-18T00:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "rMzRoCOdKlQ",
+      "title": "Race 3 - Pukekohe International [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-17T00:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "RyvDmVNSFnA",
+      "title": "Race 30 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-15T00:30:15Z",
+      "embeddable": true
+    },
+    {
+      "id": "NbBPKo5Gh7c",
+      "title": "Race 29 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-14T04:30:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "IRGpY9fwnOg",
+      "title": "Race 28 - Phillip Island Finale [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-13T08:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "1XM0qBMkejI",
+      "title": "Race 27 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-12T08:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "XiK0Fps-LUE",
+      "title": "Race 26 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-11T08:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "3g7vTHIBqNs",
+      "title": "Race 25 - Tasmania Triple Challenge [Full Race - SuperArchive] | 2005 Supercars Championship Series",
+      "year": 2005,
+      "published": "2021-05-10T08:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "sOeskbs0l1o",
+      "title": "Race 13 - Oran Park Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-05-05T08:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "C_S0P1-NJQo",
+      "title": "Race 27 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-05-04T08:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "t0q7is3FrX8",
+      "title": "Race 5 - Winton Raceway [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-05-03T08:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "Z-c51_y2F8I",
+      "title": "Race 4 - Eastern Creek [Full Race - SuperArchive] | 2003 Supercars Championship Series",
+      "year": 2003,
+      "published": "2021-05-01T05:00:16Z",
+      "embeddable": false
+    },
+    {
+      "id": "lnoejMV2Ae0",
+      "title": "Race 2 - Phillip Island [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-04-21T08:30:16Z",
+      "embeddable": false
+    },
+    {
+      "id": "gb5LtRTt9-o",
+      "title": "Race 23 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2021-04-15T08:30:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "3uNa-hOr0EU",
+      "title": "Race 22 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2021-04-14T08:30:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "dzOEKpnPTT0",
+      "title": "Race 21 - Tasmania [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2021-04-13T08:30:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "46UOSR_bwOc",
+      "title": "Race 28 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-04-09T08:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "RP3BNEmbqmA",
+      "title": "Race 27 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-04-08T08:30:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "ROFSX0fCVKg",
+      "title": "Race 26 - Tasmania Challenge [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-04-04T08:00:20Z",
+      "embeddable": true
+    },
+    {
+      "id": "2Z1eTB3RMe8",
+      "title": "Race 36 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-03-18T07:00:18Z",
+      "embeddable": true
+    },
+    {
+      "id": "DOWk0qbA6aE",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-03-17T07:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "1Rz8H3DBUjU",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2021-03-15T07:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "gShl7hUkkCo",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2004 Supercars Championship Series",
+      "year": 2004,
+      "published": "2021-03-12T07:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "DevuVo_sRHs",
+      "title": "Race 29 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-03-10T07:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "f60y8FMMh1Q",
+      "title": "Race 29 - Queensland 500 [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-03-08T07:30:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "HjDXyBbXYaU",
+      "title": "Race 38 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-15T03:00:20Z",
+      "embeddable": false
+    },
+    {
+      "id": "1UElybUqlyA",
+      "title": "Race 37 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-15T01:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "cQoYsDsQoTs",
+      "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-14T23:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "jMpu63lcXzg",
+      "title": "Race 15 - Townsville 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-14T10:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "2Ezr1KCI0FA",
+      "title": "Race 14 - Townsville 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-14T08:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "qFAbzYIV-yE",
+      "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-14T06:30:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "Fs_keWjtMAc",
+      "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-14T05:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "5-mbL5B-M4M",
+      "title": "Race 9 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-14T04:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "J7SF-9EnWwg",
+      "title": "Race 8 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-14T03:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "YFCPoWN9df4",
+      "title": "Race 7 - Lakeside Raceway [Full Race - SuperArchive] | 1998 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-14T02:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "-rY56iCHbCM",
+      "title": "Race 28 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-02-14T01:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "SQ_ye_prQQY",
+      "title": "Race 27 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-02-14T00:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "qWjWLrpAOJE",
+      "title": "Race 26 - Calder Park Raceway [Full Race - SuperArchive] | 2000 Shell Championship Series",
+      "year": 2000,
+      "published": "2021-02-13T23:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "Wmz9wQ1VbdY",
+      "title": "Race 20 - Bathurst 1000 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-13T03:30:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "wUNp-6e6eE0",
+      "title": "Race 2 - Yas V8 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-13T01:30:20Z",
+      "embeddable": false
+    },
+    {
+      "id": "9XVaQo3zv_c",
+      "title": "Race 1 - Yas V8 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-12T23:00:16Z",
+      "embeddable": false
+    },
+    {
+      "id": "yTzicAwgXo8",
+      "title": "Race 28 - Sandown 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-12T08:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "ebayHuvb2ho",
+      "title": "Race 30 - Bathurst 1000 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-11T22:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "7KlPy3xsWes",
+      "title": "Race 9 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-11T10:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "fi4lIN03fMQ",
+      "title": "Race 8 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-11T08:00:17Z",
+      "embeddable": true
+    },
+    {
+      "id": "kknkA7qwriY",
+      "title": "Race 7 - Perth Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-11T06:00:20Z",
+      "embeddable": false
+    },
+    {
+      "id": "P8Sf1hAHbro",
+      "title": "Race 21 - Bathurst 1000 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-10T22:00:19Z",
+      "embeddable": true
+    },
+    {
+      "id": "CKVVEVafNyA",
+      "title": "Race 24 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-10T08:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "Wm6Xagde65k",
+      "title": "Race 23 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-10T06:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "P2EvN7q8dWc",
+      "title": "Race 22 - Ipswich 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-10T04:00:17Z",
+      "embeddable": false
+    },
+    {
+      "id": "JjY8GK-KTxc",
+      "title": "Race 6 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-10T03:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "6jC0fGTmpG0",
+      "title": "Race 5 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-10T02:00:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "fjVhyjofC3g",
+      "title": "Race 4 - Phillip Island [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-10T01:00:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "N2BGaUq35Qg",
+      "title": "Race 6 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:05:08Z",
+      "embeddable": false
+    },
+    {
+      "id": "gmDSZRldzN8",
+      "title": "Race 7 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:05:08Z",
+      "embeddable": false
+    },
+    {
+      "id": "hvgp0g9yRl4",
+      "title": "Race 9 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:05:08Z",
+      "embeddable": false
+    },
+    {
+      "id": "uio0J9ihv6c",
+      "title": "Race 8 - Winton 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:05:08Z",
+      "embeddable": false
+    },
+    {
+      "id": "eCEuWrUDtwE",
+      "title": "Race 27 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:03:23Z",
+      "embeddable": false
+    },
+    {
+      "id": "VPUfw_bUW3M",
+      "title": "Race 17 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:32Z",
+      "embeddable": false
+    },
+    {
+      "id": "hnT8aTD_gC4",
+      "title": "Race 6 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:32Z",
+      "embeddable": false
+    },
+    {
+      "id": "4pB_4-_uiUo",
+      "title": "Race 10 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "lhwOKRbfn-4",
+      "title": "Race 30 - Gold Coast 600 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:27Z",
+      "embeddable": false
+    },
+    {
+      "id": "ptd9EQ4wWsk",
+      "title": "Race 3 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:27Z",
+      "embeddable": false
+    },
+    {
+      "id": "UJM3JGd0e_U",
+      "title": "Race 21 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:20Z",
+      "embeddable": false
+    },
+    {
+      "id": "-h9waKLIjl8",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:19Z",
+      "embeddable": false
+    },
+    {
+      "id": "1FCWamIVQUw",
+      "title": "Race 35 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "Cd931GX3ywM",
+      "title": "Race 20 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "HfEjCaiO-pY",
+      "title": "Race 33 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "HnxH0eR7ycI",
+      "title": "Race 24 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "NEg3g6PiOHI",
+      "title": "Race 23 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "Y9fTOMa4-Qc",
+      "title": "Race 8 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "ahVsWpm3NRU",
+      "title": "Race 13 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "llCKgHn4iW4",
+      "title": "Race 2 - Adelaide 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:02:18Z",
+      "embeddable": false
+    },
+    {
+      "id": "-KqM7Dkv09U",
+      "title": "Race 34 - Phillip Island 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:53Z",
+      "embeddable": false
+    },
+    {
+      "id": "3GnjEtrhxnc",
+      "title": "Race 19 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "6xLXjwYN_Fc",
+      "title": "Race 4 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "8faanEqIGlk",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "Ehk8qdjvl8M",
+      "title": "Race 32 - Gold Coast 600 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "LepW9JiKSOw",
+      "title": "Race 11 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "Lq4QwRdjhEI",
+      "title": "Race 1 - Adelaide 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "QsBZBrU-26s",
+      "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "WGqCUH4-yMg",
+      "title": "Race 4 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "Wm12cfw2iX4",
+      "title": "Race 16 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "ZcpwynZmfWU",
+      "title": "Race 31 - Gold Coast 600 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "cCAETaW9gQU",
+      "title": "Race 5 - Tasmania 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "dRc2vC2dcmE",
+      "title": "Race 14 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "f1R87wQUzkM",
+      "title": "Race 36 - Sydney 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "kZzca5RHthI",
+      "title": "Race 21 - Townsville 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "legeEEHICXo",
+      "title": "Race 18 - Darwin Triple Crown [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "tmQctTQqg08",
+      "title": "Race 29 - Sandown 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "u_YyjiwABhA",
+      "title": "Race 20 - Townsville 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "upHSwDz1E5I",
+      "title": "Race 9 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "xwTT_x9g8MA",
+      "title": "Race 22 - Townsville 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:52Z",
+      "embeddable": false
+    },
+    {
+      "id": "qZNbSN5MHpI",
+      "title": "Race 15 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:34Z",
+      "embeddable": false
+    },
+    {
+      "id": "wdgsGIlbT6k",
+      "title": "Race 7 - Auckland 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:33Z",
+      "embeddable": false
+    },
+    {
+      "id": "1UaZ-pHpXE8",
+      "title": "Race 13 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "4Gnm-GfetqM",
+      "title": "Race 25 - Ipswich 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "6F_IzQLjzII",
+      "title": "Race 14 - Perth 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "6qHs67i7v60",
+      "title": "Race 5 - Tasmania 365 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "7XTKiqbA6Ts",
+      "title": "Race 28 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "96Lw0ocnrUo",
+      "title": "Race 35 - Sydney 500 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "KFBgxFoTxIc",
+      "title": "Race 12 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "LwVJQZRp7iw",
+      "title": "Race 10 - Auckland 500 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "MR_rZp7jQdo",
+      "title": "Race 12 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "P_QgZ5OxThk",
+      "title": "Race 26 - SMSP 400 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "Y2leSQNeo18",
+      "title": "Race 31 - Gold Coast 600 [Full Race - SuperArchive] | 2014 International Supercars Championship",
+      "year": 2014,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "fteSUYuQ2kY",
+      "title": "Race 11 - Perth 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T22:01:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "8K-u14IjPIk",
+      "title": "Race 24 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:47Z",
+      "embeddable": false
+    },
+    {
+      "id": "FQQqvca7ZeU",
+      "title": "Race 13 - Darwin Triple Crown [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:47Z",
+      "embeddable": false
+    },
+    {
+      "id": "j63A3BYc3xk",
+      "title": "Race 15 - Townsville 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:47Z",
+      "embeddable": false
+    },
+    {
+      "id": "lM1Kj5mdM8Q",
+      "title": "Race 29 - Sydney 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:47Z",
+      "embeddable": false
+    },
+    {
+      "id": "lZBS5QEiL9s",
+      "title": "Race 5 - Hamilton 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:47Z",
+      "embeddable": false
+    },
+    {
+      "id": "MMHtYN7Zaas",
+      "title": "Race 16 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:26Z",
+      "embeddable": false
+    },
+    {
+      "id": "d8YMejJ7TUY",
+      "title": "Race 26 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:26Z",
+      "embeddable": false
+    },
+    {
+      "id": "nFzE6GUpQLY",
+      "title": "Race 17 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:26Z",
+      "embeddable": false
+    },
+    {
+      "id": "qrAtBW_WVck",
+      "title": "Race 22 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:26Z",
+      "embeddable": false
+    },
+    {
+      "id": "rrtokN-P7EI",
+      "title": "Race 19 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:26Z",
+      "embeddable": false
+    },
+    {
+      "id": "5VnqlnBHB-I",
+      "title": "Race 19 - SMSP 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "DsRcsMg4P08",
+      "title": "Race 34 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "PdipxWAlpAo",
+      "title": "Race 29 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "hu-sN6BGW4s",
+      "title": "Race 17 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "kKpTjJckbNI",
+      "title": "Race 20 - Sandown 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "tHWJd20YTM4",
+      "title": "Race 9 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:13Z",
+      "embeddable": false
+    },
+    {
+      "id": "IuWYLs2_vuw",
+      "title": "Race 28 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "Td4NZkXJ4Ag",
+      "title": "Race 18 - SMSP 360 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:59:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "ZEZqYIR6Xg4",
+      "title": "Race 24 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "fAbBbeF19oA",
+      "title": "Race 32 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:59:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "hqI2_8ofNUM",
+      "title": "Race 19 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:59:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "0ZDMwcpwyz0",
+      "title": "Race 33 - Phillip Island 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "0aEQDy_0JoA",
+      "title": "Race 25 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "37BoFuRPMhM",
+      "title": "Race 18 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "BWgBDqLQiL8",
+      "title": "Race 26 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "DGj2WF4I8G4",
+      "title": "Race 25 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "G4K-PVD02ug",
+      "title": "Race 28 - Winton Raceway [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "GyEbeJXmsIE",
+      "title": "Race 7 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "I3d-L8IUKfA",
+      "title": "Race 15 - Austin 400 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "J7n3GJK6O0o",
+      "title": "Race 6 - Hamilton 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "N7qbyMZTuoI",
+      "title": "Race 10 - Phillip Island 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "XEk4tK0Lkc0",
+      "title": "Race 20 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "jDsJotRTRNE",
+      "title": "Race 18 - Darwin Triple Crown [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "nSJbLrSi0OQ",
+      "title": "Race 21 - Lakeside Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "snFJu70btP0",
+      "title": "Race 16 - Eastern Creek [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "vCm91efpaWw",
+      "title": "Race 30 - Oran Park [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:46Z",
+      "embeddable": false
+    },
+    {
+      "id": "7wGzIe9SHLs",
+      "title": "Race 12 - Darwin Triple Crown [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "ArK_y2KOdDA",
+      "title": "Race 7 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "BAPTX13HPW0",
+      "title": "Race 9 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "G03UhKXutt4",
+      "title": "Race 8 - Sandown [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "GCHBM3-U1iI",
+      "title": "Race 27 - Winton Raceway [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "GWkHkzsD1oQ",
+      "title": "Race 11 - Phillip Island 300 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "LpDv-S1Owqg",
+      "title": "Race 27 - Winton 360 [Full Race - SuperArchive] | 2013 International Supercars Championship",
+      "year": 2013,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "Ns6vXBDM2y0",
+      "title": "Race 26 - Yas V8 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "P-VEpZzsyYY",
+      "title": "Race 3 - Tasmania Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "Zn43T_XPyjg",
+      "title": "Race 25 - Mallala [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "cbuEFdRP4wY",
+      "title": "Race 4 - Tasmania Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "cxITHSWvdEY",
+      "title": "Race 14 - Townsville 400 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "gcxqHWNxOWo",
+      "title": "Race 23 - Barbagallo Raceway [Full Race - SuperArchive] | 1997 Australian Touring Car Championship",
+      "year": 2021,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "kU00lJtm5tw",
+      "title": "Race 8 - Perth Challenge [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:58:25Z",
+      "embeddable": false
+    },
+    {
+      "id": "AHAq73e0614",
+      "title": "Race 3 - Adelaide 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:52:12Z",
+      "embeddable": false
+    },
+    {
+      "id": "0qSPe3EjNXY",
+      "title": "Race 33 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "65zf6WEm-6s",
+      "title": "Race 17 - Hidden Valley Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "beTwehQpx98",
+      "title": "Race 21 - Gold Coast 600 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "7MBWoxV3N-Q",
+      "title": "Race 32 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "D_RSziHJeDI",
+      "title": "Race 25 - Sandown Challenge [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "ET0QHW9I7iI",
+      "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "EXKxYg33FB0",
+      "title": "Race 29 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "GCkQINAH9o8",
+      "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "M61JmpubNFg",
+      "title": "Race 6 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "M6rJ-9XLT_4",
+      "title": "Race 27 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "Tk6VquqKyC8",
+      "title": "Race 16 - Hidden Valley Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "VPsbAcvo3zk",
+      "title": "Race 22 - Gold Coast 600 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "ZUU6tWfufgA",
+      "title": "Race 11 - Winton Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "d71OujuNLhA",
+      "title": "Race 22 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "ezmfu0YZiEE",
+      "title": "Race 17 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "lFHMgyI5NFk",
+      "title": "Race 4 - Adelaide 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "obWzqP92rNw",
+      "title": "Race 26 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:37Z",
+      "embeddable": false
+    },
+    {
+      "id": "AQbGPVnsxRU",
+      "title": "Race 28 - Gold Coast Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:31Z",
+      "embeddable": false
+    },
+    {
+      "id": "An85LrpZMcE",
+      "title": "Race 20 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "E1aSqiymH38",
+      "title": "Race 26 - Sandown Challenge [Full Race - SuperArchive] | 2011 V8 Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "Ex48Qxkyhck",
+      "title": "Race 13 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "NibD5wlnMzk",
+      "title": "Race 3 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "QJ8tY8qV3WA",
+      "title": "Race 15 - Darwin Triple Crown [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "YIqFBcevmKU",
+      "title": "Race 14 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "hME1ZYdtf7A",
+      "title": "Race 23 - Gold Coast 600 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "heF-i9hvBBg",
+      "title": "Race 16 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "k75Q7y07UWg",
+      "title": "Race 19 - Phillip Island 500 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:51:11Z",
+      "embeddable": false
+    },
+    {
+      "id": "-_FP8pVMYLY",
+      "title": "Race 37 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": false
+    },
+    {
+      "id": "6jctVuV-TaU",
+      "title": "Race 18 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": false
+    },
+    {
+      "id": "_St57Q-N_YM",
+      "title": "Race 35 - Phillip Island FINALE [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": false
+    },
+    {
+      "id": "eiLfBnW5si0",
+      "title": "Race 12 - Eastern Creek Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": false
+    },
+    {
+      "id": "oXdl94d9yuM",
+      "title": "Race 8 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": false
+    },
+    {
+      "id": "xTSdsc1mE90",
+      "title": "Race 23 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:51:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "2Tr7l1DO6Go",
+      "title": "Race 30 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "Ady0pxAwOM0",
+      "title": "Race 18 - Ipswich 300 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "CHnieQlcm1Y",
+      "title": "Race 34 - Tasmania Challenge [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "CW5-O1P7bss",
+      "title": "Race 31 - Desert 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "CkKKBu5rROY",
+      "title": "Race 6 - Hamilton 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": true
+    },
+    {
+      "id": "DdkTmrliObw",
+      "title": "Race 19 - Queensland 300 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "FQcXob265PQ",
+      "title": "Race 5 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "Oq3aaoTeRww",
+      "title": "Race 21 - Oran Park 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "QCl9v-CRrJM",
+      "title": "Race 10 - Winton Raceway [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "eIbmvCLIQIw",
+      "title": "Race 28 - Sydney Olympic Park [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "iXpcvT9E-CA",
+      "title": "Race 30 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "k0TM7I6iYEo",
+      "title": "Race 31 - Desert 400 [Full Race - SuperArchive] | 2006 Supercars Championship Series",
+      "year": 2006,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "kODjEBC7GQc",
+      "title": "Race 7 - Pukekohe Raceway [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "odIJe1uXoGA",
+      "title": "Race 4 - Barbagallo 400 [Full Race - SuperArchive] | 2007 V8 Supercars Championship",
+      "year": 2007,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "te43GmqMqmo",
+      "title": "Race 5 - Hamilton 400 [Full Race - SuperArchive] | 2011 International Supercars Championship",
+      "year": 2011,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "wVcO3JWO51s",
+      "title": "Race 30 - Sydney 500 [Full Race - SuperArchive] | 2012 International Supercars Championship",
+      "year": 2012,
+      "published": "2021-02-09T21:50:50Z",
+      "embeddable": false
+    },
+    {
+      "id": "QCHEstNGusQ",
+      "title": "FULL RACE: Race #26 - Winton Motor Raceway | Shell Championship Series 1999",
+      "year": 2020,
+      "published": "2020-09-23T09:00:10Z",
+      "embeddable": true
+    },
+    {
+      "id": "VLMoehEVvEo",
+      "title": "FULL RACE: Race #8 - Barbagallo Raceway | V8 Supercar Championship Series 2005",
+      "year": 2005,
+      "published": "2020-09-16T09:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "Rp2Rio4Meq0",
+      "title": "FULL RACE: Race #25 - Sydney Olympic Park | V8 Supercar Championship Series 2010",
+      "year": 2010,
+      "published": "2020-09-09T09:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "dJP7YOY32do",
+      "title": "FULL RACE: Race #11 - Townsville Street Circuit | V8 Supercar Championship Series 2009",
+      "year": 2009,
+      "published": "2020-09-02T09:00:16Z",
+      "embeddable": true
+    },
+    {
+      "id": "JYUF9GFpx5M",
+      "title": "FULL RACE: Race #13 - Canberra Street Circuit | V8 Supercar Championship Series 2002",
+      "year": 2002,
+      "published": "2020-08-26T09:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "Y2deB3FTGoA",
+      "title": "FULL RACE: Race #5 - Pukekohe Park Raceway | V8 Supercar Championship Series 2005",
+      "year": 2005,
+      "published": "2020-08-19T09:00:13Z",
+      "embeddable": true
+    },
+    {
+      "id": "6Srr9bjKD0A",
+      "title": "FULL RACE: Race #8 - Hidden Valley Raceway | V8 Supercar Championship Series 2004",
+      "year": 2004,
+      "published": "2020-08-09T09:00:14Z",
+      "embeddable": true
+    },
+    {
+      "id": "z-dbmKBxwPc",
+      "title": "FULL RACE: Race #11 - Hidden Valley Raceway | V8 Supercar Championship Series 2003",
+      "year": 2003,
+      "published": "2020-08-05T09:00:14Z",
+      "embeddable": true
+    }
+  ]
+}

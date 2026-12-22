@@ -81,6 +81,18 @@
   .series button:hover { color: var(--ink); }
   .series button[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); background: var(--paper); }
 
+  .tv { position: relative; aspect-ratio: 16 / 9; background: #000; }
+  .tv iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .tv .shield { position: absolute; inset: 0; }
+  .tv .tune {
+    position: absolute; inset: 0; margin: auto; width: max-content; height: max-content;
+    font: 700 1.5rem var(--display); cursor: pointer;
+    padding: .6rem 1.6rem; border: 0; background: var(--kerb); color: #fff;
+  }
+  .live-info { margin: 1rem 0 0; }
+  .live-info strong { font: 700 1.6rem/1.2 var(--display); display: block; }
+  .live-info span { color: var(--muted); }
+
   section { margin-bottom: 3rem; }
   section h2 {
     font: 700 clamp(3.5rem, 9vw, 6rem)/.9 var(--display);
@@ -219,8 +231,104 @@ function render(races) {
     b.addEventListener("click", () => show(s.key));
     seriesNav.appendChild(b);
   });
-  seriesNav.hidden = present.length < 2;
+  schedule = buildSchedule();
+  if (schedule.pool.length >= 2) {
+    const b = document.createElement("button");
+    b.textContent = "Live channel";
+    b.dataset.key = "live";
+    b.addEventListener("click", () => show("live"));
+    seriesNav.appendChild(b);
+  }
+  seriesNav.hidden = seriesNav.children.length < 2;
   show(present[0].key);
+}
+
+// ---- Live channel: everyone computes the same "now playing" from the clock ----
+const EPOCH = Date.UTC(2026, 0, 1);
+let schedule = null;
+let liveTimer;
+
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// Same list + same seed = same shuffled order for every visitor
+function buildSchedule() {
+  const pool = allRaces
+    .filter(r => r.embeddable && r.duration > 0)
+    .sort((a, b) => (a.id < b.id ? -1 : 1));
+  const rnd = mulberry32(20260101);
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  let total = 0;
+  const starts = pool.map(r => { const s = total; total += r.duration; return s; });
+  return { pool, starts, total };
+}
+
+function nowPlaying() {
+  const { pool, starts, total } = schedule;
+  const t = ((Date.now() - EPOCH) / 1000) % total;
+  let i = starts.length - 1;
+  while (starts[i] > t) i--;
+  return {
+    race: pool[i],
+    offset: Math.floor(t - starts[i]),
+    remaining: starts[i] + pool[i].duration - t,
+    next: pool[(i + 1) % pool.length],
+  };
+}
+
+const mmss = s => {
+  s = Math.max(0, Math.round(s));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(sec).padStart(2, "0");
+};
+
+function showLive() {
+  main.innerHTML = `
+    <section>
+      <h2>Live</h2>
+      <div class="tv" id="tv"><button class="tune" id="tune">Tune in</button></div>
+      <p class="live-info"><strong id="np"></strong><span id="nx"></span></p>
+    </section>`;
+  const tv = document.getElementById("tv");
+  let playingId = null;
+  let tuned = false;
+
+  function load(np) {
+    playingId = np.race.id;
+    tv.querySelectorAll("iframe, .shield").forEach(e => e.remove());
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${np.race.id}?autoplay=1&controls=0&disablekb=1&rel=0&playsinline=1&start=${np.offset}`;
+    f.allow = "autoplay; encrypted-media; fullscreen";
+    f.title = np.race.title;
+    tv.appendChild(f);
+    const shield = document.createElement("div"); // stops viewers pausing or seeking
+    shield.className = "shield";
+    tv.appendChild(shield);
+  }
+
+  function tick() {
+    const np = nowPlaying();
+    document.getElementById("np").textContent = `${np.race.year} ${cleanTitle(np.race.title)}`;
+    document.getElementById("nx").textContent = `Next in ${mmss(np.remaining)}: ${np.next.year} ${cleanTitle(np.next.title)}`;
+    if (tuned && np.race.id !== playingId) load(np);
+  }
+
+  document.getElementById("tune").addEventListener("click", e => {
+    e.currentTarget.remove();
+    tuned = true;
+    load(nowPlaying());
+  });
+  tick();
+  liveTimer = setInterval(tick, 1000);
 }
 
 function show(key) {
@@ -230,6 +338,8 @@ function show(key) {
   nav.innerHTML = "";
   if (observer) observer.disconnect();
   window.scrollTo(0, 0);
+  clearInterval(liveTimer);
+  if (key === "live") return showLive();
 
   const byYear = {};
   allRaces.filter(r => r.series === key).forEach(r => (byYear[r.year] ||= []).push(r));

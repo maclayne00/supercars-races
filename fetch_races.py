@@ -76,7 +76,8 @@ def main():
             title = v["snippet"]["title"]
             if not INCLUDE.search(title) or EXCLUDE.search(title):
                 continue
-            if duration_minutes(v["contentDetails"]["duration"]) < MIN_MINUTES:
+            minutes = duration_minutes(v["contentDetails"]["duration"])
+            if minutes < MIN_MINUTES:
                 continue
             published = v["snippet"]["publishedAt"]
             # Prefer the season in the title; replays can be uploaded years later
@@ -88,6 +89,7 @@ def main():
                     "title": title,
                     "year": year,
                     "published": published,
+                    "duration": round(minutes * 60),
                     "embeddable": v["status"].get("embeddable", True),
                 }
             )

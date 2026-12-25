@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T23:52:27.433538+00:00",
+  "updated": "2026-12-25T23:39:29.501187+00:00",
   "races": [
+    {
+      "id": "XCRBXUOAoEM",
+      "title": "FULL RACE: RACE 26 | 2017 Newcastle | Supercars Throwback",
+      "year": 2017,
+      "published": "2026-12-25T03:00:26Z",
+      "duration": 8558,
+      "embeddable": true
+    },
     {
       "id": "sR07J2wQQIg",
       "title": "FULL RACE: RACE 25 | 2017 Newcastle | Supercars Throwback",
